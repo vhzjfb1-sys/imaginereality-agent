@@ -1,0 +1,28 @@
+{
+  "handle": "@imaginereality.mind",
+  "slogan_ko": "상상하고 행동해라. 현실로 돌아올 것이다.",
+  "slogan_en": "Imagine it. Act on it. It will come back as your reality.",
+  "timezone_offset_hours": 9,
+  "slots": {
+    "day": {
+      "time": "08:00"
+    },
+    "night": {
+      "time": "21:00"
+    }
+  },
+  "image_size": [
+    1080,
+    1350
+  ],
+  "claude_model": "claude-opus-5-5",
+  "reference_accounts": [
+    "https://www.instagram.com/sixmeal.kr/",
+    "https://www.instagram.com/simji.mind/",
+    "https://www.instagram.com/fit_joel_187/",
+    "https://www.instagram.com/joongsim.mind/",
+    "https://www.instagram.com/p/De0PIluTV1K/",
+    "https://www.instagram.com/reel/DXlaS62gQZR/",
+    "https://www.instagram.com/reel/DbYf7ldvLmm/"
+  ]
+}

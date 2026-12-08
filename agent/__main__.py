@@ -1,0 +1,107 @@
+"""imaginereality 인스타 에이전트 CLI
+
+  python -m agent plan 2027-02            # 그 달 기획 (뱅크에 없으면 Claude 로 생성)
+  python -m agent plan 2026-12 --from 8   # 12/8 부터 기획
+  python -m agent render 2026-12          # 그 달 카드 이미지 전부 렌더
+  python -m agent post                    # 지금 시각(KST) 기준 슬롯 발행 (GitHub Actions 가 하루 2번 실행)
+  python -m agent post --date 2026-12-09 --slot day [--dry-run]
+  python -m agent media                   # 계정에 올라간 게시물 목록
+  python -m agent refresh-token           # 장기 토큰 연장 후 출력
+"""
+import argparse
+import datetime as dt
+import json
+import sys
+
+from . import plan as planner
+from . import publish
+from .design import OUT, apply, night_layers, render_day
+from .reel import render_reel
+
+
+def now_kst(cfg):
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=cfg["timezone_offset_hours"])))
+
+
+def cmd_plan(a):
+    y, m = map(int, a.month.split("-"))
+    out, posts = planner.build_month(y, m, start_day=a.start, use_claude=not a.no_claude)
+    print(f"기획 완료: {out} ({len(posts)}개 포스트)")
+
+
+def cmd_render(a):
+    cfg = planner.load_cfg()
+    data = json.loads((planner.PLANS / f"{a.month}.json").read_text(encoding="utf-8"))
+    for p in data["posts"]:
+        if p["format"] == "reel":
+            if a.reels:
+                print(render_reel(p))
+            else:  # 미리보기용 마지막 프레임만
+                bg, layers = night_layers(p)
+                OUT.mkdir(exist_ok=True)
+                apply(bg, layers).save(OUT / f"{p['id']}-cover.jpg", quality=92)
+                print(OUT / f"{p['id']}-cover.jpg")
+        else:
+            print(render_day(p))
+
+
+def cmd_post(a):
+    cfg = planner.load_cfg()
+    now = now_kst(cfg)
+    date = a.date or now.date().isoformat()
+    slot = a.slot or ("day" if now.hour < 15 else "night")
+    post = planner.find_post(date, slot)
+    if not post:
+        y, m = int(date[:4]), int(date[5:7])
+        print(f"{date[:7]} 기획이 없어 새로 만듭니다...")
+        planner.build_month(y, m)
+        post = planner.find_post(date, slot)
+    log = publish.load_log()
+    if post["id"] in log and not a.force:
+        print(f"이미 발행됨: {post['id']} -> {log[post['id']]}")
+        return
+    is_reel = post.get("format") == "reel"
+    media = render_reel(post) if is_reel else render_day(post)
+    print(f"[{post['id']}] {'릴스' if is_reel else '이미지'}({post['template']})\n파일: {media}")
+    if not post.get("check", True):
+        print("⚠️ Claude 가 기획한 글 (출처 미확인)")
+    if a.dry_run:
+        print("--- caption ---\n" + post["caption"])
+        return
+    url = publish.public_url(media)
+    if is_reel:
+        cover = publish.public_url(media.with_name(media.stem + "-cover.jpg"))
+        media_id = publish.publish_reel(url, post["caption"], cover)
+    else:
+        media_id = publish.publish_image(url, post["caption"])
+    log[post["id"]] = {"media_id": media_id, "published_at": now.isoformat(), "url": url, "format": post.get("format", "image")}
+    publish.save_log(log)
+    print(f"발행 완료 media_id={media_id}")
+
+
+def cmd_media(a):
+    for m in publish.list_media():
+        print(m.get("timestamp"), m.get("permalink"), (m.get("caption") or "")[:40].replace("\n", " "))
+
+
+def cmd_refresh(a):
+    print(publish.refresh_token())
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="agent")
+    sp = ap.add_subparsers(required=True)
+    p = sp.add_parser("plan"); p.add_argument("month"); p.add_argument("--from", dest="start", type=int, default=1)
+    p.add_argument("--no-claude", action="store_true"); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("render"); p.add_argument("month"); p.add_argument("--reels", action="store_true", help="릴스 영상도 렌더")
+    p.set_defaults(fn=cmd_render)
+    p = sp.add_parser("post"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "night"])
+    p.add_argument("--dry-run", action="store_true"); p.add_argument("--force", action="store_true"); p.set_defaults(fn=cmd_post)
+    p = sp.add_parser("media"); p.set_defaults(fn=cmd_media)
+    p = sp.add_parser("refresh-token"); p.set_defaults(fn=cmd_refresh)
+    a = ap.parse_args(argv)
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

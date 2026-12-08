@@ -1,0 +1,54 @@
+name: Instagram 자동 발행 (하루 2회)
+
+on:
+  schedule:
+    # GitHub 예약 실행은 보통 5~20분 늦게 시작되므로 조금 일찍 건다
+    - cron: "47 22 * * *"   # 매일 07:47 KST → 낮 이미지 (출근길 08시대)
+    - cron: "47 11 * * *"   # 매일 20:47 KST → 밤 검정 릴스 (21시대, 하루 중 이용 최고점)
+  workflow_dispatch:
+    inputs:
+      date: { description: "YYYY-MM-DD (비우면 오늘)", required: false }
+      slot: { description: "day 또는 night (비우면 시간으로 자동)", required: false }
+
+permissions:
+  contents: write
+
+concurrency: instagram-post
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -y && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - name: 카드 이미지 렌더 (공개 URL 준비)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.date }}" ] && ARGS="$ARGS --date ${{ inputs.date }}"
+          [ -n "${{ inputs.slot }}" ] && ARGS="$ARGS --slot ${{ inputs.slot }}"
+          echo "ARGS=$ARGS" >> $GITHUB_ENV
+          python -m agent post $ARGS --dry-run
+          git config user.name "imaginereality-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add output content
+          git commit -m "render: $(date -u +%F) card" || true
+          git push
+          sleep 20
+      - name: Instagram 발행
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST || 'graph.instagram.com' }}
+          PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
+        run: python -m agent post $ARGS
+      - name: 발행 기록 저장
+        if: always()
+        run: |
+          git add content/posted.json || true
+          git commit -m "posted: $(date -u +%FT%H%M)" || true
+          git push || true

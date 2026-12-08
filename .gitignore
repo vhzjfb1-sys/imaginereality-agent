@@ -1,4 +1,3 @@
 __pycache__/
 .env
 deliver/
-output/*.mp4

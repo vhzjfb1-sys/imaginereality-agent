@@ -10,9 +10,10 @@
       "format": "image",
       "check": true,
       "key": "hello-jan",
-      "text": "안녕, 1월아.\n이번 해엔\n상상만 하지 않고\n움직여볼게.\n지켜봐줘.",
+      "text": "안녕, 1월아.\n이번 해엔\n상상만 하지 않고\n움직여 볼게.\n지켜봐 줘.",
       "template": "note",
-      "caption": "안녕, 1월아.\n이번 해엔\n상상만 하지 않고\n움직여볼게.\n지켜봐줘.\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "안녕, 1월아.\n이번 해엔\n상상만 하지 않고\n움직여 볼게.\n지켜봐 줘.\n\n새해 복 많이 받아.\n올해는 상상만 말고, 하나씩 움직여 보자.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "새해 복 많이 받아.\n올해는 상상만 말고, 하나씩 움직여 보자."
     },
     {
       "id": "2027-01-01-night",
@@ -20,14 +21,15 @@
       "date": "2027-01-01",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "죽고자 하면\n살 것이요,\n\n살고자 하면\n죽을 것이다.",
       "author": "이순신",
       "source": "『난중일기』 정유년 9월 15일 (1597)",
       "key": "night-23",
       "template": "night",
-      "caption": "죽고자 하면\n살 것이요,\n\n살고자 하면\n죽을 것이다.\n\n— 이순신, 『난중일기』 정유년 9월 15일 (1597)\n\n🔖 잠들기 전에 다시 보려면 저장\n📤 오늘 힘들었을 사람에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #이순신"
+      "caption": "죽고자 하면\n살 것이요,\n\n살고자 하면\n죽을 것이다.\n\n— 이순신, 『난중일기』 정유년 9월 15일 (1597)\n\n새해 첫날 밤.\n두려움 없는 사람은 없어. 그래도 나아가는 사람이 있을 뿐이야.\n\n자기 전에 한 번 더 보고 싶으면 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #이순신",
+      "memo": "새해 첫날 밤.\n두려움 없는 사람은 없어. 그래도 나아가는 사람이 있을 뿐이야."
     },
     {
       "id": "2027-01-02-day",
@@ -53,7 +55,8 @@
         "#새해목표"
       ],
       "template": "list",
-      "caption": "새해에 하는 나와의 약속 7가지\n\n1. 하루 한 페이지라도 읽기\n2. 일주일에 세 번은 땀 흘리기\n3. 하고 싶은 말은 부드럽게 하기\n4. 매일 감사한 일 하나 적기\n5. 미루고 싶은 일부터 하기\n6. 잘 자고 잘 먹기\n7. 작년의 나보다 1%만 나아지기\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #새해다짐 #새해목표"
+      "caption": "새해에 하는 나와의 약속 7가지\n\n1. 하루 한 페이지라도 읽기\n2. 일주일에 세 번은 땀 흘리기\n3. 하고 싶은 말은 부드럽게 하기\n4. 매일 감사한 일 하나 적기\n5. 미루고 싶은 일부터 하기\n6. 잘 자고 잘 먹기\n7. 작년의 나보다 1%만 나아지기\n\n일곱 개 다 지키려고 하지 마.\n하나만 골라서 1월 내내 해 보자.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #새해다짐 #새해목표",
+      "memo": "일곱 개 다 지키려고 하지 마.\n하나만 골라서 1월 내내 해 보자."
     },
     {
       "id": "2027-01-02-night",
@@ -61,14 +64,15 @@
       "date": "2027-01-02",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "적을 알고 나를 알면\n백 번 싸워도\n위태롭지 않다.",
       "author": "손자",
       "source": "손자병법 모공편",
       "key": "night-24",
       "template": "night",
-      "caption": "적을 알고 나를 알면\n백 번 싸워도\n위태롭지 않다.\n\n— 손자, 손자병법 모공편\n\n💬 오늘 하루 버틴 나에게 한마디\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #손자"
+      "caption": "적을 알고 나를 알면\n백 번 싸워도\n위태롭지 않다.\n\n— 손자, 손자병법 모공편\n\n남을 아는 것보다 나를 아는 게 더 어렵더라.\n올해는 나를 좀 더 알아 가 보자.\n\n오늘 유난히 힘들었을 누군가에게 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #손자",
+      "memo": "남을 아는 것보다 나를 아는 게 더 어렵더라.\n올해는 나를 좀 더 알아 가 보자."
     },
     {
       "id": "2027-01-03-day",
@@ -81,7 +85,8 @@
       "key": "slow",
       "text": "괜찮아,\n늦어도 돼.\n\n멈추지만 마.",
       "template": "note",
-      "caption": "괜찮아,\n늦어도 돼.\n\n멈추지만 마.\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "괜찮아,\n늦어도 돼.\n\n멈추지만 마.\n\n벌써 계획이 무너졌어도 괜찮아.\n멈추지만 않으면 돼.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "벌써 계획이 무너졌어도 괜찮아.\n멈추지만 않으면 돼."
     },
     {
       "id": "2027-01-03-night",
@@ -89,14 +94,15 @@
       "date": "2027-01-03",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "운은\n땀에 대한 배당금이다.\n\n땀을 흘릴수록\n운이 좋아진다.",
       "author": "레이 크록",
       "source": "자서전 『Grinding It Out』 (1977)",
       "key": "night-25",
       "template": "night",
-      "caption": "운은\n땀에 대한 배당금이다.\n\n땀을 흘릴수록\n운이 좋아진다.\n\n— 레이 크록, 자서전 『Grinding It Out』 (1977)\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #레이크록"
+      "caption": "운은\n땀에 대한 배당금이다.\n\n땀을 흘릴수록\n운이 좋아진다.\n\n— 레이 크록, 자서전 『Grinding It Out』 (1977)\n\n운 좋아 보이는 사람들 뒤에는\n대개 보이지 않는 땀이 있더라.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #레이크록",
+      "memo": "운 좋아 보이는 사람들 뒤에는\n대개 보이지 않는 땀이 있더라."
     },
     {
       "id": "2027-01-04-day",
@@ -116,7 +122,8 @@
         "#순자"
       ],
       "template": "quote",
-      "caption": "반걸음이 쌓이지 않으면\n천 리에 이를 수 없다.\n\nWithout piling up small steps, no one reaches a thousand miles.\n\n— 순자, 순자 권학편\n\n🔖 저장해 두고 흔들릴 때 한 번 더\n📤 생각나는 사람 한 명에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #명언모음 #인생명언 #영어명언 #순자"
+      "caption": "반걸음이 쌓이지 않으면\n천 리에 이를 수 없다.\n\nWithout piling up small steps, no one reaches a thousand miles.\n\n— 『순자』 권학편\n\n새해 첫 월요일.\n오늘은 반걸음이면 충분해.\n\n이 문장이 생각나는 사람이 있다면 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #명언 #인생명언 #순자",
+      "memo": "새해 첫 월요일.\n오늘은 반걸음이면 충분해."
     },
     {
       "id": "2027-01-04-night",
@@ -124,14 +131,15 @@
       "date": "2027-01-04",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "물은 만물을 이롭게 하면서도\n다투지 않는다.",
       "author": "노자",
       "source": "도덕경 8장",
       "key": "night-26",
       "template": "night",
-      "caption": "물은 만물을 이롭게 하면서도\n다투지 않는다.\n\n— 노자, 도덕경 8장\n\n💬 오늘 하루 버틴 나에게 한마디\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #노자"
+      "caption": "물은 만물을 이롭게 하면서도\n다투지 않는다.\n\n— 노자, 도덕경 8장\n\n다투지 않아도 이기는 방법이 있어.\n오늘 하루 부드럽게 흘러갔길.\n\n오늘 유난히 힘들었을 누군가에게 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #노자",
+      "memo": "다투지 않아도 이기는 방법이 있어.\n오늘 하루 부드럽게 흘러갔길."
     },
     {
       "id": "2027-01-05-day",
@@ -144,7 +152,8 @@
       "key": "three-days",
       "text": "작심삼일이어도\n괜찮아.\n사흘마다\n다시 시작하면\n되니까.",
       "template": "note",
-      "caption": "작심삼일이어도\n괜찮아.\n사흘마다\n다시 시작하면\n되니까.\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "작심삼일이어도\n괜찮아.\n사흘마다\n다시 시작하면\n되니까.\n\n작심삼일이 걱정이라면\n사흘마다 다시 마음먹으면 돼. 진짜로.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "작심삼일이 걱정이라면\n사흘마다 다시 마음먹으면 돼. 진짜로."
     },
     {
       "id": "2027-01-05-night",
@@ -152,12 +161,13 @@
       "date": "2027-01-05",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "오늘 버틴 너는\n어제의 너보다\n분명히 강하다.",
       "key": "night-27",
       "template": "night",
-      "caption": "오늘 버틴 너는\n어제의 너보다\n분명히 강하다.\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스"
+      "caption": "오늘 버틴 너는\n어제의 너보다\n분명히 강하다.\n\n오늘도 버텼네.\n그거 생각보다 대단한 일이야.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로",
+      "memo": "오늘도 버텼네.\n그거 생각보다 대단한 일이야."
     },
     {
       "id": "2027-01-06-day",
@@ -174,7 +184,8 @@
         "#순자"
       ],
       "template": "page",
-      "caption": "천리마도 한 번 뛰어서는\n열 걸음을 못 가고\n둔한 말도 열흘을 달리면\n천 리를 간다.\n\n성과는\n멈추지 않는 데 있다.\n\n— 순자(권학)\n\n🔖 저장해 두고 흔들릴 때 한 번 더\n📤 생각나는 사람 한 명에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #고전 #고전명언 #책속의한줄 #순자"
+      "caption": "천리마도 한 번 뛰어서는\n열 걸음을 못 가고\n둔한 말도 열흘을 달리면\n천 리를 간다.\n\n성과는\n멈추지 않는 데 있다.\n\n— 순자(권학)\n\n재능보다 무서운 건\n멈추지 않는 꾸준함이야.\n\n이 문장이 생각나는 사람이 있다면 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #고전 #책속의한줄 #순자",
+      "memo": "재능보다 무서운 건\n멈추지 않는 꾸준함이야."
     },
     {
       "id": "2027-01-06-night",
@@ -182,14 +193,15 @@
       "date": "2027-01-06",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "만족할 줄 아는 사람이\n부자다.",
       "author": "노자",
       "source": "도덕경 33장",
       "key": "night-28",
       "template": "night",
-      "caption": "만족할 줄 아는 사람이\n부자다.\n\n— 노자, 도덕경 33장\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #노자"
+      "caption": "만족할 줄 아는 사람이\n부자다.\n\n— 노자, 도덕경 33장\n\n갖지 못한 걸 세다 보면 끝이 없어.\n오늘은 가진 것부터 세어 보자.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #노자",
+      "memo": "갖지 못한 걸 세다 보면 끝이 없어.\n오늘은 가진 것부터 세어 보자."
     },
     {
       "id": "2027-01-07-day",
@@ -214,7 +226,8 @@
         "#미라클모닝"
       ],
       "template": "list",
-      "caption": "잘되는 사람들의 아침 습관 6가지\n\n1. 눈 뜨자마자 휴대폰 보지 않기\n2. 이불부터 개기\n3. 물 한 잔 마시기\n4. 오늘 할 일 딱 세 개만 적기\n5. 10분이라도 몸 움직이기\n6. 제일 하기 싫은 일부터 하기\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #아침습관 #미라클모닝"
+      "caption": "잘되는 사람들의 아침 습관 6가지\n\n1. 눈 뜨자마자 휴대폰 보지 않기\n2. 이불부터 개기\n3. 물 한 잔 마시기\n4. 오늘 할 일 딱 세 개만 적기\n5. 10분이라도 몸 움직이기\n6. 제일 하기 싫은 일부터 하기\n\n여섯 개 중에 내일 아침 하나만 해 봐.\n이불 개기부터 추천해.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #아침습관 #미라클모닝",
+      "memo": "여섯 개 중에 내일 아침 하나만 해 봐.\n이불 개기부터 추천해."
     },
     {
       "id": "2027-01-07-night",
@@ -222,14 +235,15 @@
       "date": "2027-01-07",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "당신의 시간은\n한정되어 있다.\n\n남의 인생을 사느라\n낭비하지 마라.",
       "author": "스티브 잡스",
       "source": "스탠퍼드대 졸업 연설 (2005)",
       "key": "night-29",
       "template": "night",
-      "caption": "당신의 시간은\n한정되어 있다.\n\n남의 인생을 사느라\n낭비하지 마라.\n\n— 스티브 잡스, 스탠퍼드대 졸업 연설 (2005)\n\n💬 오늘 하루 버틴 나에게 한마디\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #스티브잡스"
+      "caption": "당신의 시간은\n한정되어 있다.\n\n남의 인생을 사느라\n낭비하지 마라.\n\n— 스티브 잡스, 스탠퍼드대 졸업 연설 (2005)\n\n남의 기대 말고\n내가 원하는 하루였는지 돌아보는 밤.\n\n오늘 유난히 힘들었을 누군가에게 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #스티브잡스",
+      "memo": "남의 기대 말고\n내가 원하는 하루였는지 돌아보는 밤."
     },
     {
       "id": "2027-01-08-day",
@@ -242,7 +256,8 @@
       "key": "own-time",
       "text": "남들 속도에\n맞추지 마.\n너는 너의 시간에\n피어날 거야.",
       "template": "note",
-      "caption": "남들 속도에\n맞추지 마.\n너는 너의 시간에\n피어날 거야.\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "남들 속도에\n맞추지 마.\n너는 너의 시간에\n피어날 거야.\n\n피는 계절은 다 달라.\n늦게 핀다고 덜 예쁜 거 아니야.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "피는 계절은 다 달라.\n늦게 핀다고 덜 예쁜 거 아니야."
     },
     {
       "id": "2027-01-08-night",
@@ -250,14 +265,15 @@
       "date": "2027-01-08",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "큰 그릇은\n늦게 이루어진다.",
       "author": "노자",
       "source": "도덕경 41장",
       "key": "night-30",
       "template": "night",
-      "caption": "큰 그릇은\n늦게 이루어진다.\n\n— 노자, 도덕경 41장\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #노자"
+      "caption": "큰 그릇은\n늦게 이루어진다.\n\n— 노자, 도덕경 41장\n\n지금 더딘 것 같아도 괜찮아.\n큰 그릇일수록 오래 걸려.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #노자",
+      "memo": "지금 더딘 것 같아도 괜찮아.\n큰 그릇일수록 오래 걸려."
     },
     {
       "id": "2027-01-09-day",
@@ -268,7 +284,7 @@
       "format": "image",
       "check": true,
       "key": "sunzi-win",
-      "text": "이기는 군대는\n먼저 이겨놓고 싸우고\n지는 군대는\n싸우면서 이기려 한다.",
+      "text": "이기는 군대는\n먼저 이겨 놓고 싸우고\n지는 군대는\n싸우면서 이기려 한다.",
       "en": "The victorious win first, then go to war;\nthe defeated go to war, then seek to win.",
       "author": "손자",
       "author_en": "Sun Tzu",
@@ -277,7 +293,8 @@
         "#손자병법"
       ],
       "template": "quote",
-      "caption": "이기는 군대는\n먼저 이겨놓고 싸우고\n지는 군대는\n싸우면서 이기려 한다.\n\nThe victorious win first, then go to war; the defeated go to war, then seek to win.\n\n— 손자, 손자병법 군형편\n\n💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #명언모음 #인생명언 #영어명언 #손자병법"
+      "caption": "이기는 군대는\n먼저 이겨 놓고 싸우고\n지는 군대는\n싸우면서 이기려 한다.\n\nThe victorious win first, then go to war; the defeated go to war, then seek to win.\n\n— 손자, 손자병법 군형편\n\n준비가 곧 승부야.\n오늘의 준비가 내일의 결과를 정해.\n\n오늘 하루, 이 문장 하나만 들고 가자.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #명언 #인생명언 #손자병법",
+      "memo": "준비가 곧 승부야.\n오늘의 준비가 내일의 결과를 정해."
     },
     {
       "id": "2027-01-09-night",
@@ -285,14 +302,15 @@
       "date": "2027-01-09",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "누구나\n그럴싸한 계획이 있다.\n\n처맞기 전까지는.",
       "author": "마이크 타이슨",
       "source": "1987년 경기 전 인터뷰",
       "key": "night-31",
       "template": "night",
-      "caption": "누구나\n그럴싸한 계획이 있다.\n\n처맞기 전까지는.\n\n— 마이크 타이슨, 1987년 경기 전 인터뷰\n\n💬 오늘 하루 버틴 나에게 한마디\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #마이크타이슨"
+      "caption": "누구나\n그럴싸한 계획이 있다.\n\n처맞기 전까지는.\n\n— 마이크 타이슨, 1987년 경기 전 인터뷰\n\n계획이 틀어져도 괜찮아.\n맞고 나서 다시 일어서는 게 진짜 실력이야.\n\n오늘 유난히 힘들었을 누군가에게 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #마이크타이슨",
+      "memo": "계획이 틀어져도 괜찮아.\n맞고 나서 다시 일어서는 게 진짜 실력이야."
     },
     {
       "id": "2027-01-10-day",
@@ -310,7 +328,8 @@
         "#삼국지"
       ],
       "template": "page",
-      "caption": "마음이 담백하지 않으면\n뜻을 밝힐 수 없고\n마음이 고요하지 않으면\n멀리 갈 수 없다.\n\n— 제갈량, 「계자서」\n\n🔖 저장해 두고 흔들릴 때 한 번 더\n📤 생각나는 사람 한 명에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #고전 #고전명언 #책속의한줄 #제갈량 #삼국지"
+      "caption": "마음이 담백하지 않으면\n뜻을 밝힐 수 없고\n마음이 고요하지 않으면\n멀리 갈 수 없다.\n\n— 제갈량, 「계자서」\n\n주말엔 조금 조용해져도 좋아.\n고요해야 멀리 볼 수 있어.\n\n이 문장이 생각나는 사람이 있다면 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #고전 #책속의한줄 #제갈량 #삼국지",
+      "memo": "주말엔 조금 조용해져도 좋아.\n고요해야 멀리 볼 수 있어."
     },
     {
       "id": "2027-01-10-night",
@@ -318,14 +337,15 @@
       "date": "2027-01-10",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "배우기만 하고 생각하지 않으면\n얻는 게 없고\n생각만 하고 배우지 않으면\n위태롭다.",
       "author": "공자",
       "source": "논어 위정편",
       "key": "night-32",
       "template": "night",
-      "caption": "배우기만 하고 생각하지 않으면\n얻는 게 없고\n생각만 하고 배우지 않으면\n위태롭다.\n\n— 공자, 논어 위정편\n\n💬 오늘 하루 버틴 나에게 한마디\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #공자"
+      "caption": "배우기만 하고 생각하지 않으면\n얻는 게 없고\n생각만 하고 배우지 않으면\n위태롭다.\n\n— 공자, 논어 위정편\n\n오늘 배운 것 하나,\n자기 전에 내 말로 바꿔 보자.\n\n오늘 유난히 힘들었을 누군가에게 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #공자",
+      "memo": "오늘 배운 것 하나,\n자기 전에 내 말로 바꿔 보자."
     },
     {
       "id": "2027-01-11-day",
@@ -349,7 +369,8 @@
         "#인간관계"
       ],
       "template": "list",
-      "caption": "멀리해야 할 사람 유형 6가지\n\n1. 남 잘되는 걸 배 아파하는 사람\n2. 말만 하고 움직이지 않는 사람\n3. 내 꿈을 비웃는 사람\n4. 없는 사람 험담하는 사람\n5. 받기만 하고 줄 줄 모르는 사람\n6. 만나고 나면 기운 빠지는 사람\n\n💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #인간관계"
+      "caption": "멀리해야 할 사람 유형 6가지\n\n1. 남 잘되는 걸 배 아파하는 사람\n2. 말만 하고 움직이지 않는 사람\n3. 내 꿈을 비웃는 사람\n4. 없는 사람 험담하는 사람\n5. 받기만 하고 줄 줄 모르는 사람\n6. 만나고 나면 기운 빠지는 사람\n\n누군가를 미워하자는 게 아니야.\n내 에너지를 지키자는 거야.\n\n오늘 하루, 이 문장 하나만 들고 가자.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #인간관계",
+      "memo": "누군가를 미워하자는 게 아니야.\n내 에너지를 지키자는 거야."
     },
     {
       "id": "2027-01-11-night",
@@ -357,14 +378,15 @@
       "date": "2027-01-11",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "빈대도 살려고\n머리를 쓴다.\n\n작은 난관에\n체념하는 사람은\n빈대만도 못하다.",
       "author": "정주영",
       "source": "자서전 『시련은 있어도 실패는 없다』 (1991) 빈대 일화",
       "key": "night-33",
       "template": "night",
-      "caption": "빈대도 살려고\n머리를 쓴다.\n\n작은 난관에\n체념하는 사람은\n빈대만도 못하다.\n\n— 정주영, 자서전 『시련은 있어도 실패는 없다』 (1991) 빈대 일화\n\n🔖 잠들기 전에 다시 보려면 저장\n📤 오늘 힘들었을 사람에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #정주영"
+      "caption": "빈대도 살려고\n머리를 쓴다.\n\n작은 난관에\n체념하는 사람은\n빈대만도 못하다.\n\n— 정주영, 자서전 『시련은 있어도 실패는 없다』 (1991) 빈대 일화\n\n작은 벽에 막혔다면\n돌아갈 길부터 찾아보자.\n\n자기 전에 한 번 더 보고 싶으면 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #정주영",
+      "memo": "작은 벽에 막혔다면\n돌아갈 길부터 찾아보자."
     },
     {
       "id": "2027-01-12-day",
@@ -377,7 +399,8 @@
       "key": "tomorrow",
       "text": "오늘 못 했으면\n내일 하면 돼.\n\n대신\n내일은 꼭 하자.",
       "template": "note",
-      "caption": "오늘 못 했으면\n내일 하면 돼.\n\n대신\n내일은 꼭 하자.\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "오늘 못 했으면\n내일 하면 돼.\n\n대신\n내일은 꼭 하자.\n\n하루 미뤘으면 괜찮아.\n대신 이틀은 미루지 말자.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "하루 미뤘으면 괜찮아.\n대신 이틀은 미루지 말자."
     },
     {
       "id": "2027-01-12-night",
@@ -385,14 +408,15 @@
       "date": "2027-01-12",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "덕은 외롭지 않다.\n반드시 이웃이 있다.",
       "author": "공자",
       "source": "논어 이인편",
       "key": "night-34",
       "template": "night",
-      "caption": "덕은 외롭지 않다.\n반드시 이웃이 있다.\n\n— 공자, 논어 이인편\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #공자"
+      "caption": "덕은 외롭지 않다.\n반드시 이웃이 있다.\n\n— 공자, 논어 이인편\n\n좋은 마음은 결국 좋은 사람을 부르더라.\n외로워도 그 마음 지키자.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #공자",
+      "memo": "좋은 마음은 결국 좋은 사람을 부르더라.\n외로워도 그 마음 지키자."
     },
     {
       "id": "2027-01-13-day",
@@ -412,7 +436,8 @@
         "#나폴레온힐"
       ],
       "template": "quote",
-      "caption": "마음이 그리고\n믿을 수 있는 것은\n무엇이든 이룰 수 있다.\n\nWhatever the mind can conceive and believe, it can achieve.\n\n— 나폴레온 힐, 『Think and Grow Rich』 (1937)\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #명언모음 #인생명언 #영어명언 #나폴레온힐"
+      "caption": "마음이 그리고\n믿을 수 있는 것은\n무엇이든 이룰 수 있다.\n\nWhatever the mind can conceive and believe, it can achieve.\n\n— 나폴레온 힐, 『Think and Grow Rich』 (1937)\n\n선명하게 그릴수록 길이 보여.\n오늘 원하는 장면 하나만 또렷하게 그려 봐.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #명언 #인생명언 #나폴레온힐",
+      "memo": "선명하게 그릴수록 길이 보여.\n오늘 원하는 장면 하나만 또렷하게 그려 봐."
     },
     {
       "id": "2027-01-13-night",
@@ -420,14 +445,15 @@
       "date": "2027-01-13",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "성공은\n형편없는 스승이다.\n\n똑똑한 사람에게\n질 리 없다고 착각하게 만든다.",
       "author": "빌 게이츠",
       "source": "『미래로 가는 길(The Road Ahead)』 (1995)",
       "key": "night-35",
       "template": "night",
-      "caption": "성공은\n형편없는 스승이다.\n\n똑똑한 사람에게\n질 리 없다고 착각하게 만든다.\n\n— 빌 게이츠, 『미래로 가는 길(The Road Ahead)』 (1995)\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #빌게이츠"
+      "caption": "성공은\n형편없는 스승이다.\n\n똑똑한 사람에게\n질 리 없다고 착각하게 만든다.\n\n— 빌 게이츠, 『미래로 가는 길(The Road Ahead)』 (1995)\n\n잘될 때가 제일 조심할 때야.\n그래서 배우는 걸 멈추면 안 돼.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #빌게이츠",
+      "memo": "잘될 때가 제일 조심할 때야.\n그래서 배우는 걸 멈추면 안 돼."
     },
     {
       "id": "2027-01-14-day",
@@ -445,7 +471,8 @@
         "#삼국지"
       ],
       "template": "page",
-      "caption": "악이 작다고 해서\n해서는 안 되고\n선이 작다고 해서\n하지 않아서도 안 된다.\n\n— 유비의 유언, 『삼국지』 촉서\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #고전 #고전명언 #책속의한줄 #유비 #삼국지"
+      "caption": "악이 작다고 해서\n해서는 안 되고\n선이 작다고 해서\n하지 않아서도 안 된다.\n\n— 유비의 유언, 『삼국지』 촉서\n\n작은 선은 아무도 몰라도 쌓여.\n오늘 작은 친절 하나 해 보자.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #고전 #책속의한줄 #유비 #삼국지",
+      "memo": "작은 선은 아무도 몰라도 쌓여.\n오늘 작은 친절 하나 해 보자."
     },
     {
       "id": "2027-01-14-night",
@@ -453,14 +480,15 @@
       "date": "2027-01-14",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "세 사람이 길을 가면\n그중에 반드시\n나의 스승이 있다.",
       "author": "공자",
       "source": "논어 술이편",
       "key": "night-36",
       "template": "night",
-      "caption": "세 사람이 길을 가면\n그중에 반드시\n나의 스승이 있다.\n\n— 공자, 논어 술이편\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #공자"
+      "caption": "세 사람이 길을 가면\n그중에 반드시\n나의 스승이 있다.\n\n— 공자, 논어 술이편\n\n오늘 만난 사람 중에도 분명\n배울 점 하나는 있었을 거야.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #공자",
+      "memo": "오늘 만난 사람 중에도 분명\n배울 점 하나는 있었을 거야."
     },
     {
       "id": "2027-01-15-day",
@@ -484,7 +512,8 @@
         "#맹자"
       ],
       "template": "list",
-      "caption": "맹자가 말한 큰일 할 사람에게 오는 6가지\n\n1. 마음이 먼저 괴롭다\n2. 몸이 먼저 고단하다\n3. 배고픔을 먼저 안다\n4. 하는 일마다 꼬인다\n5. 그래서 참을성이 자란다\n6. 결국 못 하던 일을 하게 된다\n\n💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #맹자"
+      "caption": "맹자가 말한 큰일 할 사람에게 오는 6가지\n\n1. 마음이 먼저 괴롭다\n2. 몸이 먼저 고단하다\n3. 배고픔을 먼저 안다\n4. 하는 일마다 꼬인다\n5. 그래서 참을성이 자란다\n6. 결국 못 하던 일을 하게 된다\n\n요즘 힘든 이유가\n큰일을 앞둔 준비라고 믿어 보자.\n\n오늘 하루, 이 문장 하나만 들고 가자.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #맹자",
+      "memo": "요즘 힘든 이유가\n큰일을 앞둔 준비라고 믿어 보자."
     },
     {
       "id": "2027-01-15-night",
@@ -492,14 +521,15 @@
       "date": "2027-01-15",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "완벽한 것보다\n\n끝낸 것이\n낫다.",
       "author": "마크 저커버그",
       "source": "페이스북 사내 포스터 문구 (셰릴 샌드버그 『린 인』에 기록)",
       "key": "night-37",
       "template": "night",
-      "caption": "완벽한 것보다\n\n끝낸 것이\n낫다.\n\n— 마크 저커버그, 페이스북 사내 포스터 문구 (셰릴 샌드버그 『린 인』에 기록)\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #마크저커버그"
+      "caption": "완벽한 것보다\n\n끝낸 것이\n낫다.\n\n— 마크 저커버그, 페이스북 사내 포스터 문구 (셰릴 샌드버그 『린 인』에 기록)\n\n완벽하게 하려다 시작도 못 한 일 있지?\n일단 끝내 보는 거야.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #마크저커버그",
+      "memo": "완벽하게 하려다 시작도 못 한 일 있지?\n일단 끝내 보는 거야."
     },
     {
       "id": "2027-01-16-day",
@@ -512,7 +542,8 @@
       "key": "anxious",
       "text": "불안한 건\n네가 진지해서야.\n대충 사는 사람은\n불안하지도 않아.",
       "template": "note",
-      "caption": "불안한 건\n네가 진지해서야.\n대충 사는 사람은\n불안하지도 않아.\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "불안한 건\n네가 진지해서야.\n대충 사는 사람은\n불안하지도 않아.\n\n불안하다는 건 그만큼 진심이라는 거야.\n너무 나무라지 마.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "불안하다는 건 그만큼 진심이라는 거야.\n너무 나무라지 마."
     },
     {
       "id": "2027-01-16-night",
@@ -520,14 +551,15 @@
       "date": "2027-01-16",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "어진 이를 보면\n같아지기를 생각하고\n그렇지 못한 이를 보면\n속으로 나를 돌아본다.",
       "author": "공자",
       "source": "논어 이인편",
       "key": "night-38",
       "template": "night",
-      "caption": "어진 이를 보면\n같아지기를 생각하고\n그렇지 못한 이를 보면\n속으로 나를 돌아본다.\n\n— 공자, 논어 이인편\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #공자"
+      "caption": "어진 이를 보면\n같아지기를 생각하고\n그렇지 못한 이를 보면\n속으로 나를 돌아본다.\n\n— 공자, 논어 이인편\n\n부러운 사람이 생기면 따라 배우고\n실망스러운 사람을 보면 나를 돌아보자.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #공자",
+      "memo": "부러운 사람이 생기면 따라 배우고\n실망스러운 사람을 보면 나를 돌아보자."
     },
     {
       "id": "2027-01-17-day",
@@ -547,7 +579,8 @@
         "#니체"
       ],
       "template": "quote",
-      "caption": "살아야 할 이유가 있는 사람은\n어떤 상황도\n견뎌낸다.\n\nHe who has a why to live can bear almost any how.\n\n— 프리드리히 니체, 『우상의 황혼』 잠언 12\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #명언모음 #인생명언 #영어명언 #니체"
+      "caption": "살아야 할 이유가 있는 사람은\n어떤 상황도\n견뎌낸다.\n\nHe who has a why to live can bear almost any how.\n\n— 프리드리히 니체, 『우상의 황혼』 잠언 12\n\n왜 하는지 알면\n어떻게든 버틸 수 있어.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #명언 #인생명언 #니체",
+      "memo": "왜 하는지 알면\n어떻게든 버틸 수 있어."
     },
     {
       "id": "2027-01-17-night",
@@ -555,14 +588,15 @@
       "date": "2027-01-17",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "세계는 넓고\n\n할 일은\n많다.",
       "author": "김우중",
       "source": "저서 『세계는 넓고 할 일은 많다』 (1989)",
       "key": "night-39",
       "template": "night",
-      "caption": "세계는 넓고\n\n할 일은\n많다.\n\n— 김우중, 저서 『세계는 넓고 할 일은 많다』 (1989)\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #김우중"
+      "caption": "세계는 넓고\n\n할 일은\n많다.\n\n— 김우중, 저서 『세계는 넓고 할 일은 많다』 (1989)\n\n세상은 넓어.\n지금 있는 자리가 전부라고 생각하지 마.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #김우중",
+      "memo": "세상은 넓어.\n지금 있는 자리가 전부라고 생각하지 마."
     },
     {
       "id": "2027-01-18-day",
@@ -580,7 +614,8 @@
         "#삼국지"
       ],
       "template": "page",
-      "caption": "선비는 사흘만 떨어져 있어도\n눈을 비비고 다시 봐야 한다.\n\n사흘이면 충분하다.\n사람이 달라지기에는.\n\n— 『삼국지』 오서 여몽전\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #고전 #고전명언 #책속의한줄 #괄목상대 #삼국지"
+      "caption": "선비는 사흘만 떨어져 있어도\n눈을 비비고 다시 봐야 한다.\n\n사흘이면 충분하다.\n사람이 달라지기에는.\n\n— 『삼국지』 오서 여몽전\n\n사흘이면 사람이 달라질 수 있대.\n오늘부터 사흘, 해 보자.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #고전 #책속의한줄 #괄목상대 #삼국지",
+      "memo": "사흘이면 사람이 달라질 수 있대.\n오늘부터 사흘, 해 보자."
     },
     {
       "id": "2027-01-18-night",
@@ -588,14 +623,15 @@
       "date": "2027-01-18",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "아침에 도를 들으면\n저녁에 죽어도 좋다.",
       "author": "공자",
       "source": "논어 이인편",
       "key": "night-40",
       "template": "night",
-      "caption": "아침에 도를 들으면\n저녁에 죽어도 좋다.\n\n— 공자, 논어 이인편\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #공자"
+      "caption": "아침에 도를 들으면\n저녁에 죽어도 좋다.\n\n— 공자, 논어 이인편\n\n그만큼 간절하게 알고 싶은 게 있다는 거,\n그게 사람을 움직이게 해.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #공자",
+      "memo": "그만큼 간절하게 알고 싶은 게 있다는 거,\n그게 사람을 움직이게 해."
     },
     {
       "id": "2027-01-19-day",
@@ -610,7 +646,7 @@
       "items": [
         "쓰기 전에 먼저 떼어 놓는다",
         "작은 돈을 우습게 보지 않는다",
-        "남에게 보여주려고 사지 않는다",
+        "남에게 보여 주려고 사지 않는다",
         "배우는 데는 아끼지 않는다",
         "빚으로 기분 내지 않는다",
         "시간을 돈처럼 쓴다"
@@ -620,7 +656,8 @@
         "#재테크"
       ],
       "template": "list",
-      "caption": "돈이 모이는 사람들의 6가지 습관\n\n1. 쓰기 전에 먼저 떼어 놓는다\n2. 작은 돈을 우습게 보지 않는다\n3. 남에게 보여주려고 사지 않는다\n4. 배우는 데는 아끼지 않는다\n5. 빚으로 기분 내지 않는다\n6. 시간을 돈처럼 쓴다\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #부자습관 #재테크"
+      "caption": "돈이 모이는 사람들의 6가지 습관\n\n1. 쓰기 전에 먼저 떼어 놓는다\n2. 작은 돈을 우습게 보지 않는다\n3. 남에게 보여 주려고 사지 않는다\n4. 배우는 데는 아끼지 않는다\n5. 빚으로 기분 내지 않는다\n6. 시간을 돈처럼 쓴다\n\n월급날 전에 한번 점검해 봐.\n지금 하고 있는 게 몇 개인지.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #부자습관 #재테크",
+      "memo": "월급날 전에 한번 점검해 봐.\n지금 하고 있는 게 몇 개인지."
     },
     {
       "id": "2027-01-19-night",
@@ -628,14 +665,15 @@
       "date": "2027-01-19",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "시련은 있어도\n\n실패는\n없다.",
       "author": "정주영",
       "source": "자서전 『시련은 있어도 실패는 없다』 (1991)",
       "key": "night-41",
       "template": "night",
-      "caption": "시련은 있어도\n\n실패는\n없다.\n\n— 정주영, 자서전 『시련은 있어도 실패는 없다』 (1991)\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #정주영"
+      "caption": "시련은 있어도\n\n실패는\n없다.\n\n— 정주영, 자서전 『시련은 있어도 실패는 없다』 (1991)\n\n오늘 넘어졌어도 끝난 게 아니야.\n시련은 있어도 실패는 없어.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #정주영",
+      "memo": "오늘 넘어졌어도 끝난 게 아니야.\n시련은 있어도 실패는 없어."
     },
     {
       "id": "2027-01-20-day",
@@ -648,7 +686,8 @@
       "key": "compare",
       "text": "남의 하이라이트랑\n내 비하인드를\n비교하지 마.\n\n다들 안 보이는 데서\n울고 있어.",
       "template": "note",
-      "caption": "남의 하이라이트랑\n내 비하인드를\n비교하지 마.\n\n다들 안 보이는 데서\n울고 있어.\n\n💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "남의 하이라이트랑\n내 비하인드를\n비교하지 마.\n\n다들 안 보이는 데서\n울고 있어.\n\n남들 잘 사는 것만 보이는 날엔\n휴대폰 잠깐 내려놓자.\n\n오늘 하루, 이 문장 하나만 들고 가자.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "남들 잘 사는 것만 보이는 날엔\n휴대폰 잠깐 내려놓자."
     },
     {
       "id": "2027-01-20-night",
@@ -656,14 +695,15 @@
       "date": "2027-01-20",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "멀리 내다보지 않으면\n반드시\n가까운 근심이 생긴다.",
       "author": "공자",
       "source": "논어 위령공편",
       "key": "night-42",
       "template": "night",
-      "caption": "멀리 내다보지 않으면\n반드시\n가까운 근심이 생긴다.\n\n— 공자, 논어 위령공편\n\n🔖 잠들기 전에 다시 보려면 저장\n📤 오늘 힘들었을 사람에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #공자"
+      "caption": "멀리 내다보지 않으면\n반드시\n가까운 근심이 생긴다.\n\n— 공자, 논어 위령공편\n\n오늘 일에 쫓겼다면\n잠들기 전에 한 달 뒤의 나를 그려 보자.\n\n자기 전에 한 번 더 보고 싶으면 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #공자",
+      "memo": "오늘 일에 쫓겼다면\n잠들기 전에 한 달 뒤의 나를 그려 보자."
     },
     {
       "id": "2027-01-21-day",
@@ -683,7 +723,8 @@
         "#스티브잡스"
       ],
       "template": "quote",
-      "caption": "앞을 보며\n점을 이을 수는 없다.\n지나고 나서야 이어진다.\n\nYou can't connect the dots looking forward; you can only connect them looking backwards.\n\n— 스티브 잡스, 스탠퍼드대 졸업 연설 (2005)\n\n💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #명언모음 #인생명언 #영어명언 #스티브잡스"
+      "caption": "앞을 보며\n점을 이을 수는 없다.\n지나고 나서야 이어진다.\n\nYou can't connect the dots looking forward; you can only connect them looking backwards.\n\n— 스티브 잡스, 스탠퍼드대 졸업 연설 (2005)\n\n지금 하는 일이 어디로 이어질지 몰라도 괜찮아.\n나중에 다 이어져.\n\n오늘 하루, 이 문장 하나만 들고 가자.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #명언 #인생명언 #스티브잡스",
+      "memo": "지금 하는 일이 어디로 이어질지 몰라도 괜찮아.\n나중에 다 이어져."
     },
     {
       "id": "2027-01-21-night",
@@ -691,14 +732,15 @@
       "date": "2027-01-21",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "동경하는 건\n오늘까지만 하자.\n\n넘어서려고\n여기 왔으니까.",
       "author": "오타니 쇼헤이",
       "source": "WBC 결승전 직전 라커룸 연설 (2023)",
       "key": "night-43",
       "template": "night",
-      "caption": "동경하는 건\n오늘까지만 하자.\n\n넘어서려고\n여기 왔으니까.\n\n— 오타니 쇼헤이, WBC 결승전 직전 라커룸 연설 (2023)\n\n💬 오늘 하루 버틴 나에게 한마디\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #오타니쇼헤이"
+      "caption": "동경하는 건\n오늘까지만 하자.\n\n넘어서려고\n여기 왔으니까.\n\n— 오타니 쇼헤이, WBC 결승전 직전 라커룸 연설 (2023)\n\n부러워만 하면 계속 그 자리야.\n넘어서 보자고 마음먹는 순간부터 달라져.\n\n오늘 유난히 힘들었을 누군가에게 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #오타니쇼헤이",
+      "memo": "부러워만 하면 계속 그 자리야.\n넘어서 보자고 마음먹는 순간부터 달라져."
     },
     {
       "id": "2027-01-22-day",
@@ -716,7 +758,8 @@
         "#삼국지"
       ],
       "template": "page",
-      "caption": "늙은 천리마는\n마구간에 엎드려 있어도\n뜻은 천 리 밖에 있고\n\n열사는 나이가 들어도\n큰 뜻이 그치지 않는다.\n\n— 조조, 「귀수수」\n\n💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #고전 #고전명언 #책속의한줄 #조조 #삼국지"
+      "caption": "늙은 천리마는\n마구간에 엎드려 있어도\n뜻은 천 리 밖에 있고\n\n열사는 나이가 들어도\n큰 뜻이 그치지 않는다.\n\n— 조조, 「귀수수」\n\n나이는 핑계가 안 돼.\n뜻이 있으면 언제든 시작이야.\n\n오늘 하루, 이 문장 하나만 들고 가자.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #고전 #책속의한줄 #조조 #삼국지",
+      "memo": "나이는 핑계가 안 돼.\n뜻이 있으면 언제든 시작이야."
     },
     {
       "id": "2027-01-22-night",
@@ -724,14 +767,15 @@
       "date": "2027-01-22",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "하늘의 때는\n땅의 이로움만 못하고\n땅의 이로움은\n사람의 화합만 못하다.",
       "author": "맹자",
       "source": "맹자 공손추 하",
       "key": "night-44",
       "template": "night",
-      "caption": "하늘의 때는\n땅의 이로움만 못하고\n땅의 이로움은\n사람의 화합만 못하다.\n\n— 맹자, 맹자 공손추 하\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #맹자"
+      "caption": "하늘의 때는\n땅의 이로움만 못하고\n땅의 이로움은\n사람의 화합만 못하다.\n\n— 『맹자』 공손추 하\n\n혼자 잘하는 것보다\n같이 가는 사람이 있을 때 더 멀리 가.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #맹자",
+      "memo": "혼자 잘하는 것보다\n같이 가는 사람이 있을 때 더 멀리 가."
     },
     {
       "id": "2027-01-23-day",
@@ -756,7 +800,8 @@
         "#제갈량"
       ],
       "template": "list",
-      "caption": "삼국지가 남긴 인생 문장 6개\n\n1. 사흘이면 사람이 달라진다 (여몽)\n2. 작은 선도 해라 (유비)\n3. 꾸미는 건 사람, 이루는 건 하늘\n4. 늙어도 뜻은 천 리 밖에 (조조)\n5. 인재는 세 번 찾아가 얻는다\n6. 고요해야 멀리 간다 (제갈량)\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #삼국지 #제갈량"
+      "caption": "삼국지가 남긴 인생 문장 6개\n\n1. 사흘이면 사람이 달라진다 (여몽)\n2. 작은 선도 해라 (유비)\n3. 꾸미는 건 사람, 이루는 건 하늘\n4. 늙어도 뜻은 천 리 밖에 (조조)\n5. 인재는 세 번 찾아가 얻는다\n6. 고요해야 멀리 간다 (제갈량)\n\n이 중에 지금 나한테 필요한 한 줄,\n댓글로 번호만 남겨 줘.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #삼국지 #제갈량",
+      "memo": "이 중에 지금 나한테 필요한 한 줄,\n댓글로 번호만 남겨 줘."
     },
     {
       "id": "2027-01-23-night",
@@ -764,14 +809,15 @@
       "date": "2027-01-23",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "뜻을\n높게 가져라.",
       "author": "손정의",
       "source": "손정의의 좌우명 (소프트뱅크 강연 · 저서)",
       "key": "night-45",
       "template": "night",
-      "caption": "뜻을\n높게 가져라.\n\n— 손정의, 손정의의 좌우명 (소프트뱅크 강연 · 저서)\n\n🔖 잠들기 전에 다시 보려면 저장\n📤 오늘 힘들었을 사람에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #손정의"
+      "caption": "뜻을\n높게 가져라.\n\n— 손정의, 손정의의 좌우명 (소프트뱅크 강연 · 저서)\n\n작게 생각하면 작게 끝나.\n오늘 밤엔 크게 그려 보자.\n\n자기 전에 한 번 더 보고 싶으면 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #손정의",
+      "memo": "작게 생각하면 작게 끝나.\n오늘 밤엔 크게 그려 보자."
     },
     {
       "id": "2027-01-24-day",
@@ -784,7 +830,8 @@
       "key": "rest",
       "text": "쉬는 것도\n가는 거야.\n\n오늘은 푹 자고\n내일 다시 걷자.",
       "template": "note",
-      "caption": "쉬는 것도\n가는 거야.\n\n오늘은 푹 자고\n내일 다시 걷자.\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "쉬는 것도\n가는 거야.\n\n오늘은 푹 자고\n내일 다시 걷자.\n\n일요일이야.\n쉬는 것도 계획의 일부야. 죄책감 갖지 마.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "일요일이야.\n쉬는 것도 계획의 일부야. 죄책감 갖지 마."
     },
     {
       "id": "2027-01-24-night",
@@ -792,14 +839,15 @@
       "date": "2027-01-24",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "책을 전부 믿을 거라면\n책이 없는 것이 낫다.",
       "author": "맹자",
       "source": "맹자 진심 하",
       "key": "night-46",
       "template": "night",
-      "caption": "책을 전부 믿을 거라면\n책이 없는 것이 낫다.\n\n— 맹자, 맹자 진심 하\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #맹자"
+      "caption": "책을 전부 믿을 거라면\n책이 없는 것이 낫다.\n\n— 『맹자』 진심 하\n\n좋은 말도 내 상황에 맞게 걸러 듣자.\n여기 올라오는 문장들도 그렇고.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #맹자",
+      "memo": "좋은 말도 내 상황에 맞게 걸러 듣자.\n여기 올라오는 문장들도 그렇고."
     },
     {
       "id": "2027-01-25-day",
@@ -820,7 +868,8 @@
         "#사마천"
       ],
       "template": "quote",
-      "caption": "제비와 참새가\n어찌 큰 기러기의\n뜻을 알겠는가.\n\nHow could a sparrow know the ambition of a great swan?\n\n— 진승, 사기 진섭세가\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #명언모음 #인생명언 #영어명언 #사기 #사마천"
+      "caption": "제비와 참새가\n어찌 큰 기러기의\n뜻을 알겠는가.\n\nHow could a sparrow know the ambition of a great swan?\n\n— 진승, 사기 진섭세가\n\n큰 꿈을 비웃는 사람이 있어도 괜찮아.\n그 사람은 아직 그 하늘을 못 봤을 뿐이야.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #명언 #인생명언 #사기 #사마천",
+      "memo": "큰 꿈을 비웃는 사람이 있어도 괜찮아.\n그 사람은 아직 그 하늘을 못 봤을 뿐이야."
     },
     {
       "id": "2027-01-25-night",
@@ -828,14 +877,15 @@
       "date": "2027-01-25",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "의심스러우면\n쓰지 말고,\n\n썼으면\n의심하지 마라.",
       "author": "이병철",
       "source": "인재 경영 원칙 '의인막용 용인물의'",
       "key": "night-47",
       "template": "night",
-      "caption": "의심스러우면\n쓰지 말고,\n\n썼으면\n의심하지 마라.\n\n— 이병철, 인재 경영 원칙 '의인막용 용인물의'\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #이병철"
+      "caption": "의심스러우면\n쓰지 말고,\n\n썼으면\n의심하지 마라.\n\n— 이병철, 인재 경영 원칙 '의인막용 용인물의'\n\n믿기로 했으면 끝까지 믿어 주자.\n사람도, 나 자신도.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #이병철",
+      "memo": "믿기로 했으면 끝까지 믿어 주자.\n사람도, 나 자신도."
     },
     {
       "id": "2027-01-26-day",
@@ -853,7 +903,8 @@
         "#노자"
       ],
       "template": "page",
-      "caption": "아름드리 나무도\n털끝 같은 싹에서 자라고\n구층 누대도\n한 줌 흙에서 올라간다.\n\n— 도덕경(64장)\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #고전 #고전명언 #책속의한줄 #도덕경 #노자"
+      "caption": "아름드리 나무도\n털끝 같은 싹에서 자라고\n구층 누대도\n한 줌 흙에서 올라간다.\n\n— 도덕경(64장)\n\n지금은 싹처럼 작아 보여도 괜찮아.\n다 거기서 시작했어.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #고전 #책속의한줄 #도덕경 #노자",
+      "memo": "지금은 싹처럼 작아 보여도 괜찮아.\n다 거기서 시작했어."
     },
     {
       "id": "2027-01-26-night",
@@ -861,14 +912,15 @@
       "date": "2027-01-26",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "푸른색은 쪽에서 나왔지만\n쪽보다 더 푸르다.",
       "author": "순자",
       "source": "순자 권학편",
       "key": "night-48",
       "template": "night",
-      "caption": "푸른색은 쪽에서 나왔지만\n쪽보다 더 푸르다.\n\n— 순자, 순자 권학편\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #순자"
+      "caption": "푸른색은 쪽에서 나왔지만\n쪽보다 더 푸르다.\n\n— 『순자』 권학편\n\n배운 걸 넘어서는 게\n가르쳐 준 사람에게 하는 가장 큰 보답이래.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #순자",
+      "memo": "배운 걸 넘어서는 게\n가르쳐 준 사람에게 하는 가장 큰 보답이래."
     },
     {
       "id": "2027-01-27-day",
@@ -893,7 +945,8 @@
         "#20대"
       ],
       "template": "list",
-      "caption": "20대에 알았으면 좋았을 7가지\n\n1. 꾸준함이 재능을 이긴다\n2. 모두에게 사랑받을 필요 없다\n3. 운동은 미래의 나에게 주는 돈이다\n4. 책 한 권이 인생을 바꾼다\n5. 혼자 있는 시간을 견뎌라\n6. 실패는 기록이지 낙인이 아니다\n7. 하고 싶으면 지금 해라\n\n📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #20대"
+      "caption": "20대에 알았으면 좋았을 7가지\n\n1. 꾸준함이 재능을 이긴다\n2. 모두에게 사랑받을 필요 없다\n3. 운동은 미래의 나에게 주는 돈이다\n4. 책 한 권이 인생을 바꾼다\n5. 혼자 있는 시간을 견뎌라\n6. 실패는 기록이지 낙인이 아니다\n7. 하고 싶으면 지금 해라\n\n20대가 아니어도 지금 알면 늦지 않아.\n저장해 두고 가끔 꺼내 봐.\n\n마음에 남은 줄이 있다면 댓글로 알려 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #20대",
+      "memo": "20대가 아니어도 지금 알면 늦지 않아.\n저장해 두고 가끔 꺼내 봐."
     },
     {
       "id": "2027-01-27-night",
@@ -901,14 +954,15 @@
       "date": "2027-01-27",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "공 하나에\n\n다음은\n없다.",
       "author": "김성근",
       "source": "좌우명 '일구이무'",
       "key": "night-49",
       "template": "night",
-      "caption": "공 하나에\n\n다음은\n없다.\n\n— 김성근, 좌우명 '일구이무'\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #김성근"
+      "caption": "공 하나에\n\n다음은\n없다.\n\n— 김성근, 좌우명 '일구이무'\n\n오늘 하루도 다시 오지 않아.\n그래서 하나하나 진심이었으면 해.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #김성근",
+      "memo": "오늘 하루도 다시 오지 않아.\n그래서 하나하나 진심이었으면 해."
     },
     {
       "id": "2027-01-28-day",
@@ -921,7 +975,8 @@
       "key": "proud",
       "text": "1년 전의 너는\n지금의 너를 보면\n분명 놀랄 거야.\n\n그러니까\n조금만 더.",
       "template": "note",
-      "caption": "1년 전의 너는\n지금의 너를 보면\n분명 놀랄 거야.\n\n그러니까\n조금만 더.\n\n🔖 저장해 두고 흔들릴 때 한 번 더\n📤 생각나는 사람 한 명에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #위로 #위로글귀 #감성글귀"
+      "caption": "1년 전의 너는\n지금의 너를 보면\n분명 놀랄 거야.\n\n그러니까\n조금만 더.\n\n1년 전 오늘 뭘 고민했는지 떠올려 봐.\n생각보다 많이 왔어.\n\n이 문장이 생각나는 사람이 있다면 보내 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #위로 #위로글귀",
+      "memo": "1년 전 오늘 뭘 고민했는지 떠올려 봐.\n생각보다 많이 왔어."
     },
     {
       "id": "2027-01-28-night",
@@ -929,14 +984,15 @@
       "date": "2027-01-28",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "작은 물줄기가 모이지 않으면\n강과 바다를 이룰 수 없다.",
       "author": "순자",
       "source": "순자 권학편",
       "key": "night-50",
       "template": "night",
-      "caption": "작은 물줄기가 모이지 않으면\n강과 바다를 이룰 수 없다.\n\n— 순자, 순자 권학편\n\n🔖 잠들기 전에 다시 보려면 저장\n📤 오늘 힘들었을 사람에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #순자"
+      "caption": "작은 물줄기가 모이지 않으면\n강과 바다를 이룰 수 없다.\n\n— 『순자』 권학편\n\n오늘 한 작은 일도\n어디 안 가고 다 모이고 있어.\n\n자기 전에 한 번 더 보고 싶으면 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #순자",
+      "memo": "오늘 한 작은 일도\n어디 안 가고 다 모이고 있어."
     },
     {
       "id": "2027-01-29-day",
@@ -956,7 +1012,8 @@
         "#마이클조던"
       ],
       "template": "quote",
-      "caption": "나는 살면서 실패하고\n또 실패했다.\n그래서 성공했다.\n\nI've failed over and over and over again in my life. And that is why I succeed.\n\n— 마이클 조던, 나이키 광고 〈Failure〉 (1997)\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #명언모음 #인생명언 #영어명언 #마이클조던"
+      "caption": "나는 살면서 실패하고\n또 실패했다.\n그래서 성공했다.\n\nI've failed over and over and over again in my life. And that is why I succeed.\n\n— 마이클 조던, 나이키 광고 〈Failure〉 (1997)\n\n실패한 횟수만큼 배운 게 있어.\n오늘 실패했다면 하나 배운 거야.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #명언 #인생명언 #마이클조던",
+      "memo": "실패한 횟수만큼 배운 게 있어.\n오늘 실패했다면 하나 배운 거야."
     },
     {
       "id": "2027-01-29-night",
@@ -964,14 +1021,15 @@
       "date": "2027-01-29",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "모든 것은\n\n기본에서\n시작한다.",
       "author": "손웅정",
       "source": "저서 『모든 것은 기본에서 시작한다』 (2021)",
       "key": "night-51",
       "template": "night",
-      "caption": "모든 것은\n\n기본에서\n시작한다.\n\n— 손웅정, 저서 『모든 것은 기본에서 시작한다』 (2021)\n\n🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #손웅정"
+      "caption": "모든 것은\n\n기본에서\n시작한다.\n\n— 손웅정, 저서 『모든 것은 기본에서 시작한다』 (2021)\n\n막힐 때는 기본으로 돌아가자.\n잘 자고, 잘 먹고, 하던 걸 다시.\n\n잘 자. 내일 아침에 또 올게.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #손웅정",
+      "memo": "막힐 때는 기본으로 돌아가자.\n잘 자고, 잘 먹고, 하던 걸 다시."
     },
     {
       "id": "2027-01-30-day",
@@ -989,7 +1047,8 @@
         "#일신우일신"
       ],
       "template": "page",
-      "caption": "진실로 하루를 새롭게 했다면\n날마다 새롭게 하고\n또 날마다 새롭게 하라.\n\n— 대학(전 2장)\n\n💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #고전 #고전명언 #책속의한줄 #대학 #일신우일신"
+      "caption": "진실로 하루를 새롭게 했다면\n날마다 새롭게 하고\n또 날마다 새롭게 하라.\n\n— 대학(전 2장)\n\n어제보다 조금만 새로우면 돼.\n오늘은 뭐 하나 바꿔 볼까?\n\n오늘 하루, 이 문장 하나만 들고 가자.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #고전 #책속의한줄 #대학 #일신우일신",
+      "memo": "어제보다 조금만 새로우면 돼.\n오늘은 뭐 하나 바꿔 볼까?"
     },
     {
       "id": "2027-01-30-night",
@@ -997,14 +1056,15 @@
       "date": "2027-01-30",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "아는 것을 안다 하고\n모르는 것을 모른다 하는 것,\n그것이 아는 것이다.",
       "author": "공자",
       "source": "논어 위정편",
       "key": "night-52",
       "template": "night",
-      "caption": "아는 것을 안다 하고\n모르는 것을 모른다 하는 것,\n그것이 아는 것이다.\n\n— 공자, 논어 위정편\n\n📤 말로 못 한 응원, 이 글로 대신\n🔖 저장\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #공자"
+      "caption": "아는 것을 안다 하고\n모르는 것을 모른다 하는 것,\n그것이 아는 것이다.\n\n— 공자, 논어 위정편\n\n모른다고 말하는 게\n배움의 시작이더라.\n\n오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #공자",
+      "memo": "모른다고 말하는 게\n배움의 시작이더라."
     },
     {
       "id": "2027-01-31-day",
@@ -1015,7 +1075,7 @@
       "format": "image",
       "check": true,
       "key": "list-laozi",
-      "title": "도덕경이 알려주는\n조용히 강해지는 법",
+      "title": "도덕경이 알려 주는\n조용히 강해지는 법",
       "items": [
         "물처럼 낮은 곳으로 흘러라",
         "남을 이기면 힘, 나를 이기면 강함",
@@ -1029,7 +1089,8 @@
         "#노자"
       ],
       "template": "list",
-      "caption": "도덕경이 알려주는 조용히 강해지는 법\n\n1. 물처럼 낮은 곳으로 흘러라\n2. 남을 이기면 힘, 나를 이기면 강함\n3. 만족을 아는 사람이 부자다\n4. 큰 그릇은 늦게 완성된다\n5. 어려운 일은 쉬운 데서 시작된다\n6. 천 리 길도 발밑에서 시작된다\n\n🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #좋은글귀 #인생조언 #저장각 #도덕경 #노자"
+      "caption": "도덕경이 알려 주는 조용히 강해지는 법\n\n1. 물처럼 낮은 곳으로 흘러라\n2. 남을 이기면 힘, 나를 이기면 강함\n3. 만족을 아는 사람이 부자다\n4. 큰 그릇은 늦게 완성된다\n5. 어려운 일은 쉬운 데서 시작된다\n6. 천 리 길도 발밑에서 시작된다\n\n1월 마지막 날이야.\n한 달 동안 같이 와 줘서 고마워.\n\n필요한 날 다시 꺼내 보게 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #저장각 #인생조언 #도덕경 #노자",
+      "memo": "1월 마지막 날이야.\n한 달 동안 같이 와 줘서 고마워."
     },
     {
       "id": "2027-01-31-night",
@@ -1037,14 +1098,15 @@
       "date": "2027-01-31",
       "slot": "night",
       "time_kst": "21:00",
-      "format": "reel",
+      "format": "image",
       "check": true,
       "text": "에라 모르겠다.\n\n일단\n해 보자.",
       "author": "리처드 브랜슨",
       "source": "저서 『Screw It, Let's Do It』 (2006)",
       "key": "night-53",
       "template": "night",
-      "caption": "에라 모르겠다.\n\n일단\n해 보자.\n\n— 리처드 브랜슨, 저서 『Screw It, Let's Do It』 (2006)\n\n🔖 잠들기 전에 다시 보려면 저장\n📤 오늘 힘들었을 사람에게 보내 줘\n\n상상하고 행동해라. 현실로 돌아올 것이다.\nImagine it. Act on it. It will come back as your reality.\n@imaginereality.mind\n\n#명언 #좋은글 #글귀 #동기부여 #오늘의명언 #자기계발 #상상의힘 #imaginereality #밤에읽는글 #새벽감성 #명언릴스 #리처드브랜슨"
+      "caption": "에라 모르겠다.\n\n일단\n해 보자.\n\n— 리처드 브랜슨, 저서 『Screw It, Let's Do It』 (2006)\n\n고민만 하다 1월이 끝났다면\n2월 첫날은 그냥 해 보자.\n\n자기 전에 한 번 더 보고 싶으면 저장해 둬.\n\n#좋은글 #글귀 #오늘의문장 #상상의힘 #밤에읽는글 #위로 #리처드브랜슨",
+      "memo": "고민만 하다 1월이 끝났다면\n2월 첫날은 그냥 해 보자."
     }
   ]
 }

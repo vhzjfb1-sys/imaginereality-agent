@@ -16,6 +16,7 @@ import sys
 from . import plan as planner
 from . import publish
 from .design import OUT, apply, night_layers, render_day
+from .captions import build_caption
 from .reel import render_reel
 
 
@@ -60,7 +61,9 @@ def cmd_post(a):
     if post["id"] in log and not a.force:
         print(f"이미 발행됨: {post['id']} -> {log[post['id']]}")
         return
-    is_reel = post.get("format") == "reel"
+    post["format"] = "image"                     # 낮·밤 모두 이미지 게시물
+    post["caption"] = build_caption(post, cfg)   # 캡션은 항상 최신 규칙으로
+    is_reel = False
     media = render_reel(post) if is_reel else render_day(post)
     print(f"[{post['id']}] {'릴스' if is_reel else '이미지'}({post['template']})\n파일: {media}")
     if not post.get("check", True):

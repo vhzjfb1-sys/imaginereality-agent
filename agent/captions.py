@@ -1,31 +1,45 @@
-"""캡션: 본문(카드와 같은 글) → 출처 → 저장·공유 유도 한 줄 → 슬로건 → 해시태그."""
+"""캡션: 카드 글 → 출처 → 운영자 한마디(memo) → 한 줄 권유 → 해시태그.
+
+사람이 직접 운영하는 계정처럼 보이게:
+- 영어 슬로건·핸들 반복, 이모지 나열 같은 '봇 냄새'는 뺀다.
+- memo 는 운영자가 독자에게 건네는 1~3줄 반말. 카드 글을 반복하지 말고 오늘 장면에 붙인다.
+- 해시태그는 8개 안팎만.
+"""
 import hashlib
 
 CTA_DAY = [
-    "🔖 다시 꺼내 보려면 저장\n📤 이 말이 필요한 사람에게 공유",
-    "🔖 저장해 두고 흔들릴 때 한 번 더\n📤 생각나는 사람 한 명에게 보내 줘",
-    "💬 마음에 남은 문장 번호를 댓글로\n🔖 저장해 두기",
-    "📤 같이 읽고 싶은 사람 태그\n🔖 저장해 두면 필요할 때 보인다",
+    "필요한 날 다시 꺼내 보게 저장해 둬.",
+    "이 문장이 생각나는 사람이 있다면 보내 줘.",
+    "오늘 하루, 이 문장 하나만 들고 가자.",
+    "마음에 남은 줄이 있다면 댓글로 알려 줘.",
 ]
 CTA_NIGHT = [
-    "🔖 잠들기 전에 다시 보려면 저장\n📤 오늘 힘들었을 사람에게 보내 줘",
-    "💬 오늘 하루 버틴 나에게 한마디\n🔖 저장해 두기",
-    "📤 말로 못 한 응원, 이 글로 대신\n🔖 저장",
-    "🔖 내일 아침에 다시 보려면 저장\n📤 공유해서 같이 버티기",
+    "자기 전에 한 번 더 보고 싶으면 저장해 둬.",
+    "오늘 유난히 힘들었을 누군가에게 보내 줘.",
+    "오늘 하루 어땠는지, 편하게 한 줄 남겨 줘.",
+    "잘 자. 내일 아침에 또 올게.",
 ]
 
-TAGS_BASE = ["#명언", "#좋은글", "#글귀", "#동기부여", "#오늘의명언", "#자기계발", "#상상의힘", "#imaginereality"]
+TAGS_BASE = ["#좋은글", "#글귀", "#오늘의문장", "#상상의힘"]
 TAGS = {
-    "quote": ["#명언모음", "#인생명언", "#영어명언"],
-    "page": ["#고전", "#고전명언", "#책속의한줄"],
-    "list": ["#좋은글귀", "#인생조언", "#저장각"],
-    "note": ["#위로", "#위로글귀", "#감성글귀"],
-    "night": ["#밤에읽는글", "#새벽감성", "#명언릴스"],
+    "quote": ["#명언", "#인생명언"],
+    "page": ["#고전", "#책속의한줄"],
+    "list": ["#저장각", "#인생조언"],
+    "note": ["#위로", "#위로글귀"],
+    "night": ["#밤에읽는글", "#위로"],
 }
 
 
 def _pick(options, key):
     return options[int(hashlib.md5(key.encode()).hexdigest(), 16) % len(options)]
+
+
+def _cite(who, src):
+    if who and src:
+        if src.startswith(who + " "):          # "맹자", "맹자 이루 상" → 『맹자』 이루 상
+            return f"— 『{who}』{src[len(who):]}"
+        return f"— {who}, {src}"
+    return f"— {who or src}" if (who or src) else ""
 
 
 def body(post):
@@ -34,24 +48,22 @@ def body(post):
     s = post["text"]
     if post.get("en"):
         s += "\n\n" + post["en"].replace("\n", " ")
-    who = post.get("author")
-    src = post.get("source")
-    if who and src:
-        s += f"\n\n— {who}, {src}"
-    elif who:
-        s += f"\n\n— {who}"
-    elif src:
-        s += f"\n\n— {src}"
-    return s
+    c = _cite(post.get("author"), post.get("source"))
+    return s + ("\n\n" + c if c else "")
 
 
 def build_caption(post, cfg):
-    cta = _pick(CTA_NIGHT if post["slot"] == "night" else CTA_DAY, post["id"])
+    night = post["slot"] == "night"
+    parts = [body(post)]
+    if post.get("memo"):
+        parts.append(post["memo"].strip())
+    parts.append(_pick(CTA_NIGHT if night else CTA_DAY, post["id"]))
     tags = TAGS_BASE + TAGS.get(post["template"], []) + post.get("tags", [])
-    if post.get("author") and post["template"] == "night":
+    if post.get("author") and not post.get("tags"):
         tags.append("#" + post["author"].replace(" ", ""))
     seen, uniq = set(), []
     for t in tags:
         if t not in seen:
             seen.add(t); uniq.append(t)
-    return f"{body(post)}\n\n{cta}\n\n{cfg['slogan_ko']}\n{cfg['slogan_en']}\n{cfg['handle']}\n\n{' '.join(uniq[:20])}"
+    parts.append(" ".join(uniq[:9]))
+    return "\n\n".join(parts)

@@ -325,11 +325,12 @@ DAY = {"quote": t_quote, "note": t_note, "page": t_page, "list": t_list}
 def night_layers(p, size=REEL):
     """검정 배경 + 줄별 알파 레이어. 반환: (배경, [(알파 L 이미지, 색)])"""
     W, H = size
+    feed = H < 1500
     rng = np.random.default_rng(1)
     g = rng.normal(0, 2.2, (H, W)).astype(np.float32)
     bg = _img(np.stack([8 + g, 8 + g, 9 + g], -1))
     lines = split(p["text"])
-    fs = fit_size(lines, SERIF, 54, W - 200, 40)
+    fs = fit_size(lines, SERIF, 52 if feed else 54, W - 200, 36)
     fb = font(SERIF, fs)
     gap = fs * 1.9
     block = len(lines) * gap + (150 if p.get("author") else 0)
@@ -349,8 +350,14 @@ def night_layers(p, size=REEL):
             da.text((W / 2, y + 128), p["source"], font=font(SERIF, 30), fill=200, anchor="ma")
         layers.append((a, (150, 148, 144)))
     h = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(h).text((W / 2, H - 260), "@imaginereality.mind", font=font(ITALIC, 30), fill=255, anchor="ms")
+    ImageDraw.Draw(h).text((W / 2, H - (96 if feed else 260)), "@imaginereality.mind", font=font(ITALIC, 30), fill=255, anchor="ms")
     layers.append((h, (90, 88, 86)))
+    if feed:  # 밤 피드 카드: 위쪽에 작은 머리글
+        t = Image.new("L", (W, H), 0)
+        dt_ = ImageDraw.Draw(t)
+        dt_.text((W / 2, 118), "잠들기 전, 한 문장", font=font(SERIF, 30), fill=255, anchor="ma")
+        dt_.line((W / 2 - 22, 178, W / 2 + 22, 178), fill=255, width=2)
+        layers.append((t, (120, 118, 114)))
     return bg, layers
 
 
@@ -365,8 +372,14 @@ def apply(bg, layers, amounts=None):
     return _img(out)
 
 
+def t_night(p):
+    """밤: 검정 배경 명조 카드 (피드 4:5 이미지)."""
+    bg, layers = night_layers(p, FEED)
+    return apply(bg, layers)
+
+
 def render_day(p, path=None) -> Path:
-    img = DAY[p["template"]](p)
+    img = t_night(p) if p["template"] == "night" else DAY[p["template"]](p)
     OUT.mkdir(exist_ok=True)
     path = path or OUT / f"{p['id']}.jpg"
     img.save(path, quality=93)

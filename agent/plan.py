@@ -2,7 +2,7 @@
 
 - 낮(이미지): 템플릿 quote → page → list → note 순서로 돈다. 글은 agent/library.py 에서 차례로 꺼낸다.
   SPECIAL_DAY 에 있는 날짜는 그 글을 먼저 쓴다 (12월 첫날 인사, 연말, 새해 등).
-- 밤(릴스): 검정 배경 영상. 고전 → 인물 → … 섞인 순서(library.night_items).
+- 밤(이미지): 검정 배경 명조 카드 "잠들기 전, 한 문장". 고전 → 인물 → … 섞인 순서(library.night_items).
 - 라이브러리가 바닥나면(2월 이후) Claude 가 같은 형식으로 새 글을 기획한다. 그 글은 check=False 로
   표시해서 사람이 출처를 한 번 확인하게 한다.
 """
@@ -69,7 +69,7 @@ def _post(date: dt.date, slot: str, item: dict, cfg, check=True):
         "date": date.isoformat(),
         "slot": slot,
         "time_kst": cfg["slots"][slot]["time"],
-        "format": "reel" if slot == "night" else "image",
+        "format": "image",
         "check": check,
         **item,
     }
@@ -87,6 +87,7 @@ class DayItem(BaseModel):
     source: str            # quote/page: 책·편명·연설·연도
     title: str             # list 만 (2줄, \n)
     items: list[str]       # list 만 (6~7개)
+    memo: str              # 캡션에 붙는 운영자 한마디 (반말 1~3줄)
 
 
 class NightItem(BaseModel):
@@ -94,6 +95,7 @@ class NightItem(BaseModel):
     text: str
     author: str            # 계정 자체 문장이면 빈 문자열
     source: str
+    memo: str
 
 
 class MonthPlan(BaseModel):
@@ -117,7 +119,8 @@ def generate_with_claude(year, month, cfg, start_day=1):
     want = {d: DAY_TEMPLATES[(k0 + i) % 4] for i, d in enumerate(range(start_day, n + 1))}
     guide = (ROOT / "content" / "COPY_GUIDE.md").read_text(encoding="utf-8")
     prompt = f"""너는 인스타그램 동기부여 계정 {cfg['handle']} 의 에디터다. 슬로건: "{cfg['slogan_ko']}"
-{year}년 {month}월 {start_day}일~{n}일, 하루 2개(낮 이미지 1, 밤 릴스 1)를 기획하라.
+{year}년 {month}월 {start_day}일~{n}일, 하루 2개(낮 이미지 1, 밤 이미지 1)를 기획하라.
+낮 = 하루를 여는 문장(등 떠미는 사람), 밤 = 잠들기 전 한 문장(옆에 앉아 주는 사람).
 
 [낮] 날짜별 템플릿이 정해져 있다: {', '.join(f'{d}일={t}' for d, t in want.items())}
 - quote: 짧은 명언. text=한국어(2~3줄, 한 줄 17자 이하), en=영어 원문(서양 인물) 또는 영어 번역(동양 고전), author/author_en/source 필수.
@@ -126,7 +129,11 @@ def generate_with_claude(year, month, cfg, start_day=1):
 - list: title(2줄, \\n 구분) + items 6~7개(각 18자 이하). 저장하고 싶어지는 생활 지혜·고전 정리·습관 목록.
 - note: 손글씨 편지. 반말 위로/응원, 4~6줄, 한 줄 10자 이하.
 해당 템플릿이 아닌 필드는 빈 문자열/빈 목록.
-[밤] 검정 배경 릴스 문장. 고전 명언, 실존 인물 명언, 계정 자체 문장(author 빈 문자열)을 섞는다. 2~5줄, 한 줄 16자 이하.
+[밤] 검정 배경 카드 문장. 고전 명언, 실존 인물 명언, 계정 자체 문장(author 빈 문자열)을 섞는다. 2~5줄, 한 줄 16자 이하.
+
+[memo] 모든 글에 캡션용 '운영자 한마디'를 붙인다. 실제 사람이 쓰는 반말 1~3줄(줄마다 
+).
+카드 글을 되풀이하지 말고 요일·계절·그날의 장면에 붙여라. 지어낸 개인 경험담, 이모지, 광고 톤 금지.
 
 반드시 지킬 것
 - 인물·고전 문장은 실제로 존재하고 출처(책·편명·연설·연도)를 댈 수 있는 것만. 엉뚱한 사람에게 붙은 명언 금지.

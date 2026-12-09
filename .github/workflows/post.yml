@@ -4,7 +4,7 @@ on:
   schedule:
     # GitHub 예약 실행은 보통 5~20분 늦게 시작되므로 조금 일찍 건다
     - cron: "47 22 * * *"   # 매일 07:47 KST → 낮 이미지 (출근길 08시대)
-    - cron: "47 11 * * *"   # 매일 20:47 KST → 밤 검정 릴스 (21시대, 하루 중 이용 최고점)
+    - cron: "47 11 * * *"   # 매일 20:47 KST → 밤 검정 카드 이미지 (21시대, 하루 중 이용 최고점)
   workflow_dispatch:
     inputs:
       date: { description: "YYYY-MM-DD (비우면 오늘)", required: false }

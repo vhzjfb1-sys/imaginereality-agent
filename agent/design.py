@@ -362,7 +362,7 @@ def night_layers(p, size=REEL):
     if feed:  # 밤 피드 카드: 위쪽에 작은 머리글
         t = Image.new("L", (W, H), 0)
         dt_ = ImageDraw.Draw(t)
-        dt_.text((W / 2, 118), "잠들기 전, 한 문장", font=font(SERIF, 30), fill=255, anchor="ma")
+        dt_.text((W / 2, 118), "하루를 닫는 문장", font=font(SERIF, 30), fill=255, anchor="ma")
         dt_.line((W / 2 - 22, 178, W / 2 + 22, 178), fill=255, width=2)
         layers.append((t, (120, 118, 114)))
     return bg, layers

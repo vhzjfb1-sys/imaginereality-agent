@@ -7,11 +7,8 @@
     "day": {
       "time": "08:00"
     },
-    "noon": {
-      "time": "12:30"
-    },
     "night": {
-      "time": "21:00"
+      "time": "19:00"
     }
   },
   "image_size": [

@@ -25,8 +25,8 @@ def now_kst(cfg):
 
 
 def slot_now(now):
-    """KST 시각으로 슬롯 결정: ~11시 아침, ~16시 점심, 그 뒤 밤."""
-    return "day" if now.hour < 11 else "noon" if now.hour < 16 else "night"
+    """KST 시각으로 슬롯 결정: 13시 전 아침, 그 뒤 저녁."""
+    return "day" if now.hour < 13 else "night"
 
 
 def cmd_plan(a):

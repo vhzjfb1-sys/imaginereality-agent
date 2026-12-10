@@ -82,6 +82,33 @@ def cmd_post(a):
     print(f"발행 완료 media_id={media_id}")
 
 
+def cmd_wait(a):
+    """예약 실행이 일찍 오면 발행 시각까지 기다린다. 이미 발행됐으면 SKIP=1 을 남긴다.
+    (GitHub 예약 실행은 늦게 시작될 때가 많아서 여러 번 일찍 걸어 두고, 여기서 시각을 맞춘다.)"""
+    import os
+    import time
+    cfg = planner.load_cfg()
+    now = now_kst(cfg)
+    slot = a.slot or ("day" if now.hour < 15 else "night")
+    date = a.date or now.date().isoformat()
+    pid = f"{date}-{slot}"
+    env = os.environ.get("GITHUB_ENV")
+    if pid in publish.load_log():
+        print(f"이미 발행됨: {pid} → 이번 실행은 건너뜀")
+        if env:
+            with open(env, "a") as f:
+                f.write("SKIP=1\n")
+        return
+    hh, mm = map(int, cfg["slots"][slot]["time"].split(":"))
+    target = now.replace(hour=hh, minute=mm, second=0, microsecond=0) - dt.timedelta(seconds=a.lead)
+    wait = (target - now).total_seconds()
+    if date == now.date().isoformat() and 0 < wait <= a.max_wait * 60:
+        print(f"{pid}: {int(wait // 60)}분 {int(wait % 60)}초 기다렸다가 발행")
+        time.sleep(wait)
+    else:
+        print(f"{pid}: 바로 발행")
+
+
 def cmd_media(a):
     for m in publish.list_media():
         print(m.get("timestamp"), m.get("permalink"), (m.get("caption") or "")[:40].replace("\n", " "))
@@ -100,6 +127,9 @@ def main(argv=None):
     p.set_defaults(fn=cmd_render)
     p = sp.add_parser("post"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "night"])
     p.add_argument("--dry-run", action="store_true"); p.add_argument("--force", action="store_true"); p.set_defaults(fn=cmd_post)
+    p = sp.add_parser("wait"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "night"])
+    p.add_argument("--lead", type=int, default=60, help="발행 시각보다 몇 초 먼저 깨어날지 (렌더·업로드 시간)")
+    p.add_argument("--max-wait", type=int, default=150, help="최대 대기(분)"); p.set_defaults(fn=cmd_wait)
     p = sp.add_parser("media"); p.set_defaults(fn=cmd_media)
     p = sp.add_parser("refresh-token"); p.set_defaults(fn=cmd_refresh)
     a = ap.parse_args(argv)

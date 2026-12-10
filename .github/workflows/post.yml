@@ -2,9 +2,17 @@ name: Instagram 자동 발행 (하루 2회)
 
 on:
   schedule:
-    # GitHub 예약 실행은 보통 5~20분 늦게 시작되므로 조금 일찍 건다
-    - cron: "47 22 * * *"   # 매일 07:47 KST → 낮 이미지 (출근길 08시대)
-    - cron: "47 11 * * *"   # 매일 20:47 KST → 밤 검정 카드 이미지 (21시대, 하루 중 이용 최고점)
+    # GitHub 예약 실행은 몇 분~몇 시간 늦게 시작될 수 있어서 일찍, 여러 번 건다.
+    # 일찍 시작된 실행은 발행 시각(08:00 / 21:00 KST)까지 기다렸다가 올리고,
+    # 이미 올라갔으면 나머지 실행은 건너뛴다 (python -m agent wait).
+    - cron: "40 21 * * *"   # 06:40 KST  낮
+    - cron: "10 22 * * *"   # 07:10 KST  낮
+    - cron: "35 22 * * *"   # 07:35 KST  낮
+    - cron: "30 0 * * *"    # 09:30 KST  낮 (앞의 실행이 모두 밀렸을 때 보험)
+    - cron: "40 10 * * *"   # 19:40 KST  밤
+    - cron: "10 11 * * *"   # 20:10 KST  밤
+    - cron: "35 11 * * *"   # 20:35 KST  밤
+    - cron: "30 13 * * *"   # 22:30 KST  밤 (보험)
   workflow_dispatch:
     inputs:
       date: { description: "YYYY-MM-DD (비우면 오늘)", required: false }
@@ -22,9 +30,16 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: sudo apt-get update -y && sudo apt-get install -y ffmpeg
       - run: pip install -r requirements.txt
+      - name: 발행 시각까지 대기 (이미 올라갔으면 건너뜀)
+        run: |
+          ARGS=""
+          [ -n "${{ inputs.date }}" ] && ARGS="$ARGS --date ${{ inputs.date }}"
+          [ -n "${{ inputs.slot }}" ] && ARGS="$ARGS --slot ${{ inputs.slot }}"
+          python -m agent wait $ARGS
+          git pull -q || true
       - name: 카드 이미지 렌더 (공개 URL 준비)
+        if: env.SKIP != '1'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
@@ -40,6 +55,7 @@ jobs:
           git push
           sleep 20
       - name: Instagram 발행
+        if: env.SKIP != '1'
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -47,7 +63,7 @@ jobs:
           PUBLIC_BASE_URL: ${{ vars.PUBLIC_BASE_URL }}
         run: python -m agent post $ARGS
       - name: 발행 기록 저장
-        if: always()
+        if: always() && env.SKIP != '1'
         run: |
           git add content/posted.json || true
           git commit -m "posted: $(date -u +%FT%H%M)" || true

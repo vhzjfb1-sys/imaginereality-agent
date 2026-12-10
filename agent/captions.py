@@ -13,6 +13,12 @@ CTA_DAY = [
     "오늘 하루, 이 문장 하나만 들고 가자.",
     "마음에 남은 줄이 있다면 댓글로 알려 줘.",
 ]
+CTA_NOON = [
+    "까먹기 전에 저장해 두고 하나씩 해 봐.",
+    "이거 같이 하고 싶은 사람 태그해 줘.",
+    "몇 번이 제일 와닿았는지 댓글로 알려 줘.",
+    "저장해 두고 일주일 뒤에 몇 개 했는지 체크해 보자.",
+]
 CTA_NIGHT = [
     "자기 전에 한 번 더 보고 싶으면 저장해 둬.",
     "오늘 유난히 힘들었을 누군가에게 보내 줘.",
@@ -25,6 +31,7 @@ TAGS = {
     "quote": ["#명언", "#인생명언"],
     "page": ["#고전", "#책속의한줄"],
     "list": ["#저장각", "#인생조언"],
+    "hook": ["#저장각", "#성공습관", "#자기계발"],
     "note": ["#위로", "#위로글귀"],
     "night": ["#밤에읽는글", "#위로"],
 }
@@ -43,7 +50,7 @@ def _cite(who, src):
 
 
 def body(post):
-    if post["template"] == "list":
+    if post["template"] in ("list", "hook"):
         return post["title"].replace("\n", " ") + "\n\n" + "\n".join(f"{i + 1}. {t}" for i, t in enumerate(post["items"]))
     s = post["text"]
     if post.get("en"):
@@ -57,7 +64,8 @@ def build_caption(post, cfg):
     parts = [body(post)]
     if post.get("memo"):
         parts.append(post["memo"].strip())
-    parts.append(_pick(CTA_NIGHT if night else CTA_DAY, post["id"]))
+    cta = CTA_NIGHT if night else CTA_NOON if post["slot"] == "noon" else CTA_DAY
+    parts.append(_pick(cta, post["id"]))
     tags = TAGS_BASE + TAGS.get(post["template"], []) + post.get("tags", [])
     if post.get("author") and not post.get("tags"):
         tags.append("#" + post["author"].replace(" ", ""))

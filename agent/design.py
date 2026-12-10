@@ -280,8 +280,8 @@ def t_page(p):
     return drop_shadow(bg, page, (40, -60), blur=16, offset=(6, 10), strength=0.4).convert("RGB")
 
 
-def t_list(p):
-    """수채화지 + 형광펜 제목 + 번호 목록."""
+def t_list(p, label=None):
+    """수채화지 + 형광펜 제목 + 번호 목록. label 이 있으면 맨 위에 작은 머리글."""
     W, H = FEED
     bg = watercolor_paper(W, H)
     hl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -291,18 +291,20 @@ def t_list(p):
 
     x = 150
     title = split(p["title"])
-    ft = font(SERIF_B, 66)
+    ft = font(SERIF_B, fit_size(title, SERIF_B, 66, W - 2 * x - 20, 54))
     y = 190
+    if label:
+        dt.text((x, 118), label, font=font(SERIF, 30), fill=(110, 106, 100))
     for ln in title:
         w = text_w(ft, ln)
-        dh.rectangle([x - 8, y + 4, x + w + 10, y + 82], fill=(255, 236, 170, 200))
+        dh.rectangle([x - 8, y + 4, x + w + 10, y + ft.size + 16], fill=(255, 236, 170, 200))
         dt.text((x, y), ln, font=ft, fill=INK)
         y += 100
     items = p["items"]
-    fi_size = fit_size([f"{i + 1}. {t}" for i, t in enumerate(items)], SERIF, 42, W - 2 * x, 34)
+    fi_size = fit_size([f"{i + 1}. {t}" for i, t in enumerate(items)], SERIF, 46 if label else 42, W - 2 * x, 34)
     fi = font(SERIF, fi_size)
-    y += 60
-    gap = min(92, (1180 - y) / max(len(items), 1))
+    y += 90 if label else 60
+    gap = min(130 if label else 92, (1180 - y) / max(len(items), 1))
     for i, it in enumerate(items):
         s = f"{i + 1}. {it}"
         w = text_w(fi, s)
@@ -317,7 +319,12 @@ def t_list(p):
     return bg.convert("RGB")
 
 
-DAY = {"quote": t_quote, "note": t_note, "page": t_page, "list": t_list}
+def t_hook(p):
+    """점심: 후킹 제목 리스트 (오늘의 저장 리스트)."""
+    return t_list(p, label="오늘의 저장 리스트")
+
+
+DAY = {"quote": t_quote, "note": t_note, "page": t_page, "list": t_list, "hook": t_hook}
 
 
 # ───────────────────────── 밤 (릴스) ─────────────────────────

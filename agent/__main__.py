@@ -24,6 +24,11 @@ def now_kst(cfg):
     return dt.datetime.now(dt.timezone(dt.timedelta(hours=cfg["timezone_offset_hours"])))
 
 
+def slot_now(now):
+    """KST 시각으로 슬롯 결정: ~11시 아침, ~16시 점심, 그 뒤 밤."""
+    return "day" if now.hour < 11 else "noon" if now.hour < 16 else "night"
+
+
 def cmd_plan(a):
     y, m = map(int, a.month.split("-"))
     out, posts = planner.build_month(y, m, start_day=a.start, use_claude=not a.no_claude)
@@ -50,7 +55,7 @@ def cmd_post(a):
     cfg = planner.load_cfg()
     now = now_kst(cfg)
     date = a.date or now.date().isoformat()
-    slot = a.slot or ("day" if now.hour < 15 else "night")
+    slot = a.slot or slot_now(now)
     post = planner.find_post(date, slot)
     if not post:
         y, m = int(date[:4]), int(date[5:7])
@@ -89,7 +94,7 @@ def cmd_wait(a):
     import time
     cfg = planner.load_cfg()
     now = now_kst(cfg)
-    slot = a.slot or ("day" if now.hour < 15 else "night")
+    slot = a.slot or slot_now(now)
     date = a.date or now.date().isoformat()
     pid = f"{date}-{slot}"
     env = os.environ.get("GITHUB_ENV")
@@ -125,9 +130,9 @@ def main(argv=None):
     p.add_argument("--no-claude", action="store_true"); p.set_defaults(fn=cmd_plan)
     p = sp.add_parser("render"); p.add_argument("month"); p.add_argument("--reels", action="store_true", help="릴스 영상도 렌더")
     p.set_defaults(fn=cmd_render)
-    p = sp.add_parser("post"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "night"])
+    p = sp.add_parser("post"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "noon", "night"])
     p.add_argument("--dry-run", action="store_true"); p.add_argument("--force", action="store_true"); p.set_defaults(fn=cmd_post)
-    p = sp.add_parser("wait"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "night"])
+    p = sp.add_parser("wait"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "noon", "night"])
     p.add_argument("--lead", type=int, default=60, help="발행 시각보다 몇 초 먼저 깨어날지 (렌더·업로드 시간)")
     p.add_argument("--max-wait", type=int, default=150, help="최대 대기(분)"); p.set_defaults(fn=cmd_wait)
     p = sp.add_parser("media"); p.set_defaults(fn=cmd_media)

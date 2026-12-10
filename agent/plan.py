@@ -14,6 +14,7 @@ from pathlib import Path
 from pydantic import BaseModel
 
 from . import library as lib
+from .hooks import HOOK_START, noon_items
 from .captions import build_caption
 from .design import DAY_TEMPLATES
 
@@ -57,9 +58,13 @@ def _library_schedule():
 
 
 def _number(date: dt.date, slot: str) -> int:
+    """게시 순번 (12/8 1개, 12/9~12/10 하루 2개, 12/11부터 하루 3개)."""
     if date == START:
         return 1
-    return (date - FIRST_NIGHT).days * 2 + (2 if slot == "day" else 3)
+    if date < HOOK_START:
+        return (date - FIRST_NIGHT).days * 2 + (2 if slot == "day" else 3)
+    base = 5 + (date - HOOK_START).days * 3
+    return base + {"day": 1, "noon": 2, "night": 3}[slot]
 
 
 def _post(date: dt.date, slot: str, item: dict, cfg, check=True):
@@ -98,8 +103,16 @@ class NightItem(BaseModel):
     memo: str
 
 
+class NoonItem(BaseModel):
+    day: int
+    title: str             # 후킹 제목 2줄(\n), 한 줄 11자 안팎
+    items: list[str]       # 정확히 5개, 각 18자 이하
+    memo: str
+
+
 class MonthPlan(BaseModel):
     days: list[DayItem]
+    noons: list[NoonItem]
     nights: list[NightItem]
 
 
@@ -119,8 +132,9 @@ def generate_with_claude(year, month, cfg, start_day=1):
     want = {d: DAY_TEMPLATES[(k0 + i) % 4] for i, d in enumerate(range(start_day, n + 1))}
     guide = (ROOT / "content" / "COPY_GUIDE.md").read_text(encoding="utf-8")
     prompt = f"""너는 인스타그램 동기부여 계정 {cfg['handle']} 의 에디터다. 슬로건: "{cfg['slogan_ko']}"
-{year}년 {month}월 {start_day}일~{n}일, 하루 2개(낮 이미지 1, 밤 이미지 1)를 기획하라.
-낮 = 하루를 여는 문장(등 떠미는 사람), 밤 = 잠들기 전 한 문장(옆에 앉아 주는 사람).
+{year}년 {month}월 {start_day}일~{n}일, 하루 3개(아침 08시, 점심 12:30, 밤 21시 이미지)를 기획하라.
+아침 = 하루를 여는 문장(등 떠미는 사람), 점심 = 오늘의 저장 리스트(후킹 제목 리스트),
+밤 = 잠들기 전 한 문장(옆에 앉아 주는 사람).
 
 [낮] 날짜별 템플릿이 정해져 있다: {', '.join(f'{d}일={t}' for d, t in want.items())}
 - quote: 짧은 명언. text=한국어(2~3줄, 한 줄 17자 이하), en=영어 원문(서양 인물) 또는 영어 번역(동양 고전), author/author_en/source 필수.
@@ -129,6 +143,10 @@ def generate_with_claude(year, month, cfg, start_day=1):
 - list: title(2줄, \\n 구분) + items 6~7개(각 18자 이하). 저장하고 싶어지는 생활 지혜·고전 정리·습관 목록.
 - note: 손글씨 편지. 반말 위로/응원, 4~6줄, 한 줄 10자 이하.
 해당 템플릿이 아닌 필드는 빈 문자열/빈 목록.
+[점심] 후킹 제목 리스트. title 은 '무조건·절대·실패하지 않는·성공·인생이 바뀌는' 같은 후킹 단어로
+2줄(\n, 한 줄 11자 안팎) 예: "실패하지 않는\n긍정적인 태도 5가지". items 는 정확히 5개(각 18자 이하),
+제목은 세게, 내용은 과장 없이 오늘 바로 해 볼 수 있는 것. 지어낸 통계(상위 1% 등)·지어낸 인용 금지.
+아침 list 템플릿·다른 점심 리스트와 주제가 겹치지 않게. 요일(월요일·금요일 밤·주말)과 시즌에 맞춰라.
 [밤] 검정 배경 카드 문장. 고전 명언, 실존 인물 명언, 계정 자체 문장(author 빈 문자열)을 섞는다. 2~5줄, 한 줄 16자 이하.
 
 [memo] 모든 글에 캡션용 '운영자 한마디'를 붙인다. 실제 사람이 쓰는 반말 1~3줄(줄마다 
@@ -159,7 +177,8 @@ def generate_with_claude(year, month, cfg, start_day=1):
         raise RuntimeError(f"Claude 기획 실패: stop_reason={resp.stop_reason}")
     days = {x.day: x for x in resp.parsed_output.days}
     nights = {x.day: x for x in resp.parsed_output.nights}
-    missing = [d for d in want if d not in days or d not in nights]
+    noons = {x.day: x for x in resp.parsed_output.noons}
+    missing = [d for d in want if d not in days or d not in nights or d not in noons]
     if missing:
         raise RuntimeError(f"Claude 기획에 빠진 날짜: {missing}")
     out = {}
@@ -173,15 +192,19 @@ def generate_with_claude(year, month, cfg, start_day=1):
             di = dict(text=x.text, source=x.source)
         else:
             di = dict(text=x.text)
-        out[d] = (dict(di, template=t, key=f"ai-{year}{month:02d}{d:02d}d"),
-                  dict(text=y.text, author=y.author or None, source=y.source or None, template="night",
-                       key=f"ai-{year}{month:02d}{d:02d}n"))
+        z = noons[d]
+        out[d] = {"day": dict(di, template=t, memo=x.memo, key=f"ai-{year}{month:02d}{d:02d}d"),
+                  "noon": dict(title=z.title, items=z.items, memo=z.memo, template="hook",
+                               key=f"ai-{year}{month:02d}{d:02d}l"),
+                  "night": dict(text=y.text, author=y.author or None, source=y.source or None, template="night",
+                                memo=y.memo, key=f"ai-{year}{month:02d}{d:02d}n")}
     return out
 
 
 def build_month(year: int, month: int, start_day: int = 1, use_claude: bool = True):
     cfg = load_cfg()
     day_lib, night_lib = _library_schedule()
+    noon_lib = noon_items()
     n = calendar.monthrange(year, month)[1]
     posts, ai = [], None
     for d in range(start_day, n + 1):
@@ -189,8 +212,10 @@ def build_month(year: int, month: int, start_day: int = 1, use_claude: bool = Tr
         if date < START:
             continue
         ds = date.isoformat()
-        for slot, src in (("day", day_lib), ("night", night_lib)):
+        for slot, src in (("day", day_lib), ("noon", noon_lib), ("night", night_lib)):
             if slot == "night" and date < FIRST_NIGHT:
+                continue
+            if slot == "noon" and date < HOOK_START:
                 continue
             if ds in src:
                 posts.append(_post(date, slot, src[ds], cfg))
@@ -199,7 +224,7 @@ def build_month(year: int, month: int, start_day: int = 1, use_claude: bool = Tr
                 if not use_claude:
                     raise RuntimeError(f"{ds} {slot}: 라이브러리 소진 (Claude 사용 꺼짐)")
                 ai = generate_with_claude(year, month, cfg, start_day=d)
-            posts.append(_post(date, slot, ai[d][0 if slot == "day" else 1], cfg, check=False))
+            posts.append(_post(date, slot, ai[d][slot], cfg, check=False))
     PLANS.mkdir(parents=True, exist_ok=True)
     out = PLANS / f"{year:04d}-{month:02d}.json"
     out.write_text(json.dumps({"month": f"{year:04d}-{month:02d}", "posts": posts}, ensure_ascii=False, indent=2), encoding="utf-8")

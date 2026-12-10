@@ -1,14 +1,18 @@
-name: Instagram 자동 발행 (하루 2회)
+name: Instagram 자동 발행 (하루 3회)
 
 on:
   schedule:
     # GitHub 예약 실행은 몇 분~몇 시간 늦게 시작될 수 있어서 일찍, 여러 번 건다.
-    # 일찍 시작된 실행은 발행 시각(08:00 / 21:00 KST)까지 기다렸다가 올리고,
+    # 일찍 시작된 실행은 발행 시각(08:00 / 12:30 / 21:00 KST)까지 기다렸다가 올리고,
     # 이미 올라갔으면 나머지 실행은 건너뛴다 (python -m agent wait).
     - cron: "40 21 * * *"   # 06:40 KST  낮
     - cron: "10 22 * * *"   # 07:10 KST  낮
     - cron: "35 22 * * *"   # 07:35 KST  낮
     - cron: "30 0 * * *"    # 09:30 KST  낮 (앞의 실행이 모두 밀렸을 때 보험)
+    - cron: "5 2 * * *"     # 11:05 KST  점심
+    - cron: "35 2 * * *"    # 11:35 KST  점심
+    - cron: "0 3 * * *"     # 12:00 KST  점심
+    - cron: "30 4 * * *"    # 13:30 KST  점심 (보험)
     - cron: "40 10 * * *"   # 19:40 KST  밤
     - cron: "10 11 * * *"   # 20:10 KST  밤
     - cron: "35 11 * * *"   # 20:35 KST  밤
@@ -16,7 +20,7 @@ on:
   workflow_dispatch:
     inputs:
       date: { description: "YYYY-MM-DD (비우면 오늘)", required: false }
-      slot: { description: "day 또는 night (비우면 시간으로 자동)", required: false }
+      slot: { description: "day, noon, night 중 하나 (비우면 시간으로 자동)", required: false }
 
 permissions:
   contents: write

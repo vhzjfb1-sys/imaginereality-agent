@@ -88,6 +88,13 @@ def cmd_post(a):
     if a.dry_run:
         print("--- caption ---\n" + post["caption"])
         return
+    # GitHub 예약과 PC 예약이 겹칠 수 있어서, 올리기 직전에 최신 발행 기록을 한 번 더 확인한다.
+    import subprocess
+    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=publish.ROOT, check=False)
+    log = publish.load_log()
+    if post["id"] in log and not a.force:
+        print(f"방금 다른 곳에서 발행됨: {post['id']} -> 건너뜀")
+        return
     url = publish.public_url(media)
     if is_reel:
         cover = publish.public_url(media.with_name(media.stem + "-cover.jpg"))

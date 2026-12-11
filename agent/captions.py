@@ -60,6 +60,9 @@ def body(post):
 
 
 def build_caption(post, cfg):
+    if post.get("template") == "black":
+        from .blackreel import caption
+        return caption(post)
     night = post["slot"] == "night"
     parts = [body(post)]
     if post.get("memo"):

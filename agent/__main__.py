@@ -18,6 +18,14 @@ from . import publish
 from .design import OUT, apply, night_layers, render_day
 from .captions import build_caption
 from .reel import render_reel
+from . import blackreel
+
+
+def _black_cover(p):
+    OUT.mkdir(exist_ok=True)
+    f = OUT / f"{p['id']}-cover.jpg"
+    blackreel.frame(p).save(f, quality=92)
+    return f
 
 
 def now_kst(cfg):
@@ -39,6 +47,9 @@ def cmd_render(a):
     cfg = planner.load_cfg()
     data = json.loads((planner.PLANS / f"{a.month}.json").read_text(encoding="utf-8"))
     for p in data["posts"]:
+        if p.get("template") == "black":
+            print(blackreel.render(p) if a.reels else _black_cover(p))
+            continue
         if p["format"] == "reel":
             if a.reels:
                 print(render_reel(p))
@@ -66,10 +77,11 @@ def cmd_post(a):
     if post["id"] in log and not a.force:
         print(f"이미 발행됨: {post['id']} -> {log[post['id']]}")
         return
-    post["format"] = "image"                     # 낮·밤 모두 이미지 게시물
+    is_black = post.get("template") == "black"  # 12/12부터: 검은 화면 텍스트 릴스 + 자체 음원
+    post["format"] = "reel" if is_black else "image"
     post["caption"] = build_caption(post, cfg)   # 캡션은 항상 최신 규칙으로
-    is_reel = False
-    media = render_reel(post) if is_reel else render_day(post)
+    is_reel = is_black
+    media = blackreel.render(post) if is_black else render_day(post)
     print(f"[{post['id']}] {'릴스' if is_reel else '이미지'}({post['template']})\n파일: {media}")
     if not post.get("check", True):
         print("⚠️ Claude 가 기획한 글 (출처 미확인)")

@@ -131,9 +131,34 @@ NIGHT = [
 ]
 
 TAGS = "#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+SHARE_TAGS = "#고마운사람 #보내고싶은사람 #동기부여 #마인드셋 #imaginereality"
+
+# 공유 유발형 (주 2회, 수·일 저녁): 받는 사람에게 하는 말 + "누구에게 보내라"
+# 영상 자체가 하고 싶은 말이라서, 보내는 행동 = 그 사람에게 말 거는 것
+SHARE = [
+    dict(title="고마웠어", ko="말로 한 적은 없지만\n올해 네 덕분에 버텼어.", share="2026년 가장 고마웠던 사람에게\n보내주세요"),
+    dict(title="네가 그랬어", ko="힘들 때 아무것도 묻지 않고\n그냥 옆에 있어 줬지.", share="그때 옆에 있어 준 그 사람에게\n보내주세요"),
+    dict(title="보고 싶다", ko="자주 못 봐도\n생각은 매일 했어.", share="올해 제일 보고 싶었던 사람에게\n보내주세요"),
+    dict(title="같이 가자", ko="내년엔 너랑\n더 높은 데서 웃고 싶다.", share="2027년에도 함께하고 싶은 사람에게\n보내주세요"),
+    dict(title="미안했어", ko="그때 내가 먼저\n연락했어야 했는데.", share="올해가 끝나기 전에\n연락하고 싶은 사람에게 보내주세요"),
+    dict(title="수고했어", ko="올해 버티느라\n진짜 고생 많았다, 너.", share="올해 누구보다 열심히 산 사람에게\n보내주세요"),
+    dict(title="올해도 부탁해", ko="작년처럼 올해도\n내 편 해줘.", share="올해도 옆에 있어 줬으면 하는 사람에게\n보내주세요"),
+    dict(title="넌 될 거야", ko="남들이 몰라봐도\n나는 알아. 넌 된다.", share="요즘 지쳐 보이는 친구에게\n보내주세요"),
+    dict(title="늘 그 자리", ko="당연한 게 아니었어.\n늘 거기 있어 준 거.", share="가장 먼저 떠오르는 가족에게\n보내주세요"),
+    dict(title="포기하지 마", ko="여기까지 온 것도\n아무나 못 하는 거야.", share="지금 그만두고 싶은 사람에게\n보내주세요"),
+    dict(title="같이 하자", ko="혼자면 사흘,\n둘이면 끝까지.", share="새해 목표 같이 지킬 사람에게\n보내주세요"),
+    dict(title="너라서", ko="아무한테나\n속 얘기 안 해.", share="속 얘기 다 하는 단 한 사람에게\n보내주세요"),
+    dict(title="기억해", ko="네가 제일 힘들 때\n내가 여기 있다는 거.", share="무슨 일이 있어도 편이 돼 줄 사람에게\n보내주세요"),
+    dict(title="덕분이야", ko="내가 조금 나아진 건\n전부 네 덕분이야.", share="나를 더 나은 사람으로 만든 사람에게\n보내주세요"),
+    dict(title="한 달 버텼다", ko="1월, 여기까지 같이 온\n우리 둘 다 대단해.", share="1월을 같이 버틴 사람에게\n보내주세요"),
+]
 
 
 def caption(p):
+    if p.get("share"):
+        return (f"{p['title']}. {p['ko'].replace(chr(10), ' ')}\n\n"
+                f"→ {p['share'].replace(chr(10), ' ')}.\n"
+                "보내기 망설여진다면, 댓글에 그 사람 이름 첫 글자만 남겨줘.\n.\n.\n" + SHARE_TAGS)
     line = p["ko"].replace("\n", " ")
     if p.get("title"):
         line = f"{p['title']}. {line}"
@@ -141,8 +166,8 @@ def caption(p):
     return f"{line}{by}\n.\n.\n{TAGS}"
 
 
-def _layers(p):
-    """검은 화면 위 글자 층 (알파 마스크, 색)."""
+def _layers(p, share=True):
+    """검은 화면 위 글자 층 (알파 마스크, 색). share=False 면 '보내주세요' 줄을 뺀다."""
     W, H = REEL
     blocks = []  # (마스크, 색)
 
@@ -179,16 +204,26 @@ def _layers(p):
         full.paste(m, (0, y))
         layers.append((full, c))
         y += m.size[1] + (gaps[i] if i < len(gaps) else 0)
+    if share and p.get("share"):
+        f = font(SERIF_B, 38)
+        lines = p["share"].split("\n")
+        m = Image.new("L", (W, H), 0)
+        d = ImageDraw.Draw(m)
+        top = int(H * 0.70)
+        d.line((W / 2 - 40, top - 48, W / 2 + 40, top - 48), fill=255, width=2)
+        for i, l in enumerate(lines):
+            d.text((W / 2, top + i * int(f.size * 1.5)), l, font=f, fill=255, anchor="ma")
+        layers.append((m, (200, 170, 110)))
     brand = Image.new("L", (W, H), 0)
     ImageDraw.Draw(brand).text((W / 2, H - 330), "imaginereality", font=font(ITALIC, 30), fill=255, anchor="ma")
     layers.append((brand, (85, 85, 85)))
     return layers
 
 
-def frame(p):
+def frame(p, share=True):
     W, H = REEL
     out = np.zeros((H, W, 3), np.float32)
-    for m, c in _layers(p):
+    for m, c in _layers(p, share):
         a = np.asarray(m, np.float32)[..., None] / 255
         out = out * (1 - a) + np.array(c, np.float32) * a
     return Image.fromarray(out.astype(np.uint8))
@@ -212,6 +247,8 @@ def render(p):
     img = frame(p)
     img.save(OUT / f"{p['id']}-cover.jpg", quality=92)
     still = np.asarray(img, np.float32)
+    # 공유형: 본문 먼저, 1.8초에 '누구에게 보내라' 줄이 떠오른다
+    base = np.asarray(frame(p, share=False), np.float32) if p.get("share") else still
     track = pick_music(p)
     audio = (["-ss", str(START.get(track.stem, 0)), "-i", str(track)] if track else
              ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"])
@@ -226,7 +263,13 @@ def render(p):
         t = i / FPS
         k = min(max((t - 0.15) / 0.45, 0.0), 1.0)
         k = k * k * (3 - 2 * k)
-        proc.stdin.write((still * k).astype(np.uint8).tobytes())
+        if p.get("share"):
+            j = min(max((t - 1.8) / 0.5, 0.0), 1.0)
+            j = j * j * (3 - 2 * j)
+            cur = base * (1 - j) + still * j
+        else:
+            cur = still
+        proc.stdin.write((cur * k).astype(np.uint8).tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg 실패")

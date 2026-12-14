@@ -9,6 +9,24 @@
 
 # 명언형 (오전·저녁 기본) — 반응 순
 QUOTES = [
+    # ── 공유 3천 회 이상 (2026-12-14 공유 수 확인) — 공유 많은 순 ──
+    dict(en="Dream as if you'll live forever,\nBe desperate as if today is your last.", ko="영원히 살 것처럼 꿈꾸고,\n오늘이 마지막인 것처럼 간절하라."),  # joongsim 공유 2.3만
+    dict(en="You can't change the beginning,\nBut you can change the ending.", ko="시작은 바꿀 수 없지만,\n결말은 바꿀 수 있다."),  # joongsim 공유 2.3만
+    dict(en="For a heavenly day,\nEndure this hellish day.", ko="천국 같은 그날을 위하여,\n지옥 같은 오늘을 버텨내라."),  # joongsim 공유 1.7만
+    dict(en="The greatest talent is\nto stand up again.", ko="가장 큰 재능은\n다시 일어서는 것이다."),  # joongsim 공유 1.1만
+    dict(ko="모든 게 무너지는 순간에도\n끝까지 믿는 마음이 있다는 건,\n이미 충분히 강한 사람이라는 증거이다."),  # sixmeal.kr(3.5만) 공유 1만
+    dict(ko="언제까지 조연으로 살 거냐.\n망설임은 길고\n행동은 짧다.\n들어가기 전이 지옥이지\n들어가면 별 거 아니다."),  # sixmeal.kr 공유 7931
+    dict(en="Do not try to outdo others,\nBeat me.", ko="남을 이기려 하지 말고,\n나를 이겨라."),  # joongsim 공유 6786
+    dict(en="When you feel like quitting,\nremember why you started.", ko="포기하고 싶을 때,\n시작했던 그 순간의 간절함을 기억하라."),  # joongsim 공유 5667
+    dict(en="To the day the ones you once looked up to,\nStand right across from you.", ko="네가 동경하던 존재와,\n마주 설 그날을 위하여."),  # joongsim 공유 5276
+    dict(en="The thing you want most is,\nwaiting where you fear most.", ko="네가 가장 두려워하는 그곳에,\n네가 가장 원하는 게 있다."),  # joongsim 공유 5272
+    dict(title="일단 저장해 놓고 힘들 때마다 다시 보세요", ko="어차피 잘될 거였다면,\n왜 그리 두려워했을까"),  # hyunsight 공유 4435
+    dict(ko="대운이 들어오기 전\n가장 큰 징조는 불행의 연속이다.\n잘 버티고 헤쳐나간다면\n반드시 행운이 있을 것이다."),  # sixmeal.kr 공유 4379
+    dict(ko="주말 밤 여자들만 쫓지말고\n너의 일에 성과를 내어\n모두가 너에게 오게 만들어라."),  # sixmeal.kr 공유 4050
+    dict(title="기적의 '4단어'", en="I do it anyways.", ko="그냥, 무조건 한다."),  # action.proof 공유 3528
+    dict(title="너가 진것 같아?", ko="지는것같아도 지는것이 아니다\n포기하지 마라"),  # growing.mind.az 공유 3191
+    dict(title="결국해내는 남자의마인드셋", ko="거울 보고 어깨 펴라.\n씻고, 다듬고, 향수 뿌리고, 밖으로 나가라.\n세상은 징징대는 남자의 사정 따위 봐주지 않는다.\n하지만 묵묵히 버티는 남자에겐 반드시 기회를 준다."),  # arde.male 공유 3098
+    # ── 이하 12/14 1차 수집분 (좋아요·조회수 순) ──
     dict(en="You can't change the beginning,\nBut you can change the ending.", ko="시작은 바꿀 수 없지만,\n결말은 바꿀 수 있다."),  # joongsim 6.4만 / 공유 2.3만
     dict(ko="네 가문에서\n너 같은 아이가 나오기를\n너의 조상들이 하나같이 기다렸다."),  # eligo 조회 21.7만
     dict(en="Dream as if you'll live forever,\nBe desperate as if today is your last.", ko="영원히 살 것처럼 꿈꾸고,\n오늘이 마지막인 것처럼 간절하라."),  # 3.6만
@@ -104,4 +122,18 @@ SHARE = {
     "2027-01-24": "너 때문에 오늘이 특별해.",
     "2027-01-27": "너와 함께라서 행복해.",
     "2027-01-31": "세상에서 제일 좋아해.",
+}
+
+# 같은 문구가 두 번 들어가지 않게 (위 공유 순 목록이 우선)
+_seen = set()
+QUOTES = [q for q in QUOTES if not (q["ko"] in _seen or _seen.add(q["ko"]))]
+
+# 특별편: 자막처럼 한 줄씩 넘어가는 형식. 표지·캡션은 원본 캡션.
+SPECIAL = {
+    # valvey_film 공유 2만 / 좋아요 5.1만 — "올 한해 소중한 사람한테 이걸 전해주세요"
+    "2026-12-24-night": dict(
+        share="올 한해 소중한 사람한테\n이걸 전해주세요",
+        seq=["올해는 많은 일이 있었어", "좋은 일도 나쁜 일도 있었는데", "하지만 지금까지 열심히 일한 당신에게",
+             "잘 견뎌냈다 말하고 싶어", "자신을 자랑스러워할 수 있다고 생각해", "수고했어", "잘했어", "고마워 잘 쉬어"],
+    ),
 }

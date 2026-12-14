@@ -182,7 +182,10 @@ def _layers(p, share=True):
         blocks.append((m, fill))
 
     if p.get("title"):
-        block([p["title"]], _han(p["title"], SERIF_XB, 92 if len(p["title"]) < 9 else 72), (255, 255, 255), 0)
+        ts = 92 if len(p["title"]) < 9 else 72
+        while ts > 40 and _han(p["title"], SERIF_XB, ts).getbbox(p["title"])[2] > 960:
+            ts -= 2
+        block([p["title"]], _han(p["title"], SERIF_XB, ts), (255, 255, 255), 0)
     if p.get("en"):
         en = p["en"].split("\n")
         en[0] = "“" + en[0]
@@ -241,18 +244,37 @@ def render(p):
     img = frame(p)
     img.save(OUT / f"{p['id']}-cover.jpg", quality=92)
     still = np.asarray(img, np.float32)
+    seq = p.get("seq")  # 자막처럼 한 줄씩 넘어가는 형식 (valvey_film 원본 구성)
+    if seq:
+        STEP = 2.8
+        cards = [np.asarray(frame({**p, "share": l, "seq": None}), np.float32) for l in seq]
+        dur = STEP * len(cards) + 0.6
+    else:
+        dur = DUR
     track = pick_music(p)
     audio = (["-ss", str(START.get(track.stem, 0)), "-i", str(track)] if track else
              ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"])
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           *audio, "-map", "0:v", "-map", "1:a", "-t", str(DUR),
-           "-af", f"loudnorm=I=-12:TP=-1.0:LRA=11,afade=t=in:d=0.05,afade=t=out:st={DUR - 0.8}:d=0.8",
+           *audio, "-map", "0:v", "-map", "1:a", "-t", str(dur),
+           "-af", f"loudnorm=I=-12:TP=-1.0:LRA=11,afade=t=in:d=0.05,afade=t=out:st={dur - 0.8}:d=0.8",
            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart", str(path)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for i in range(int(DUR * FPS)):
+    for i in range(int(dur * FPS)):
         t = i / FPS
+        if seq:
+            j = min(int((t - 0.3) // STEP), len(cards) - 1) if t >= 0.3 else -1
+            if j < 0:
+                proc.stdin.write(np.zeros_like(still, np.uint8).tobytes())
+                continue
+            u = t - 0.3 - j * STEP
+            k = min(u / 0.4, 1.0)
+            if j < len(cards) - 1:
+                k = min(k, max((STEP - u) / 0.3, 0.0))
+            k = k * k * (3 - 2 * k)
+            proc.stdin.write((cards[j] * k).astype(np.uint8).tobytes())
+            continue
         k = min(max((t - 0.15) / 0.45, 0.0), 1.0)
         k = k * k * (3 - 2 * k)
         proc.stdin.write((still * k).astype(np.uint8).tobytes())

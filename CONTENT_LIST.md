@@ -1,323 +1,317 @@
 # @imaginereality.mind 콘텐츠 목록 (2026년 12월 ~ 2027년 1월)
 
-**12/12부터 검은 화면 텍스트 릴스로 바뀌었어요.** 레퍼런스 계정에서 실제로 터진 형식(검은 화면 + 짧은 명령형 한두 줄 + 펑크 음악)을 따랐어요.
+**12/15부터 레퍼런스 계정에서 실제로 반응이 컸던 문구를 원문 그대로 올려요.** 출처와 수집 당시 반응 수치는 [agent/viral.py](agent/viral.py)에 있어요.
 
-- ☀️ **오전 8시** 펑크 음악, 등 떠미는 한마디
-- 🌙 **저녁 7시** 슬로우 트랩 음악, 버티게 하는 한마디
-- 음악은 힉스필드로 만든 자체 음원 8곡(저작권 걱정 없음)이 돌아가며 깔려요. 영상 길이는 8초예요.
-- 캡션은 문장 한 줄 + 해시태그만 붙어요.
-- 💌 **공유형 (수·일 저녁 7시, 주 2회):** 받는 사람에게 하는 말 + "○○에게 보내주세요". 본문이 먼저 뜨고 1.8초 뒤 금색 "보내주세요" 줄이 떠올라요. 캡션에 "댓글에 이름 첫 글자" 유도도 붙어요.
+- ☀️ **오전 8시 / 🌙 저녁 7시** 명언형: 중심(joongsim.mind) 영어+한글, 엘리고(eligo.ku)·원라인(one_line.mindset) 한글 문구. 반응 큰 순서대로 먼저 올라가요.
+- 💌 **수·일 저녁 7시** 공유형: 권동현(kdh__on)·고백(goback_you) 등 공유가 많이 된 글 원문. 검은 화면에 작은 고딕 글씨만, 잔잔한 피아노 음악.
+- 영상 8초, 캡션은 문장 + 해시태그.
 
 ## 2026년 12월
 
 ### 12/12 (토)
 
-☀️ 오전 8시 — 예정<br>**난 해낸다** · 안 된다는 말을 들을수록 더 조용히, 끝까지 간다.
+☀️ 오전 8시 — 발행됨<br>**난 해낸다** · 안 된다는 말을 들을수록 더 조용히, 끝까지 간다.
 
-🌙 저녁 7시 — 예정<br>오늘 못 했으면 내일 두 배로 하면 된다.
+🌙 저녁 7시 — 발행됨<br>오늘 못 했으면 내일 두 배로 하면 된다.
 
 ### 12/13 (일)
 
-☀️ 오전 8시 — 예정<br>빠져나가는 가장 좋은 길은 언제나 뚫고 지나가는 것이다.<br><sub>The best way out is always through. — 로버트 프로스트</sub>
+☀️ 오전 8시 — 발행됨<br>빠져나가는 가장 좋은 길은 언제나 뚫고 지나가는 것이다.<br><sub>The best way out is always through.</sub> — 로버트 프로스트
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**고마웠어** · 말로 한 적은 없지만 올해 네 덕분에 버텼어.<br><sub>→ 2026년 가장 고마웠던 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 발행됨 · 💌 공유형<br>**고마웠어** · 2026년 가장 고마웠던 사람에게 보내주세요
 
 ### 12/14 (월)
 
-☀️ 오전 8시 — 예정<br>핑계 댈 시간에 한 번 더 해.
+☀️ 오전 8시 — 발행됨<br>핑계 댈 시간에 한 번 더 해.
 
-🌙 저녁 7시 — 예정<br>**수고했다** · 근데 아직 안 끝났다.
+🌙 저녁 7시 — 발행됨<br>**수고했다** · 근데 아직 안 끝났다.
 
 ### 12/15 (화)
 
-☀️ 오전 8시 — 예정<br>**증명해** · 말로 말고, 결과로.
+☀️ 오전 8시 — 예정<br>시작은 바꿀 수 없지만, 결말은 바꿀 수 있다.<br><sub>You can't change the beginning, But you can change the ending.</sub>
 
-🌙 저녁 7시 — 예정<br>오늘의 너를 내일의 네가 넘어서면 된다.
+🌙 저녁 7시 — 예정<br>네 가문에서 너 같은 아이가 나오기를 너의 조상들이 하나같이 기다렸다.
 
 ### 12/16 (수)
 
-☀️ 오전 8시 — 예정<br>늘 배고프게, 늘 우직하게.<br><sub>Stay hungry. Stay foolish. — 스티브 잡스 · 2005 스탠퍼드 연설</sub>
+☀️ 오전 8시 — 예정<br>영원히 살 것처럼 꿈꾸고, 오늘이 마지막인 것처럼 간절하라.<br><sub>Dream as if you'll live forever, Be desperate as if today is your last.</sub>
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**네가 그랬어** · 힘들 때 아무것도 묻지 않고 그냥 옆에 있어 줬지.<br><sub>→ 그때 옆에 있어 준 그 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>올해가 끝나기 전에 가장 고마웠던 사람에게 이 글을 꼭 보내주세요.
 
 ### 12/17 (목)
 
-☀️ 오전 8시 — 예정<br>오늘 안 하면 내일도 안 한다.
+☀️ 오전 8시 — 예정<br>가장 큰 재능은 다시 일어서는 것이다.<br><sub>The greatest talent is to stand up again.</sub>
 
-🌙 저녁 7시 — 예정<br>**쉬어도 돼** · 포기만 하지 마.
+🌙 저녁 7시 — 예정<br>**粉骨碎身 (분골쇄신)** · 뼈를 가루 내고 몸을 부숴 뜻을 이룬다.
 
 ### 12/18 (금)
 
-☀️ 오전 8시 — 예정<br>**일어나** · 누워서 바뀌는 인생은 없다.
+☀️ 오전 8시 — 예정<br>**난 해낸다** · 안 된다고 하는 사람이 많을수록 기어코 해내고 말겠다는 결심은 더 굳세져야 한다. — 故정주영 회장
 
-🌙 저녁 7시 — 예정<br>남들이 모르는 밤이 너를 만든다.
+🌙 저녁 7시 — 예정<br>남을 이기려 하지 말고, 나를 이겨라.<br><sub>Do not try to outdo others, Beat me.</sub>
 
 ### 12/19 (토)
 
-☀️ 오전 8시 — 예정<br>어려운 선택은 쉬운 삶을, 쉬운 선택은 어려운 삶을 만든다.<br><sub>Hard choices, easy life. Easy choices, hard life. — 예지 그레고렉</sub>
+☀️ 오전 8시 — 예정<br>네가 동경하던 존재와, 마주 설 그날을 위하여.<br><sub>To the day the ones you once looked up to, Stand right across from you.</sub>
 
-🌙 저녁 7시 — 예정<br>죽지 않을 만큼의 고통은 나를 더 강하게 만든다.<br><sub>That which does not kill us makes us stronger. — 니체</sub>
+🌙 저녁 7시 — 예정<br>네가 가장 두려워하는 그곳에, 네가 가장 원하는 게 있다.<br><sub>The thing you want most is, waiting where you fear most.</sub>
 
 ### 12/20 (일)
 
-☀️ 오전 8시 — 예정<br>남들이 쉴 때 차이가 벌어진다.
+☀️ 오전 8시 — 예정<br>포기하고 싶을 때, 시작했던 그 순간의 간절함을 기억하라.<br><sub>When you feel like quitting, remember why you started.</sub>
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**보고 싶다** · 자주 못 봐도 생각은 매일 했어.<br><sub>→ 올해 제일 보고 싶었던 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>나 진짜 너 사랑하나 봐.
 
 ### 12/21 (월)
 
-☀️ 오전 8시 — 예정<br>**멈추지 마** · 느려도 된다. 멈추지만 마.
+☀️ 오전 8시 — 예정<br>네가 꿈을 포기하지 않는 한, 꿈도 너를 포기하지 않는다.<br><sub>As long as you don't give up on dreams, Even my dreams won't give up on you.</sub>
 
-🌙 저녁 7시 — 예정<br>결과가 안 보여도 쌓이고 있다.
+🌙 저녁 7시 — 예정<br>고난은 종종 평범한 사람을 비범한 운명으로 이끈다.<br><sub>Hardships often prepare ordinary people for an extraordinary destiny.</sub>
 
 ### 12/22 (화)
 
-☀️ 오전 8시 — 예정<br>일곱 번 넘어지면 여덟 번 일어나라.<br><sub>Fall seven times, stand up eight. — 일본 속담</sub>
+☀️ 오전 8시 — 예정<br>그들은 내 날개를 자르려 했다 근데 나는 그때 처음으로 알았다 내게 날개가 있다는 걸
 
-🌙 저녁 7시 — 예정<br>나는 내 운명의 주인이며 내 영혼의 선장이다.<br><sub>I am the master of my fate, I am the captain of my soul. — 윌리엄 헨리 · 인빅터스</sub>
+🌙 저녁 7시 — 예정<br>나는 반드시 이긴다 지금이 아니라도 죽기 전에 반드시 이긴다
 
 ### 12/23 (수)
 
-☀️ 오전 8시 — 예정<br>지금 힘든 건 올라가고 있어서다.
+☀️ 오전 8시 — 예정<br>**변화가 두렵다고?** · 변화를 두려워하는 순간 도태는 시작된다. — 故이병철 회장
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**같이 가자** · 내년엔 너랑 더 높은 데서 웃고 싶다.<br><sub>→ 2027년에도 함께하고 싶은 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>크리스마스에 할 거 없어? 그럼 나랑 같이 보낼래?
 
 ### 12/24 (목)
 
-☀️ 오전 8시 — 예정<br>**해 봤어?** · 안 해 보고 안 된다고 하지 마.<br><sub>— 정주영</sub>
+☀️ 오전 8시 — 예정<br>어제보다 강해진 오늘, 그것이 내 유일한 목표다.<br><sub>A today stronger than yesterday, That is my only goal.</sub>
 
-🌙 저녁 7시 — 예정<br>오늘 흘린 땀은 배신하지 않는다.
+🌙 저녁 7시 — 예정<br>나를 무너뜨리려던 모든 날들에게, 끝내 결과로 답하겠다.<br><sub>To every days that tried to break me, I will answer, in the end, with results.</sub>
 
 ### 12/25 (금)
 
-☀️ 오전 8시 — 예정<br>규율이 곧 자유다.<br><sub>Discipline equals freedom. — 조코 윌링크</sub>
+☀️ 오전 8시 — 예정<br>두려움보다 간절함이 컸기에, 결코 포기하지 않겠다.<br><sub>Because my longing is greater than my fear, I will never give up.</sub>
 
-🌙 저녁 7시 — 예정<br>잔잔한 바다는 노련한 선원을 만들지 못한다.<br><sub>A smooth sea never made a skilled sailor. — 속담</sub>
+🌙 저녁 7시 — 예정<br>가슴속에는 불가능한 꿈을 품고, 지금 이 순간에 치열하라.<br><sub>Hold an impossible dream in your heart, give everything in this very moment.</sub>
 
 ### 12/26 (토)
 
-☀️ 오전 8시 — 예정<br>기분이 내킬 때까지 기다리지 마.
+☀️ 오전 8시 — 예정<br>고통이 줄어들길 바라지 말고, 내가 더 강해지길 바라라.<br><sub>Do not wish for less pain, Wish for more strength.</sub>
 
-🌙 저녁 7시 — 예정<br>**기억해** · 처음 시작한 이유를.
+🌙 저녁 7시 — 예정<br>겁이 난다면, 해볼 만한 가치가 있다.<br><sub>If it scares you, it's worth doing.</sub>
 
 ### 12/27 (일)
 
-☀️ 오전 8시 — 예정<br>**버텨** · 버티는 놈이 결국 이긴다.
+☀️ 오전 8시 — 예정<br>어제는 역사가 되었고, 오늘은 역사를 쓸 수 있는 날이다.<br><sub>Yesterday is history, and today is the day to make history.</sub>
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**미안했어** · 그때 내가 먼저 연락했어야 했는데.<br><sub>→ 올해가 끝나기 전에 연락하고 싶은 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>2026년이 가기 전 가장 먼저 떠오르는 사람에게 이 게시글을 보내주세요.
 
 ### 12/28 (월)
 
-☀️ 오전 8시 — 예정<br>길을 막는 것이 곧 길이 된다.<br><sub>What stands in the way becomes the way. — 마르쿠스 아우렐리우스 · 명상록</sub>
+☀️ 오전 8시 — 예정<br>과거로 돌아가 시작을 바꿀 수는 없지만, 지금 시작하여 결말을 바꿀 수 있다.<br><sub>I can't change the beginning, but Start now and change the ending.</sub>
 
-🌙 저녁 7시 — 예정<br>나는 계속 실패했다. 그래서 성공했다.<br><sub>I've failed over and over. And that is why I succeed. — 마이클 조던</sub>
+🌙 저녁 7시 — 예정<br>맹세한다, 오늘의 고통에 의미를 만들겠다고.<br><sub>I swear, trying to give meaning to today's pain.</sub>
 
 ### 12/29 (화)
 
-☀️ 오전 8시 — 예정<br>비교할 사람은 어제의 나 하나뿐.
+☀️ 오전 8시 — 예정<br>시간이 얼마나 걸리든 상관없다, 결국 이뤄 내겠다.<br><sub>No matter how long it takes, I will make it happen in the end.</sub>
 
-🌙 저녁 7시 — 예정<br>**신에게는** · 아직 열두 척의 배가 남아 있습니다.<br><sub>— 이순신</sub>
+🌙 저녁 7시 — 예정<br>네가 가는 길이 두렵다면, 두려움을 안은 채로 나아가라.<br><sub>If you are afraid of this path, Move forward, carrying your fears.</sub>
 
 ### 12/30 (수)
 
-☀️ 오전 8시 — 예정<br>**시작해** · 완벽한 때는 오지 않는다.
+☀️ 오전 8시 — 예정<br>네 도전에 한계를 두지 말고, 네 한계에 끊임없이 도전하라.<br><sub>Don't limit your challenges, Challenge your limits.</sub>
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**수고했어** · 올해 버티느라 진짜 고생 많았다, 너.<br><sub>→ 올해 누구보다 열심히 산 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>올 한 해 가장 많이 생각났던 사람에게 이 게시물을 보내주세요.
 
 ### 12/31 (목)
 
-☀️ 오전 8시 — 예정<br>던지지 않은 슛은 100% 빗나간다.<br><sub>You miss 100% of the shots you don't take. — 웨인 그레츠키</sub>
+☀️ 오전 8시 — 예정<br>힘든 것이 당연하다, 그래서 더 위대한 것이다.<br><sub>It's supposed to be hard, That's what makes it great.</sub>
 
-🌙 저녁 7시 — 예정<br>누구나 그럴싸한 계획이 있다. 한 대 맞기 전까지는.<br><sub>Everybody has a plan until they get punched. — 마이크 타이슨</sub>
+🌙 저녁 7시 — 예정<br>용기란 어떠한 상황에서도, 앞으로 나아가는 것이다.<br><sub>Courage is, in any situation, It is to move forward.</sub>
 
 ## 2027년 1월
 
 ### 1/1 (금)
 
-☀️ 오전 8시 — 예정<br>몸이 지치면 쉬고, 마음이 지치면 움직여.
+☀️ 오전 8시 — 예정<br>때로는 가장 작은 한 걸음이, 결국 가장 큰 변화가 된다.<br><sub>Sometimes the smallest step, Ends up being the biggest change.</sub>
 
-🌙 저녁 7시 — 예정<br>**내일은** · 오늘보다 1%만 더.
+🌙 저녁 7시 — 예정<br>후회를 안고 돌아서느니, 내 전부를 쏟고 쓰러지겠다.<br><sub>Rather than turn back with regret, I will pour out everything and fall.</sub>
 
 ### 1/2 (토)
 
-☀️ 오전 8시 — 예정<br>**독해져라** · 착하게만 살면 아무것도 지킬 수 없다.
+☀️ 오전 8시 — 예정<br>너는 그만두기엔, 너무 많은 걸 견뎌왔다.<br><sub>To quit, You've endured too much.</sub>
 
-🌙 저녁 7시 — 예정<br>잘하고 있다. 아무도 말 안 해 줘도.
+🌙 저녁 7시 — 예정<br>맹세한다, 다시는 같은 이유로 무너지지 않겠다고.<br><sub>I swear, I won't collapse again for the same reason.</sub>
 
 ### 1/3 (일)
 
-☀️ 오전 8시 — 예정<br>무시할 수 없을 만큼 잘해져라.<br><sub>Be so good they can't ignore you. — 스티브 마틴</sub>
+☀️ 오전 8시 — 예정<br>내 전부를 걸겠다, 후회가 남지 않도록.<br><sub>I'll give it my all, So that there is no regret.</sub>
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**올해도 부탁해** · 작년처럼 올해도 내 편 해줘.<br><sub>→ 올해도 옆에 있어 줬으면 하는 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>2027년에도 잘 부탁해.
 
 ### 1/4 (월)
 
-☀️ 오전 8시 — 예정<br>네가 포기한 그 자리에서 누군가는 시작한다.
+☀️ 오전 8시 — 예정<br>오늘은 내 전부가 아니다, 그러나 오늘이 내 전부를 만든다.<br><sub>Today is not all of me, But today builds all of me.</sub>
 
-🌙 저녁 7시 — 예정<br>**시련은 있어도** · 실패는 없다.<br><sub>— 정주영</sub>
+🌙 저녁 7시 — 예정<br>조용히 준비하고, 압도적으로 증명하라.<br><sub>Prepare quietly and, prove yourself overwhelmingly.</sub>
 
 ### 1/5 (화)
 
-☀️ 오전 8시 — 예정<br>**필사즉생** · 죽고자 하면 살 것이요, 살고자 하면 죽을 것이다.<br><sub>— 이순신 · 난중일기</sub>
+☀️ 오전 8시 — 예정<br>한 번뿐인 인생이다, 네 전부를 걸어라.<br><sub>You only live once, Give it your all.</sub>
 
-🌙 저녁 7시 — 예정<br>잠들기 전에 물어봐. 오늘 나는 나를 이겼나.
+🌙 저녁 7시 — 예정<br>그토록 간절했기에 포기할 수 없었고, 그토록 믿었기에 멈출 수 없었다.<br><sub>So desperate, I couldn't give up. So certain, I couldn't stop.</sub>
 
 ### 1/6 (수)
 
-☀️ 오전 8시 — 예정<br>잘한 일이 잘한 말보다 낫다.<br><sub>Well done is better than well said. — 벤저민 프랭클린</sub>
+☀️ 오전 8시 — 예정<br>너를 포기하게 만들 수 있는 건 너뿐이고, 너를 계속하게 만들 수 있는 것도 너뿐이다.<br><sub>Only you can make you quit, Only you can make you go on.</sub>
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**넌 될 거야** · 남들이 몰라봐도 나는 알아. 넌 된다.<br><sub>→ 요즘 지쳐 보이는 친구에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>너가 정말 보고 싶다.
 
 ### 1/7 (목)
 
-☀️ 오전 8시 — 예정<br>아무도 안 볼 때 하는 게 실력이다.
+☀️ 오전 8시 — 예정<br>네 시작을 남의 중간과 비교하지 마라.<br><sub>Don't compare your beginning to someone else's middle.</sub>
 
-🌙 저녁 7시 — 예정<br>**참아** · 지금 참는 게 나중에 웃는 법이다.
+🌙 저녁 7시 — 예정<br>노력이란, 누구에게나 주어진 가장 큰 재능이다.<br><sub>Effort is, the greatest talent everyone is given.</sub>
 
 ### 1/8 (금)
 
-☀️ 오전 8시 — 예정<br>**닥치고 해** · 생각은 충분히 했다.
+☀️ 오전 8시 — 예정<br>지쳤을 때가 아니라, 끝났을 때 멈춰라.<br><sub>Stop when you're done, Not when you're tired.</sub>
 
-🌙 저녁 7시 — 예정<br>네가 원하는 삶은 네가 피하는 일 뒤에 있다.
+🌙 저녁 7시 — 예정<br>삶이 쉬워지길 기도하지 마라, 네가 더 강해지길 기도하라.<br><sub>Do not pray that life will become easier, Pray that you become stronger.</sub>
 
 ### 1/9 (토)
 
-☀️ 오전 8시 — 예정<br>압박감은 특권이다.<br><sub>Pressure is a privilege. — 빌리 진 킹</sub>
+☀️ 오전 8시 — 예정<br>결과는 약속할 수 없다, 하지만 끝까지 가는 건 약속한다.<br><sub>I can't promise the win, I promise I'll go the distance.</sub>
 
-🌙 저녁 7시 — 예정<br>로마는 하루아침에 세워지지 않았다.<br><sub>Rome wasn't built in a day. — 속담</sub>
+🌙 저녁 7시 — 예정<br>가장 어두운 침묵을 견뎌라, 천둥 같은 승리로 증명하라.<br><sub>Endure the darkest silence, Prove it with a thunderous victory.</sub>
 
 ### 1/10 (일)
 
-☀️ 오전 8시 — 예정<br>오늘의 땀은 내일의 변명을 없앤다.
+☀️ 오전 8시 — 예정<br>모든 걸 잃은 것처럼 겸손하고, 잃을 게 없는 것처럼 담대하라.<br><sub>Be humble as if you've lost everything, Be bold as if you've got nothing to lose.</sub>
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**늘 그 자리** · 당연한 게 아니었어. 늘 거기 있어 준 거.<br><sub>→ 가장 먼저 떠오르는 가족에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>나 정말 너 많이 좋아하는 거 같아.
 
 ### 1/11 (월)
 
-☀️ 오전 8시 — 예정<br>**괴물이 돼라** · 평범하게 노력하면 평범하게 산다.
+☀️ 오전 8시 — 예정<br>몇 번을 넘어져도, 또 한 번 일어나라.<br><sub>Fall as many times as you must, Rise once again.</sub>
 
-🌙 저녁 7시 — 예정<br>오늘 하루도 도망치지 않은 너, 됐다.
+🌙 저녁 7시 — 예정<br>아직 안끝났다 여기까지 어떻게 왔는지를 절대 잊지마라
 
 ### 1/12 (화)
 
-☀️ 오전 8시 — 예정<br>천 리 길도 한 걸음에서 시작된다.<br><sub>The journey of a thousand miles begins with one step. — 노자 · 도덕경</sub>
+☀️ 오전 8시 — 예정<br>**백절불굴 (百折不屈)** · 백 번 꺾여도 굴하지 않는다.
 
-🌙 저녁 7시 — 예정<br>느려도 꾸준한 쪽이 결국 이긴다.<br><sub>Slow and steady wins the race. — 이솝 우화</sub>
+🌙 저녁 7시 — 예정<br>지금 죽는다 치고 네 삶을 한번 평가해라.
 
 ### 1/13 (수)
 
-☀️ 오전 8시 — 예정<br>힘들다고 말하는 동안에도 시간은 간다.
+☀️ 오전 8시 — 예정<br>편안함은 꿈을 죽인다.
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**포기하지 마** · 여기까지 온 것도 아무나 못 하는 거야.<br><sub>→ 지금 그만두고 싶은 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>언제나 사랑해.
 
 ### 1/14 (목)
 
-☀️ 오전 8시 — 예정<br>**다시** · 넘어진 횟수는 중요하지 않다. 일어난 횟수만 남는다.
+☀️ 오전 8시 — 예정<br>억울하면 강해져라.
 
-🌙 저녁 7시 — 예정<br>상처는 굳은살이 된다. 그게 강해지는 거다.
+🌙 저녁 7시 — 예정<br>만약 네가 1년 전의 너와 싸운다면 이길 자신이 있는가?
 
 ### 1/15 (금)
 
-☀️ 오전 8시 — 예정<br>실패는 받아들일 수 있다. 시도하지 않는 건 못 받아들인다.<br><sub>I can accept failure. But I can't accept not trying. — 마이클 조던</sub>
+☀️ 오전 8시 — 예정<br>포기하고 싶을 때가 성공에 가장 가까운 순간이다.
 
-🌙 저녁 7시 — 예정<br>쉬워지길 바라지 말고 네가 나아지길 바라라.<br><sub>Don't wish it were easier. Wish you were better. — 짐 론</sub>
+🌙 저녁 7시 — 예정<br>진지하게 6개월 동안 뭐했냐?
 
 ### 1/16 (토)
 
-☀️ 오전 8시 — 예정<br>게으름은 가장 비싼 습관이다.
+☀️ 오전 8시 — 예정<br>너가 이미 이긴 싸움이다, 주저하지 마라.
 
-🌙 저녁 7시 — 예정<br>**올해** · 버틴 너에게 박수.
+🌙 저녁 7시 — 예정<br>도망칠 곳을 없애라.
 
 ### 1/17 (일)
 
-☀️ 오전 8시 — 예정<br>**지금** · 나중은 없다. 지금 해.
+☀️ 오전 8시 — 예정<br>후회 없이 살아라, 나는 오늘도 전부를 건다.
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**같이 하자** · 혼자면 사흘, 둘이면 끝까지.<br><sub>→ 새해 목표 같이 지킬 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>정말 좋아하는 사람에게 이 게시물을 보내주세요.
 
 ### 1/18 (월)
 
-☀️ 오전 8시 — 예정<br>좋은 사람이 뭔지 따지지 말고 그냥 그런 사람이 돼라.<br><sub>Waste no more time arguing what a good man should be. Be one. — 마르쿠스 아우렐리우스 · 명상록</sub>
+☀️ 오전 8시 — 예정<br>네가 안 하면 누가 하나.
 
-🌙 저녁 7시 — 예정<br>챔피언은 될 때까지 한다.<br><sub>Champions keep playing until they get it right. — 빌리 진 킹</sub>
+🌙 저녁 7시 — 예정<br>평범함에 안주하는 순간, 가능성은 멈춘다.
 
 ### 1/19 (화)
 
-☀️ 오전 8시 — 예정<br>꿈만 크고 행동이 작으면 그건 망상이다.
+☀️ 오전 8시 — 예정<br>반복, 노력, 성공.
 
-🌙 저녁 7시 — 예정<br>**믿어** · 아무도 안 믿어 줘도 너는 너를 믿어.
+🌙 저녁 7시 — 예정<br>네가 졌다면 노력이 부족한 거다.
 
 ### 1/20 (수)
 
-☀️ 오전 8시 — 예정<br>**상상해** · 그리고 오늘, 하나만 해. 현실로 돌아온다.
+☀️ 오전 8시 — 예정<br>말보단 행동으로 옮겨라.
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**너라서** · 아무한테나 속 얘기 안 해.<br><sub>→ 속 얘기 다 하는 단 한 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>좋아한다고 해주면 안 돼?
 
 ### 1/21 (목)
 
-☀️ 오전 8시 — 예정<br>운은 용감한 자의 편이다.<br><sub>Fortune favors the bold. — 베르길리우스 · 아이네이스</sub>
+☀️ 오전 8시 — 예정<br>외로워 마라.
 
-🌙 저녁 7시 — 예정<br>스스로를 다스리지 못하는 자는 자유롭지 않다.<br><sub>No man is free who is not master of himself. — 에픽테토스</sub>
+🌙 저녁 7시 — 예정<br>흔들리지 마라.
 
 ### 1/22 (금)
 
-☀️ 오전 8시 — 예정<br>쉬운 길만 고르면 쉬운 인생은 오지 않는다.
+☀️ 오전 8시 — 예정<br>나에겐 불가능이란 없다.
 
-🌙 저녁 7시 — 예정<br>**한 번 더** · 딱 한 번만 더.
+🌙 저녁 7시 — 예정<br>아무도 못 하는 것: 하루 동안 할 수 있는 최선을 다하는 것.
 
 ### 1/23 (토)
 
-☀️ 오전 8시 — 예정<br>**두려워도 가** · 용기는 겁이 없는 게 아니라 겁나도 가는 거다.
+☀️ 오전 8시 — 예정<br>안 되면 될 때까지.
 
-🌙 저녁 7시 — 예정<br>오늘 버린 시간은 다시 안 온다.
+🌙 저녁 7시 — 예정<br>바뀌어라. 너가 너조차 알아보지 못할 만큼
 
 ### 1/24 (일)
 
-☀️ 오전 8시 — 예정<br>먼저 어떤 사람이 될지 정하고, 그다음 해야 할 일을 해라.<br><sub>First say to yourself what you would be; then do what you have to do. — 에픽테토스</sub>
+☀️ 오전 8시 — 예정<br>하기 싫으면 그냥 하라. 하고 싶다면 제대로 하라.
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**기억해** · 네가 제일 힘들 때 내가 여기 있다는 거.<br><sub>→ 무슨 일이 있어도 편이 돼 줄 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>너 때문에 오늘이 특별해.
 
 ### 1/25 (월)
 
-☀️ 오전 8시 — 예정<br>오늘 미룬 일은 내일 두 배로 온다.
+☀️ 오전 8시 — 예정<br>실패를 극도로 싫어하라.
 
-🌙 저녁 7시 — 예정<br>**잊지 마** · 네가 왜 여기까지 왔는지.
+🌙 저녁 7시 — 예정<br>안 되면 되게 하라.
 
 ### 1/26 (화)
 
-☀️ 오전 8시 — 예정<br>**이겨** · 남이 아니라 어제의 나를.
+☀️ 오전 8시 — 예정<br>과거는 과거다, 현재에 집중하라.
 
-🌙 저녁 7시 — 예정<br>안 보이는 노력이 제일 크게 돌아온다.
+🌙 저녁 7시 — 예정<br>무너지면 다시 쌓으면 된다.
 
 ### 1/27 (수)
 
-☀️ 오전 8시 — 예정<br>재능이 노력하지 않을 때 노력이 재능을 이긴다.<br><sub>Hard work beats talent when talent doesn't work hard. — 팀 노트키</sub>
+☀️ 오전 8시 — 예정<br>머리가 안 되면 몸을 써라.
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**덕분이야** · 내가 조금 나아진 건 전부 네 덕분이야.<br><sub>→ 나를 더 나은 사람으로 만든 사람에게 보내주세요</sub>
+🌙 저녁 7시 — 예정 · 💌 공유형<br>너와 함께라서 행복해.
 
 ### 1/28 (목)
 
-☀️ 오전 8시 — 예정<br>1년 뒤의 너는 오늘의 너에게 고마워할까.
+☀️ 오전 8시 — 예정<br>최고의 복수는 성공이다.
 
-🌙 저녁 7시 — 예정<br>**내일 봐** · 오늘보다 나은 너로.
+🌙 저녁 7시 — 예정<br>시작은 바꿀 수 없지만, 결말은 바꿀 수 있다.<br><sub>You can't change the beginning, But you can change the ending.</sub>
 
 ### 1/29 (금)
 
-☀️ 오전 8시 — 예정<br>**나는 된다** · 믿는 순간부터 방법이 보인다.
+☀️ 오전 8시 — 예정<br>네 가문에서 너 같은 아이가 나오기를 너의 조상들이 하나같이 기다렸다.
 
-🌙 저녁 7시 — 예정<br>누군가는 지금 네가 포기하길 바란다.
+🌙 저녁 7시 — 예정<br>영원히 살 것처럼 꿈꾸고, 오늘이 마지막인 것처럼 간절하라.<br><sub>Dream as if you'll live forever, Be desperate as if today is your last.</sub>
 
 ### 1/30 (토)
 
-☀️ 오전 8시 — 예정<br>고통 없이는 얻는 것도 없다.<br><sub>No pain, no gain. — 속담</sub>
+☀️ 오전 8시 — 예정<br>가장 큰 재능은 다시 일어서는 것이다.<br><sub>The greatest talent is to stand up again.</sub>
 
-🌙 저녁 7시 — 예정<br>성공은 작은 노력이 매일 쌓인 합이다.<br><sub>Success is the sum of small efforts, repeated day in and day out. — 로버트 콜리어</sub>
+🌙 저녁 7시 — 예정<br>**粉骨碎身 (분골쇄신)** · 뼈를 가루 내고 몸을 부숴 뜻을 이룬다.
 
 ### 1/31 (일)
 
-☀️ 오전 8시 — 예정<br>새해 결심 말고 오늘 행동.
+☀️ 오전 8시 — 예정<br>**난 해낸다** · 안 된다고 하는 사람이 많을수록 기어코 해내고 말겠다는 결심은 더 굳세져야 한다. — 故정주영 회장
 
-🌙 저녁 7시 — 예정 · 💌 공유형<br>**한 달 버텼다** · 1월, 여기까지 같이 온 우리 둘 다 대단해.<br><sub>→ 1월을 같이 버틴 사람에게 보내주세요</sub>
-
-## 12/11까지 올라간 게시물 (이전 형식, 이미지 카드)
-
-- 12/8 아침 『월든』 · 12/10 아침·저녁 · 12/11 저녁 (12/9 두 개, 12/11 아침은 GitHub 예약 누락으로 안 올라감)
+🌙 저녁 7시 — 예정 · 💌 공유형<br>세상에서 제일 좋아해.

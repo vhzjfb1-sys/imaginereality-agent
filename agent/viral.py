@@ -1,0 +1,107 @@
+"""레퍼런스 계정에서 실제로 반응이 컸던 문구 원문 (2026-12-14 수집).
+
+숫자는 수집 당시 좋아요(또는 조회수) / 공유. 반응 큰 순서대로 먼저 쓴다.
+- joongsim.mind (3.5만): 검은 화면, 영어 이탤릭 + 한글 번역
+- eligo.ku: 검은 화면 한글 문구 (조회수 기준)
+- one_line.mindset: 검은 화면 짧은 한 줄
+- 공유형: kdh__on(4만), goback_you(19.8만), 인스타 검색 '생각나는 사람에게 보내주세요'
+"""
+
+# 명언형 (오전·저녁 기본) — 반응 순
+QUOTES = [
+    dict(en="You can't change the beginning,\nBut you can change the ending.", ko="시작은 바꿀 수 없지만,\n결말은 바꿀 수 있다."),  # joongsim 6.4만 / 공유 2.3만
+    dict(ko="네 가문에서\n너 같은 아이가 나오기를\n너의 조상들이 하나같이 기다렸다."),  # eligo 조회 21.7만
+    dict(en="Dream as if you'll live forever,\nBe desperate as if today is your last.", ko="영원히 살 것처럼 꿈꾸고,\n오늘이 마지막인 것처럼 간절하라."),  # 3.6만
+    dict(en="The greatest talent is\nto stand up again.", ko="가장 큰 재능은\n다시 일어서는 것이다."),  # 3.5만
+    dict(title="粉骨碎身 (분골쇄신)", ko="뼈를 가루 내고 몸을 부숴 뜻을 이룬다."),  # eligo 조회 17.9만
+    dict(title="난 해낸다", ko="안 된다고 하는 사람이 많을수록 기어코 해내고\n말겠다는 결심은 더 굳세져야 한다.", by="故정주영 회장"),  # eligo 조회 10만
+    dict(en="Do not try to outdo others,\nBeat me.", ko="남을 이기려 하지 말고,\n나를 이겨라."),  # 9557
+    dict(en="To the day the ones you once looked up to,\nStand right across from you.", ko="네가 동경하던 존재와,\n마주 설 그날을 위하여."),  # 8960
+    dict(en="The thing you want most is,\nwaiting where you fear most.", ko="네가 가장 두려워하는 그곳에,\n네가 가장 원하는 게 있다."),  # 8030
+    dict(en="When you feel like quitting,\nremember why you started.", ko="포기하고 싶을 때,\n시작했던 그 순간의 간절함을 기억하라."),  # 6306
+    dict(en="As long as you don't give up on dreams,\nEven my dreams won't give up on you.", ko="네가 꿈을 포기하지 않는 한,\n꿈도 너를 포기하지 않는다."),  # 4919
+    dict(en="Hardships often prepare ordinary people\nfor an extraordinary destiny.", ko="고난은 종종 평범한 사람을\n비범한 운명으로 이끈다."),  # eligo 조회 4735
+    dict(ko="그들은 내 날개를 자르려 했다\n근데 나는 그때 처음으로 알았다\n내게 날개가 있다는 걸"),  # eligo 조회 4771
+    dict(ko="나는 반드시 이긴다\n지금이 아니라도\n죽기 전에 반드시 이긴다"),  # eligo 조회 4317
+    dict(title="변화가 두렵다고?", ko="변화를 두려워하는 순간\n도태는 시작된다.", by="故이병철 회장"),  # eligo 조회 4237
+    dict(en="A today stronger than yesterday,\nThat is my only goal.", ko="어제보다 강해진 오늘,\n그것이 내 유일한 목표다."),  # 4159
+    dict(en="To every days that tried to break me,\nI will answer, in the end, with results.", ko="나를 무너뜨리려던 모든 날들에게,\n끝내 결과로 답하겠다."),  # 4068
+    dict(en="Because my longing is greater than my fear,\nI will never give up.", ko="두려움보다 간절함이 컸기에,\n결코 포기하지 않겠다."),  # 3427
+    dict(en="Hold an impossible dream in your heart,\ngive everything in this very moment.", ko="가슴속에는 불가능한 꿈을 품고,\n지금 이 순간에 치열하라."),  # 3426
+    dict(en="Do not wish for less pain,\nWish for more strength.", ko="고통이 줄어들길 바라지 말고,\n내가 더 강해지길 바라라."),  # 3216
+    dict(en="If it scares you,\nit's worth doing.", ko="겁이 난다면,\n해볼 만한 가치가 있다."),  # 3026
+    dict(en="Yesterday is history,\nand today is the day to make history.", ko="어제는 역사가 되었고,\n오늘은 역사를 쓸 수 있는 날이다."),  # 2687
+    dict(en="I can't change the beginning,\nbut Start now and change the ending.", ko="과거로 돌아가 시작을 바꿀 수는 없지만,\n지금 시작하여 결말을 바꿀 수 있다."),  # 2469
+    dict(en="I swear,\ntrying to give meaning to today's pain.", ko="맹세한다,\n오늘의 고통에 의미를 만들겠다고."),  # 2349
+    dict(en="No matter how long it takes,\nI will make it happen in the end.", ko="시간이 얼마나 걸리든 상관없다,\n결국 이뤄 내겠다."),  # 2215
+    dict(en="If you are afraid of this path,\nMove forward, carrying your fears.", ko="네가 가는 길이 두렵다면,\n두려움을 안은 채로 나아가라."),  # 1676
+    dict(en="Don't limit your challenges,\nChallenge your limits.", ko="네 도전에 한계를 두지 말고,\n네 한계에 끊임없이 도전하라."),  # 1447
+    dict(en="It's supposed to be hard,\nThat's what makes it great.", ko="힘든 것이 당연하다,\n그래서 더 위대한 것이다."),  # 1118
+    dict(en="Courage is, in any situation,\nIt is to move forward.", ko="용기란 어떠한 상황에서도,\n앞으로 나아가는 것이다."),  # 1103
+    dict(en="Sometimes the smallest step,\nEnds up being the biggest change.", ko="때로는 가장 작은 한 걸음이,\n결국 가장 큰 변화가 된다."),  # 1086
+    dict(en="Rather than turn back with regret,\nI will pour out everything and fall.", ko="후회를 안고 돌아서느니,\n내 전부를 쏟고 쓰러지겠다."),
+    dict(en="To quit,\nYou've endured too much.", ko="너는 그만두기엔,\n너무 많은 걸 견뎌왔다."),
+    dict(en="I swear,\nI won't collapse again for the same reason.", ko="맹세한다,\n다시는 같은 이유로 무너지지 않겠다고."),
+    dict(en="I'll give it my all,\nSo that there is no regret.", ko="내 전부를 걸겠다,\n후회가 남지 않도록."),
+    dict(en="Today is not all of me,\nBut today builds all of me.", ko="오늘은 내 전부가 아니다,\n그러나 오늘이 내 전부를 만든다."),
+    dict(en="Prepare quietly and,\nprove yourself overwhelmingly.", ko="조용히 준비하고,\n압도적으로 증명하라."),
+    dict(en="You only live once,\nGive it your all.", ko="한 번뿐인 인생이다,\n네 전부를 걸어라."),
+    dict(en="So desperate, I couldn't give up.\nSo certain, I couldn't stop.", ko="그토록 간절했기에 포기할 수 없었고,\n그토록 믿었기에 멈출 수 없었다."),
+    dict(en="Only you can make you quit,\nOnly you can make you go on.", ko="너를 포기하게 만들 수 있는 건 너뿐이고,\n너를 계속하게 만들 수 있는 것도 너뿐이다."),
+    dict(en="Don't compare your beginning\nto someone else's middle.", ko="네 시작을 남의 중간과 비교하지 마라."),
+    dict(en="Effort is,\nthe greatest talent everyone is given.", ko="노력이란,\n누구에게나 주어진 가장 큰 재능이다."),
+    dict(en="Stop when you're done,\nNot when you're tired.", ko="지쳤을 때가 아니라,\n끝났을 때 멈춰라."),
+    dict(en="Do not pray that life will become easier,\nPray that you become stronger.", ko="삶이 쉬워지길 기도하지 마라,\n네가 더 강해지길 기도하라."),
+    dict(en="I can't promise the win,\nI promise I'll go the distance.", ko="결과는 약속할 수 없다,\n하지만 끝까지 가는 건 약속한다."),
+    dict(en="Endure the darkest silence,\nProve it with a thunderous victory.", ko="가장 어두운 침묵을 견뎌라,\n천둥 같은 승리로 증명하라."),
+    dict(en="Be humble as if you've lost everything,\nBe bold as if you've got nothing to lose.", ko="모든 걸 잃은 것처럼 겸손하고,\n잃을 게 없는 것처럼 담대하라."),
+    dict(en="Fall as many times as you must,\nRise once again.", ko="몇 번을 넘어져도,\n또 한 번 일어나라."),
+    dict(ko="아직 안끝났다\n여기까지 어떻게 왔는지를\n절대 잊지마라"),  # eligo
+    # one_line.mindset — 짧은 한 줄
+    dict(title="백절불굴 (百折不屈)", ko="백 번 꺾여도 굴하지 않는다."),
+    dict(ko="지금 죽는다 치고 네 삶을 한번 평가해라."),
+    dict(ko="편안함은 꿈을 죽인다."),
+    dict(ko="억울하면 강해져라."),
+    dict(ko="만약 네가\n1년 전의 너와 싸운다면 이길 자신이 있는가?"),
+    dict(ko="포기하고 싶을 때가\n성공에 가장 가까운 순간이다."),
+    dict(ko="진지하게 6개월 동안 뭐했냐?"),
+    dict(ko="너가 이미 이긴 싸움이다,\n주저하지 마라."),
+    dict(ko="도망칠 곳을 없애라."),
+    dict(ko="후회 없이 살아라,\n나는 오늘도 전부를 건다."),
+    dict(ko="네가 안 하면 누가 하나."),
+    dict(ko="평범함에 안주하는 순간, 가능성은 멈춘다."),
+    dict(ko="반복, 노력, 성공."),
+    dict(ko="네가 졌다면 노력이 부족한 거다."),
+    dict(ko="말보단 행동으로 옮겨라."),
+    dict(ko="외로워 마라."),
+    dict(ko="흔들리지 마라."),
+    dict(ko="나에겐 불가능이란 없다."),
+    dict(ko="아무도 못 하는 것:\n하루 동안 할 수 있는 최선을 다하는 것."),
+    dict(ko="안 되면 될 때까지."),
+    dict(ko="바뀌어라.\n너가 너조차 알아보지 못할 만큼"),
+    dict(ko="하기 싫으면 그냥 하라.\n하고 싶다면 제대로 하라."),
+    dict(ko="실패를 극도로 싫어하라."),
+    dict(ko="안 되면 되게 하라."),
+    dict(ko="과거는 과거다,\n현재에 집중하라."),
+    dict(ko="무너지면 다시 쌓으면 된다."),
+    dict(ko="머리가 안 되면 몸을 써라."),
+    dict(ko="최고의 복수는 성공이다."),
+]
+
+# 공유형 (수·일 저녁) — 날짜별. 원문 그대로, 캡션도 원문 한 줄.
+SHARE = {
+    "2026-12-16": "올해가 끝나기 전에\n가장 고마웠던 사람에게\n이 글을 꼭 보내주세요.",  # goback_you 1.3만 / 공유 907
+    "2026-12-20": "나 진짜 너 사랑하나 봐.",  # kdh__on 23만 / 공유 3.2만
+    "2026-12-23": "크리스마스에 할 거 없어?\n그럼 나랑 같이 보낼래?",  # kdh__on 3738 / 365
+    "2026-12-27": "2026년이 가기 전\n가장 먼저 떠오르는 사람에게\n이 게시글을 보내주세요.",
+    "2026-12-30": "올 한 해 가장 많이 생각났던 사람에게\n이 게시물을 보내주세요.",
+    "2027-01-03": "2027년에도 잘 부탁해.",  # kdh__on
+    "2027-01-06": "너가 정말 보고 싶다.",  # kdh__on 13.4만 / 공유 2만
+    "2027-01-10": "나 정말 너 많이 좋아하는 거 같아.",  # kdh__on 897 / 132
+    "2027-01-13": "언제나 사랑해.",  # 1804 / 174
+    "2027-01-17": "정말 좋아하는 사람에게\n이 게시물을 보내주세요.",
+    "2027-01-20": "좋아한다고 해주면 안 돼?",  # goback_you 4467 / 212
+    "2027-01-24": "너 때문에 오늘이 특별해.",
+    "2027-01-27": "너와 함께라서 행복해.",
+    "2027-01-31": "세상에서 제일 좋아해.",
+}

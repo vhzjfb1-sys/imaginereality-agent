@@ -209,9 +209,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "증명해",
-      "ko": "말로 말고, 결과로.",
-      "caption": "증명해. 말로 말고, 결과로.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "시작은 바꿀 수 없지만, 결말은 바꿀 수 있다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "You can't change the beginning,\nBut you can change the ending.",
+      "ko": "시작은 바꿀 수 없지만,\n결말은 바꿀 수 있다."
     },
     {
       "id": "2026-12-15-night",
@@ -222,8 +222,8 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "오늘의 너를\n내일의 네가 넘어서면 된다.",
-      "caption": "오늘의 너를 내일의 네가 넘어서면 된다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "네 가문에서 너 같은 아이가 나오기를 너의 조상들이 하나같이 기다렸다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "ko": "네 가문에서\n너 같은 아이가 나오기를\n너의 조상들이 하나같이 기다렸다."
     },
     {
       "id": "2026-12-16-day",
@@ -234,10 +234,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "Stay hungry. Stay foolish.",
-      "ko": "늘 배고프게, 늘 우직하게.",
-      "by": "스티브 잡스 · 2005 스탠퍼드 연설",
-      "caption": "늘 배고프게, 늘 우직하게.\n— 스티브 잡스 · 2005 스탠퍼드 연설\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "영원히 살 것처럼 꿈꾸고, 오늘이 마지막인 것처럼 간절하라.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Dream as if you'll live forever,\nBe desperate as if today is your last.",
+      "ko": "영원히 살 것처럼 꿈꾸고,\n오늘이 마지막인 것처럼 간절하라."
     },
     {
       "id": "2026-12-16-night",
@@ -248,11 +247,10 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "caption": "네가 그랬어. 힘들 때 아무것도 묻지 않고 그냥 옆에 있어 줬지.\n\n→ 그때 옆에 있어 준 그 사람에게 보내주세요.\n보내기 망설여진다면, 댓글에 그 사람 이름 첫 글자만 남겨줘.\n.\n.\n#고마운사람 #보내고싶은사람 #동기부여 #마인드셋 #imaginereality",
-      "title": "네가 그랬어",
-      "ko": "힘들 때 아무것도 묻지 않고\n그냥 옆에 있어 줬지.",
-      "share": "그때 옆에 있어 준 그 사람에게\n보내주세요",
-      "kind": "share"
+      "caption": "올해가 끝나기 전에 가장 고마웠던 사람에게 이 글을 꼭 보내주세요.\n.\n.\n#공감 #감성 #글귀 #imaginereality",
+      "share": "올해가 끝나기 전에\n가장 고마웠던 사람에게\n이 글을 꼭 보내주세요.",
+      "kind": "share",
+      "ko": "올해가 끝나기 전에\n가장 고마웠던 사람에게\n이 글을 꼭 보내주세요."
     },
     {
       "id": "2026-12-17-day",
@@ -263,8 +261,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "오늘 안 하면\n내일도 안 한다.",
-      "caption": "오늘 안 하면 내일도 안 한다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "가장 큰 재능은 다시 일어서는 것이다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "The greatest talent is\nto stand up again.",
+      "ko": "가장 큰 재능은\n다시 일어서는 것이다."
     },
     {
       "id": "2026-12-17-night",
@@ -275,9 +274,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "쉬어도 돼",
-      "ko": "포기만 하지 마.",
-      "caption": "쉬어도 돼. 포기만 하지 마.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "粉骨碎身 (분골쇄신). 뼈를 가루 내고 몸을 부숴 뜻을 이룬다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "title": "粉骨碎身 (분골쇄신)",
+      "ko": "뼈를 가루 내고 몸을 부숴 뜻을 이룬다."
     },
     {
       "id": "2026-12-18-day",
@@ -288,9 +287,10 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "일어나",
-      "ko": "누워서 바뀌는 인생은 없다.",
-      "caption": "일어나. 누워서 바뀌는 인생은 없다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "난 해낸다. 안 된다고 하는 사람이 많을수록 기어코 해내고 말겠다는 결심은 더 굳세져야 한다.\n— 故정주영 회장\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "title": "난 해낸다",
+      "ko": "안 된다고 하는 사람이 많을수록 기어코 해내고\n말겠다는 결심은 더 굳세져야 한다.",
+      "by": "故정주영 회장"
     },
     {
       "id": "2026-12-18-night",
@@ -301,8 +301,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "남들이 모르는 밤이\n너를 만든다.",
-      "caption": "남들이 모르는 밤이 너를 만든다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "남을 이기려 하지 말고, 나를 이겨라.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Do not try to outdo others,\nBeat me.",
+      "ko": "남을 이기려 하지 말고,\n나를 이겨라."
     },
     {
       "id": "2026-12-19-day",
@@ -313,10 +314,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "Hard choices, easy life.\nEasy choices, hard life.",
-      "ko": "어려운 선택은 쉬운 삶을,\n쉬운 선택은 어려운 삶을 만든다.",
-      "by": "예지 그레고렉",
-      "caption": "어려운 선택은 쉬운 삶을, 쉬운 선택은 어려운 삶을 만든다.\n— 예지 그레고렉\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "네가 동경하던 존재와, 마주 설 그날을 위하여.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "To the day the ones you once looked up to,\nStand right across from you.",
+      "ko": "네가 동경하던 존재와,\n마주 설 그날을 위하여."
     },
     {
       "id": "2026-12-19-night",
@@ -327,10 +327,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "That which does not kill us\nmakes us stronger.",
-      "ko": "죽지 않을 만큼의 고통은\n나를 더 강하게 만든다.",
-      "by": "니체",
-      "caption": "죽지 않을 만큼의 고통은 나를 더 강하게 만든다.\n— 니체\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "네가 가장 두려워하는 그곳에, 네가 가장 원하는 게 있다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "The thing you want most is,\nwaiting where you fear most.",
+      "ko": "네가 가장 두려워하는 그곳에,\n네가 가장 원하는 게 있다."
     },
     {
       "id": "2026-12-20-day",
@@ -341,8 +340,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "남들이 쉴 때\n차이가 벌어진다.",
-      "caption": "남들이 쉴 때 차이가 벌어진다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "포기하고 싶을 때, 시작했던 그 순간의 간절함을 기억하라.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "When you feel like quitting,\nremember why you started.",
+      "ko": "포기하고 싶을 때,\n시작했던 그 순간의 간절함을 기억하라."
     },
     {
       "id": "2026-12-20-night",
@@ -353,11 +353,10 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "caption": "보고 싶다. 자주 못 봐도 생각은 매일 했어.\n\n→ 올해 제일 보고 싶었던 사람에게 보내주세요.\n보내기 망설여진다면, 댓글에 그 사람 이름 첫 글자만 남겨줘.\n.\n.\n#고마운사람 #보내고싶은사람 #동기부여 #마인드셋 #imaginereality",
-      "title": "보고 싶다",
-      "ko": "자주 못 봐도\n생각은 매일 했어.",
-      "share": "올해 제일 보고 싶었던 사람에게\n보내주세요",
-      "kind": "share"
+      "caption": "나 진짜 너 사랑하나 봐.\n.\n.\n#공감 #감성 #글귀 #imaginereality",
+      "share": "나 진짜 너 사랑하나 봐.",
+      "kind": "share",
+      "ko": "나 진짜 너 사랑하나 봐."
     },
     {
       "id": "2026-12-21-day",
@@ -368,9 +367,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "멈추지 마",
-      "ko": "느려도 된다. 멈추지만 마.",
-      "caption": "멈추지 마. 느려도 된다. 멈추지만 마.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "네가 꿈을 포기하지 않는 한, 꿈도 너를 포기하지 않는다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "As long as you don't give up on dreams,\nEven my dreams won't give up on you.",
+      "ko": "네가 꿈을 포기하지 않는 한,\n꿈도 너를 포기하지 않는다."
     },
     {
       "id": "2026-12-21-night",
@@ -381,8 +380,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "결과가 안 보여도\n쌓이고 있다.",
-      "caption": "결과가 안 보여도 쌓이고 있다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "고난은 종종 평범한 사람을 비범한 운명으로 이끈다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Hardships often prepare ordinary people\nfor an extraordinary destiny.",
+      "ko": "고난은 종종 평범한 사람을\n비범한 운명으로 이끈다."
     },
     {
       "id": "2026-12-22-day",
@@ -393,10 +393,8 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "Fall seven times,\nstand up eight.",
-      "ko": "일곱 번 넘어지면\n여덟 번 일어나라.",
-      "by": "일본 속담",
-      "caption": "일곱 번 넘어지면 여덟 번 일어나라.\n— 일본 속담\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "그들은 내 날개를 자르려 했다 근데 나는 그때 처음으로 알았다 내게 날개가 있다는 걸\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "ko": "그들은 내 날개를 자르려 했다\n근데 나는 그때 처음으로 알았다\n내게 날개가 있다는 걸"
     },
     {
       "id": "2026-12-22-night",
@@ -407,10 +405,8 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "I am the master of my fate,\nI am the captain of my soul.",
-      "ko": "나는 내 운명의 주인이며\n내 영혼의 선장이다.",
-      "by": "윌리엄 헨리 · 인빅터스",
-      "caption": "나는 내 운명의 주인이며 내 영혼의 선장이다.\n— 윌리엄 헨리 · 인빅터스\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "나는 반드시 이긴다 지금이 아니라도 죽기 전에 반드시 이긴다\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "ko": "나는 반드시 이긴다\n지금이 아니라도\n죽기 전에 반드시 이긴다"
     },
     {
       "id": "2026-12-23-day",
@@ -421,8 +417,10 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "지금 힘든 건\n올라가고 있어서다.",
-      "caption": "지금 힘든 건 올라가고 있어서다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "변화가 두렵다고?. 변화를 두려워하는 순간 도태는 시작된다.\n— 故이병철 회장\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "title": "변화가 두렵다고?",
+      "ko": "변화를 두려워하는 순간\n도태는 시작된다.",
+      "by": "故이병철 회장"
     },
     {
       "id": "2026-12-23-night",
@@ -433,11 +431,10 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "caption": "같이 가자. 내년엔 너랑 더 높은 데서 웃고 싶다.\n\n→ 2027년에도 함께하고 싶은 사람에게 보내주세요.\n보내기 망설여진다면, 댓글에 그 사람 이름 첫 글자만 남겨줘.\n.\n.\n#고마운사람 #보내고싶은사람 #동기부여 #마인드셋 #imaginereality",
-      "title": "같이 가자",
-      "ko": "내년엔 너랑\n더 높은 데서 웃고 싶다.",
-      "share": "2027년에도 함께하고 싶은 사람에게\n보내주세요",
-      "kind": "share"
+      "caption": "크리스마스에 할 거 없어? 그럼 나랑 같이 보낼래?\n.\n.\n#공감 #감성 #글귀 #imaginereality",
+      "share": "크리스마스에 할 거 없어?\n그럼 나랑 같이 보낼래?",
+      "kind": "share",
+      "ko": "크리스마스에 할 거 없어?\n그럼 나랑 같이 보낼래?"
     },
     {
       "id": "2026-12-24-day",
@@ -448,10 +445,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "해 봤어?",
-      "ko": "안 해 보고 안 된다고 하지 마.",
-      "by": "정주영",
-      "caption": "해 봤어?. 안 해 보고 안 된다고 하지 마.\n— 정주영\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "어제보다 강해진 오늘, 그것이 내 유일한 목표다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "A today stronger than yesterday,\nThat is my only goal.",
+      "ko": "어제보다 강해진 오늘,\n그것이 내 유일한 목표다."
     },
     {
       "id": "2026-12-24-night",
@@ -462,8 +458,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "오늘 흘린 땀은\n배신하지 않는다.",
-      "caption": "오늘 흘린 땀은 배신하지 않는다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "나를 무너뜨리려던 모든 날들에게, 끝내 결과로 답하겠다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "To every days that tried to break me,\nI will answer, in the end, with results.",
+      "ko": "나를 무너뜨리려던 모든 날들에게,\n끝내 결과로 답하겠다."
     },
     {
       "id": "2026-12-25-day",
@@ -474,10 +471,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "Discipline equals freedom.",
-      "ko": "규율이 곧 자유다.",
-      "by": "조코 윌링크",
-      "caption": "규율이 곧 자유다.\n— 조코 윌링크\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "두려움보다 간절함이 컸기에, 결코 포기하지 않겠다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Because my longing is greater than my fear,\nI will never give up.",
+      "ko": "두려움보다 간절함이 컸기에,\n결코 포기하지 않겠다."
     },
     {
       "id": "2026-12-25-night",
@@ -488,10 +484,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "A smooth sea never made\na skilled sailor.",
-      "ko": "잔잔한 바다는\n노련한 선원을 만들지 못한다.",
-      "by": "속담",
-      "caption": "잔잔한 바다는 노련한 선원을 만들지 못한다.\n— 속담\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "가슴속에는 불가능한 꿈을 품고, 지금 이 순간에 치열하라.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Hold an impossible dream in your heart,\ngive everything in this very moment.",
+      "ko": "가슴속에는 불가능한 꿈을 품고,\n지금 이 순간에 치열하라."
     },
     {
       "id": "2026-12-26-day",
@@ -502,8 +497,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "기분이 내킬 때까지\n기다리지 마.",
-      "caption": "기분이 내킬 때까지 기다리지 마.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "고통이 줄어들길 바라지 말고, 내가 더 강해지길 바라라.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Do not wish for less pain,\nWish for more strength.",
+      "ko": "고통이 줄어들길 바라지 말고,\n내가 더 강해지길 바라라."
     },
     {
       "id": "2026-12-26-night",
@@ -514,9 +510,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "기억해",
-      "ko": "처음 시작한 이유를.",
-      "caption": "기억해. 처음 시작한 이유를.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "겁이 난다면, 해볼 만한 가치가 있다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "If it scares you,\nit's worth doing.",
+      "ko": "겁이 난다면,\n해볼 만한 가치가 있다."
     },
     {
       "id": "2026-12-27-day",
@@ -527,9 +523,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "버텨",
-      "ko": "버티는 놈이 결국 이긴다.",
-      "caption": "버텨. 버티는 놈이 결국 이긴다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "어제는 역사가 되었고, 오늘은 역사를 쓸 수 있는 날이다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Yesterday is history,\nand today is the day to make history.",
+      "ko": "어제는 역사가 되었고,\n오늘은 역사를 쓸 수 있는 날이다."
     },
     {
       "id": "2026-12-27-night",
@@ -540,11 +536,10 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "caption": "미안했어. 그때 내가 먼저 연락했어야 했는데.\n\n→ 올해가 끝나기 전에 연락하고 싶은 사람에게 보내주세요.\n보내기 망설여진다면, 댓글에 그 사람 이름 첫 글자만 남겨줘.\n.\n.\n#고마운사람 #보내고싶은사람 #동기부여 #마인드셋 #imaginereality",
-      "title": "미안했어",
-      "ko": "그때 내가 먼저\n연락했어야 했는데.",
-      "share": "올해가 끝나기 전에\n연락하고 싶은 사람에게 보내주세요",
-      "kind": "share"
+      "caption": "2026년이 가기 전 가장 먼저 떠오르는 사람에게 이 게시글을 보내주세요.\n.\n.\n#공감 #감성 #글귀 #imaginereality",
+      "share": "2026년이 가기 전\n가장 먼저 떠오르는 사람에게\n이 게시글을 보내주세요.",
+      "kind": "share",
+      "ko": "2026년이 가기 전\n가장 먼저 떠오르는 사람에게\n이 게시글을 보내주세요."
     },
     {
       "id": "2026-12-28-day",
@@ -555,10 +550,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "What stands in the way\nbecomes the way.",
-      "ko": "길을 막는 것이\n곧 길이 된다.",
-      "by": "마르쿠스 아우렐리우스 · 명상록",
-      "caption": "길을 막는 것이 곧 길이 된다.\n— 마르쿠스 아우렐리우스 · 명상록\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "과거로 돌아가 시작을 바꿀 수는 없지만, 지금 시작하여 결말을 바꿀 수 있다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "I can't change the beginning,\nbut Start now and change the ending.",
+      "ko": "과거로 돌아가 시작을 바꿀 수는 없지만,\n지금 시작하여 결말을 바꿀 수 있다."
     },
     {
       "id": "2026-12-28-night",
@@ -569,10 +563,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "I've failed over and over.\nAnd that is why I succeed.",
-      "ko": "나는 계속 실패했다.\n그래서 성공했다.",
-      "by": "마이클 조던",
-      "caption": "나는 계속 실패했다. 그래서 성공했다.\n— 마이클 조던\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "맹세한다, 오늘의 고통에 의미를 만들겠다고.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "I swear,\ntrying to give meaning to today's pain.",
+      "ko": "맹세한다,\n오늘의 고통에 의미를 만들겠다고."
     },
     {
       "id": "2026-12-29-day",
@@ -583,8 +576,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "ko": "비교할 사람은\n어제의 나 하나뿐.",
-      "caption": "비교할 사람은 어제의 나 하나뿐.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "시간이 얼마나 걸리든 상관없다, 결국 이뤄 내겠다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "No matter how long it takes,\nI will make it happen in the end.",
+      "ko": "시간이 얼마나 걸리든 상관없다,\n결국 이뤄 내겠다."
     },
     {
       "id": "2026-12-29-night",
@@ -595,10 +589,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "신에게는",
-      "ko": "아직 열두 척의 배가\n남아 있습니다.",
-      "by": "이순신",
-      "caption": "신에게는. 아직 열두 척의 배가 남아 있습니다.\n— 이순신\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "네가 가는 길이 두렵다면, 두려움을 안은 채로 나아가라.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "If you are afraid of this path,\nMove forward, carrying your fears.",
+      "ko": "네가 가는 길이 두렵다면,\n두려움을 안은 채로 나아가라."
     },
     {
       "id": "2026-12-30-day",
@@ -609,9 +602,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "title": "시작해",
-      "ko": "완벽한 때는 오지 않는다.",
-      "caption": "시작해. 완벽한 때는 오지 않는다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "네 도전에 한계를 두지 말고, 네 한계에 끊임없이 도전하라.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Don't limit your challenges,\nChallenge your limits.",
+      "ko": "네 도전에 한계를 두지 말고,\n네 한계에 끊임없이 도전하라."
     },
     {
       "id": "2026-12-30-night",
@@ -622,11 +615,10 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "caption": "수고했어. 올해 버티느라 진짜 고생 많았다, 너.\n\n→ 올해 누구보다 열심히 산 사람에게 보내주세요.\n보내기 망설여진다면, 댓글에 그 사람 이름 첫 글자만 남겨줘.\n.\n.\n#고마운사람 #보내고싶은사람 #동기부여 #마인드셋 #imaginereality",
-      "title": "수고했어",
-      "ko": "올해 버티느라\n진짜 고생 많았다, 너.",
-      "share": "올해 누구보다 열심히 산 사람에게\n보내주세요",
-      "kind": "share"
+      "caption": "올 한 해 가장 많이 생각났던 사람에게 이 게시물을 보내주세요.\n.\n.\n#공감 #감성 #글귀 #imaginereality",
+      "share": "올 한 해 가장 많이 생각났던 사람에게\n이 게시물을 보내주세요.",
+      "kind": "share",
+      "ko": "올 한 해 가장 많이 생각났던 사람에게\n이 게시물을 보내주세요."
     },
     {
       "id": "2026-12-31-day",
@@ -637,10 +629,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "You miss 100% of the shots\nyou don't take.",
-      "ko": "던지지 않은 슛은\n100% 빗나간다.",
-      "by": "웨인 그레츠키",
-      "caption": "던지지 않은 슛은 100% 빗나간다.\n— 웨인 그레츠키\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "힘든 것이 당연하다, 그래서 더 위대한 것이다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "It's supposed to be hard,\nThat's what makes it great.",
+      "ko": "힘든 것이 당연하다,\n그래서 더 위대한 것이다."
     },
     {
       "id": "2026-12-31-night",
@@ -651,10 +642,9 @@
       "format": "reel",
       "template": "black",
       "check": true,
-      "en": "Everybody has a plan\nuntil they get punched.",
-      "ko": "누구나 그럴싸한 계획이 있다.\n한 대 맞기 전까지는.",
-      "by": "마이크 타이슨",
-      "caption": "누구나 그럴싸한 계획이 있다. 한 대 맞기 전까지는.\n— 마이크 타이슨\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality"
+      "caption": "용기란 어떠한 상황에서도, 앞으로 나아가는 것이다.\n.\n.\n#동기부여 #마인드셋 #명언 #자기계발 #imaginereality",
+      "en": "Courage is, in any situation,\nIt is to move forward.",
+      "ko": "용기란 어떠한 상황에서도,\n앞으로 나아가는 것이다."
     }
   ]
 }

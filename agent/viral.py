@@ -137,3 +137,77 @@ SPECIAL = {
              "잘 견뎌냈다 말하고 싶어", "자신을 자랑스러워할 수 있다고 생각해", "수고했어", "잘했어", "고마워 잘 쉬어"],
     ),
 }
+
+
+# ════════════════════════════════════════════════════════════════════
+# 12/17부터: 조회수 10만 이상 릴스만 그대로 (2026-12-16 수집, 사용자 지시
+# "10만-20만 이상 터진 컨텐츠 그대로 카피 — 문구·문장·음악·업로드시간 싹다").
+# 화면 글자·캡션은 원본 그대로. 원본 업로드 시각이 낮(11~17시)이면 DAY10, 저녁이면 NIGHT10.
+# 음악: 원본은 인스타 음악(아래 song). API 로는 인스타 음악을 붙일 수 없어서
+#       같은 결의 자체 음원을 쓴다 — 권동현 계열은 피아노(soft), 엘리고·심지는 펑크(night).
+# ════════════════════════════════════════════════════════════════════
+_K = dict(style="kdh", dur=9, music="soft")
+_KL = dict(style="kdh_l", dur=9, music="soft")
+_E = dict(style="eligo", dur=7, music="night", cap="#규율 #정신력 #동기부여 #마인드셋")
+_EC = dict(style="eligo_c", dur=7, music="night", cap="#규율 #정신력 #동기부여 #마인드셋")
+_S = dict(style="simji", dur=12, music="night", cap="당신의 마음에 불씨를 키워드리겠습니다.\n.\n.\n#동기부여 #명언 #자기계발")
+
+NIGHT10 = [  # 원본 저녁·밤 업로드 → 21:00
+    dict(_K, text="너의 첫사랑을 소설로 쓴다면\n\n첫 줄은 뭐라고 적을 거야?",
+         cap="만약 당신의 첫사랑을 소설로 쓴다면 첫 문장은 어떻게 적으실 건가요?\n#사랑 #이별 #연애 #추천 #fyp",
+         src="kdh__on DcqYL5OJiCZ 조회 107.7만 · 20:15 · emptiness - here with me (electric guitar)"),
+    dict(_E, text="가장 불쌍한 인생은 배운 대로만 사는 인생이다\n\n-故이건희 회장",
+         src="eligo.ku DXbxO24AUCa 조회 43만 · 21:26 · 오리지널 오디오"),
+    dict(_K, text="너의 인생을 소설로 쓴다면\n\n그 책의 첫 줄은 뭐라고 적고 싶어?",
+         cap="여러분의 인생 소설, 첫 문장은 어떤 글일까요?\n지금 떠오르는 문장을 댓글로 남겨주세요 📖\n#추천 #사랑 #글 #책 #fyp",
+         src="kdh__on DcYh4vzpUzh 조회 41.9만 · 21:52 · 송희채 - 미련을 적은 종이"),
+    dict(_KL, text="라일락 (Lilac)\n\n\n꽃말은 첫사랑.\n\n\n처음이라서 서툴렀고 더 오래 기억에 남는 사람에게\n전하고 싶은 꽃이라고 합니다.",
+         cap="라일락(Lilac)\n#라일락 #꽃말 #추천 #fyp #사랑",
+         src="kdh__on DcqRx54pkBS 조회 34.5만 · 19:17 · 문문 - 결혼"),
+    dict(_KL, text="해바라기 (Sunflower)\n\n\n꽃말은 당신만을 바라봅니다.\n\n\n좋아하는 사람에게 전하고 싶은 꽃이라고 합니다.",
+         cap="해바라기(Sunflower)🌻\n#해바라기 #꽃 #꽃말 #추천 #fyp",
+         src="kdh__on DcqlDsoTCsl 조회 31.1만 · 22:06 · 기석 - 리시안셔스"),
+    dict(_S, text="적군이 만 명이라 한들,\n물러서지 않는다\n\n~ 『 척준경 拓俊京 』",
+         src="simji.mind DdoBTJMTJ1M 조회 30.2만 · 18:46 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+    dict(_EC, text="누가 리더인지 모를 만큼\n너의 팀을 강하게 만들어라",
+         src="eligo.ku DYFUQIih8je 조회 26.6만 · 00:41 · The xx - Intro"),
+    dict(_K, text="나 진짜 너 사랑하나 봐.", cap="나 진짜 너 사랑하나 봐.\n#사랑 #추천 #fyp",
+         src="kdh__on 좋아요 23만 / 공유 3.2만"),
+    dict(_EC, text="이봐, 해봤어?\n\n\n-故정주영 회장",
+         src="eligo.ku DXZYRloASL5 조회 17.4만 · 23:09 · 오리지널 오디오"),
+    dict(_K, text="너가 정말 보고 싶다.", cap="너가 정말 보고 싶다.\n#사랑 #추천 #fyp",
+         src="kdh__on 좋아요 13.4만 / 공유 2만"),
+    dict(_K, text="당신의 가장 행복했던 날을 소설로 쓴다면\n\n첫 문장은 무엇인가요?",
+         cap="행복\n#행복 #사랑 #사랑글귀 #추천 #fyp",
+         src="kdh__on DciompZpfvm 조회 12.1만 · 20:04 · Moisés Nieto - Sky Clearing Up & Time With Family"),
+    dict(_KL, text="물망초 (Forget-me-not)\n\n\n꽃말은 나를 잊지 마세요.\n\n\n오랫동안 기억하고 싶은 사람에게 전하고 싶은\n꽃입니다.",
+         cap="물망초(Forget-me-not)\n#물망초 #꽃말 #연애 #추천 #fyp",
+         src="kdh__on Dcviv-7TTlS 조회 10.3만 · 20:21 · The Black Skirts - EVERYTHING"),
+]
+
+DAY10 = [  # 원본 낮 업로드 → 12:30
+    dict(_K, text="2025년 12월 31일로 돌아간다면\n\n나에게 무슨 말을 해주고 싶나요?",
+         cap="2025년 12월 31일\n#위로 #감성 #추천 #06 #fyp",
+         src="kdh__on DfjDqrvp01w 조회 32.1만 · 13:33 · 기석 - 리시안셔스"),
+    dict(_KL, text="은방울꽃 (Lily of the Valley)\n\n\n꽃말은 다시 찾은 행복.\n\n\n다시 행복해지고 싶은 사람에게 전하고 싶은\n꽃이라고 합니다.",
+         cap="은방울꽃(Lily of the Valley)\n#은방울꽃 #꽃말 #추천 #fyp #사랑",
+         src="kdh__on DcpolP-pjV- 조회 25만 · 13:18 · DANIEL - 은방울"),
+    dict(_S, text="자신이 없다\n질 자신이.\n\n~ 『 이세돌 』",
+         src="simji.mind DeIu1TSzbCs 조회 24.7만 · 11:41 · DYGO, Mxng0 - FUNK INFERNAL"),
+    dict(_EC, text="네 가문에서\n너 같은 아이가 나오기를\n너의 조상들이 하나같이 기다렸다.",
+         src="eligo.ku DX9ZSeuhAr7 조회 21.7만"),
+    dict(_EC, text="# 粉骨碎身 (분골쇄신)\n\n뼈를 가루 내고 몸을 부숴 뜻을 이룬다.",
+         src="eligo.ku DXnbXCWkp4P 조회 17.9만"),
+    dict(_K, text="가장 좋아하는 영화는 무엇인가요?",
+         cap="당신이 가장 좋아하는 영화를 알려주세요!\n#영화 #영화추천 #사랑 #추천 #fyp",
+         src="kdh__on Dcpw5T3pc6_ 조회 17.7만 · 14:30 · RADWIMPS - Dream Lantern"),
+    dict(_K, text="평생 한 사람의 음악만 들어야 한다면?",
+         cap="음.. 너무 어려운데\n#노래 #추천 #노래추천 #평생 #fyp",
+         src="kdh__on DcX0D6lJi7r 조회 12.9만 · 15:12 · She & Him - I Thought I Saw Your Face Today"),
+    dict(_S, text="# 광기\n적당히 해서 될 거였으면,\n시작도 안했다.",
+         src="simji.mind DdlNdxgxlyb 조회 12.8만 · 16:34 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+    dict(_S, text="나는 막는다.\n그게 뭐든지\n\n~ 『 김민재 』",
+         src="simji.mind DeYP_z5zbLP 조회 10.2만 · 12:18 · DYGO, Mxng0 - FUNK INFERNAL"),
+    dict(_E, text="# 난 해낸다\n\n안 된다고 하는 사람이 많을수록 기어코 해내고\n말겠다는 결심은 더 굳세져야 한다.\n\n-故정주영 회장",
+         src="eligo.ku DXlaS62gQZR 조회 10만 · 15:18 · TKandz, CXSPER - NOW OR NEVER"),
+]

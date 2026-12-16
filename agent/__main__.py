@@ -33,8 +33,11 @@ def now_kst(cfg):
 
 
 def slot_now(now):
-    """KST 시각으로 슬롯 결정: 13시 전 아침, 그 뒤 저녁."""
-    return "day" if now.hour < 13 else "night"
+    """KST 시각으로 슬롯 결정: 17시 전 낮(12:30), 그 뒤 밤(21:00)."""
+    return "day" if now.hour < 17 else "night"
+
+
+LATE_MIN = 120  # 발행 시각보다 이만큼(분) 넘게 늦으면 GitHub 은 올리지 않는다 (PC 가 이미 올렸거나, 엉뚱한 시간 발행 방지)
 
 
 def cmd_plan(a):
@@ -126,6 +129,17 @@ def cmd_wait(a):
     hh, mm = map(int, cfg["slots"][slot]["time"].split(":"))
     target = now.replace(hour=hh, minute=mm, second=0, microsecond=0) - dt.timedelta(seconds=a.lead)
     wait = (target - now).total_seconds()
+    manual = bool(a.slot or a.date)
+    if not manual and (wait > a.max_wait * 60 or -wait > LATE_MIN * 60):
+        # GitHub 예약 실행이 몇 시간씩 밀려 엉뚱한 시간(00:44, 13:19)에 올라간 적이 있어서 막는다
+        print(f"{pid}: 발행 시각({hh:02d}:{mm:02d})과 너무 멀어서 건너뜀 (지금 {now:%H:%M})")
+        if env:
+            with open(env, "a") as f:
+                f.write("SKIP=1\n")
+        return
+    if env:
+        with open(env, "a") as f:
+            f.write(f"SLOT={slot}\n")
     if date == now.date().isoformat() and 0 < wait <= a.max_wait * 60:
         print(f"{pid}: {int(wait // 60)}분 {int(wait % 60)}초 기다렸다가 발행")
         time.sleep(wait)

@@ -93,7 +93,7 @@ def main():
     from . import plan as planner, publish
     now = now_kst(planner.load_cfg())
     slot = a.slot or slot_now(now)
-    if not a.slot and not (7 <= now.hour < 13 or 18 <= now.hour < 24):
+    if not a.slot and not (11 <= now.hour < 15 or 20 <= now.hour < 24):
         log(f"발행 시간대가 아님({now:%H:%M}) -> 끝")   # 꺼져 있다 새벽에 켜졌을 때 다음 날 글을 미리 올리지 않게
         return
     pid = f"{now.date().isoformat()}-{slot}"

@@ -137,6 +137,8 @@ SHARE_TAGS = "#공감 #감성 #글귀 #imaginereality"
 
 
 def caption(p):
+    if p.get("cap"):  # 원본 캡션 그대로
+        return p["cap"]
     if p.get("share"):
         return p["share"].replace("\n", " ") + "\n.\n.\n" + SHARE_TAGS
     line = p["ko"].replace("\n", " ")
@@ -155,9 +157,68 @@ def _han(text, base, size, weight="Bold"):
     return font(base, size)
 
 
+# 조회수 10만+ 원본 화면 그대로 (2026-12-16 수집)
+#  kdh   : 권동현 — 작은 고딕, 가운데, 줄 사이 넓게 (첫사랑 소설 107.7만 등)
+#  kdh_l : 권동현 꽃말 시리즈 — 같은 글씨, 왼쪽 정렬
+#  eligo : 엘리고 — 굵은 고딕, 왼쪽 정렬 (이건희 43만)
+#  eligo_c : 엘리고 — 굵은 고딕, 가운데 (이봐, 해봤어? 17.4만)
+#  simji : 심지 — 굵은 명조, 가운데, 『 인물 』 (척준경 30.2만)
+# 줄 앞 표시: "# " 큰 제목, "~ " 작은 회색 줄, 빈 줄은 한 줄 띄움
+STYLE = {
+    "kdh": dict(face="sans", w="Regular", size=40, lh=1.55, align="c", y=0.46, col=(228, 228, 228)),
+    "kdh_l": dict(face="sans", w="Regular", size=38, lh=1.55, align="l", x=95, y=0.44, col=(228, 228, 228)),
+    "eligo": dict(face="sans", w="Bold", size=46, lh=1.5, align="l", x=80, y=0.43, col=(240, 240, 240)),
+    "eligo_c": dict(face="sans", w="Bold", size=58, lh=1.5, align="c", y=0.42, col=(240, 240, 240)),
+    "simji": dict(face="serif", w="Bold", size=60, lh=1.4, align="c", y=0.45, col=(245, 245, 245)),
+}
+
+
+def _sans(size, w):
+    f = ImageFont.truetype(str(SANS), size)
+    f.set_variation_by_name(w)
+    return f
+
+
+def _ref_layers(p):
+    W, H = REEL
+    st = STYLE[p["style"]]
+    rows = []  # (글자, 글꼴, 색)
+    for raw in p["text"].split("\n"):
+        if raw.startswith("# "):
+            t = raw[2:]
+            rows.append((t, _sans(int(st["size"] * 1.6), "Bold") if st["face"] == "sans" else _han(t, SERIF_XB, int(st["size"] * 1.5)), st["col"]))
+        elif raw.startswith("~ "):
+            t = raw[2:]
+            rows.append((t, _sans(int(st["size"] * 0.6), "Regular"), (170, 170, 170)))
+        else:
+            f = _sans(st["size"], st["w"]) if st["face"] == "sans" else _han(raw, SERIF_XB, st["size"])
+            rows.append((raw, f, st["col"]))
+    # 화면 폭을 넘으면 전체를 줄인다
+    limit = W - 2 * st.get("x", 90)
+    scale = min(1.0, min(limit / max(f.getbbox(t)[2], 1) for t, f, _ in rows if t))
+    if scale < 1:
+        rows = [(t, f.font_variant(size=max(24, int(f.size * scale))), c) for t, f, c in rows]
+    heights = [int((f.size if t else st["size"] * scale) * st["lh"]) for t, f, _ in rows]
+    y = int(H * st["y"] - sum(heights) / 2)
+    layers = []
+    for (t, f, c), h in zip(rows, heights):
+        if t:
+            m = Image.new("L", (W, H), 0)
+            d = ImageDraw.Draw(m)
+            if st["align"] == "c":
+                d.text((W / 2, y), t, font=f, fill=255, anchor="ma")
+            else:
+                d.text((st["x"], y), t, font=f, fill=255, anchor="la")
+            layers.append((m, c))
+        y += h
+    return layers
+
+
 def _layers(p, share=True):
     """검은 화면 위 글자 층 (알파 마스크, 색). share=False 면 '보내주세요' 줄을 뺀다."""
     W, H = REEL
+    if p.get("style"):
+        return _ref_layers(p)
     if p.get("share"):
         # 레퍼런스(kdh__on·goback_you) 그대로: 검은 바탕, 작은 고딕 한두 줄, 장식 없음
         f = ImageFont.truetype(str(SANS), 46)
@@ -231,7 +292,7 @@ START = {"day-1": 14, "day-4": 20, "night-2": 10}
 
 
 def pick_music(p):
-    kind = "soft" if p.get("share") else "night" if p["slot"] == "night" else "day"
+    kind = p.get("music") or ("soft" if p.get("share") else "night" if p["slot"] == "night" else "day")
     tracks = sorted(MUSIC.glob(f"{kind}-*.mp3")) or sorted(MUSIC.glob("*.mp3"))
     return tracks[p["number"] % len(tracks)] if tracks else None
 
@@ -250,7 +311,7 @@ def render(p):
         cards = [np.asarray(frame({**p, "share": l, "seq": None}), np.float32) for l in seq]
         dur = STEP * len(cards) + 0.6
     else:
-        dur = DUR
+        dur = float(p.get("dur") or DUR)
     track = pick_music(p)
     audio = (["-ss", str(START.get(track.stem, 0)), "-i", str(track)] if track else
              ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"])

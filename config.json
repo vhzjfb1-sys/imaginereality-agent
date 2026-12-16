@@ -5,10 +5,10 @@
   "timezone_offset_hours": 9,
   "slots": {
     "day": {
-      "time": "08:00"
+      "time": "12:30"
     },
     "night": {
-      "time": "19:00"
+      "time": "21:00"
     }
   },
   "image_size": [

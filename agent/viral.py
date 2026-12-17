@@ -211,3 +211,44 @@ DAY10 = [  # 원본 낮 업로드 → 12:30
     dict(_E, text="# 난 해낸다\n\n안 된다고 하는 사람이 많을수록 기어코 해내고\n말겠다는 결심은 더 굳세져야 한다.\n\n-故정주영 회장",
          src="eligo.ku DXlaS62gQZR 조회 10만 · 15:18 · TKandz, CXSPER - NOW OR NEVER"),
 ]
+
+# ── 12/17 추가 수집 (조회 10만+, 원본 그대로) ──
+_A = dict(style="areum", dur=9, music="soft")
+_ACAP = "\n\n🔥 @imaginereality.mind 팔로우하고, 함께 성장해요.\n\n#인생글귀 #인생명언 #응원글귀 #힘나는글 #짧은글귀긴여운"
+
+NIGHT10 += [
+    dict(_K, text="당신의 인생을 바꾼 애니 명대사\n\n딱 하나만 꼽는다면?",
+         cap="여러분의 인생을 바꾼 최애 애니 명대사가 있다면 댓글로 들려주세요 💬\n\n#애니 #애니추천 #애니메이션 #사진 #영상",
+         src="kdh__on DcOAKqyJIAJ 조회 64.4만 · 19:44 · (원본은 하늘 영상 배경)"),
+    dict(_A, text="단 한 번뿐인 삶을 위해\n내가 가진 모든 것을 던져보자던 그날의 다짐은\n평생 가슴에 남아 삶의 길잡이가 되어줄 것이다.\n\n-서울대학교 합격생",
+         cap="단 한 번뿐인 삶을 위해." + _ACAP,
+         src="areum_motivation DGN86ryy6xt 조회 75.5만 · 공유 1.5만 · 23:45 · Em Beihold - Numb Little Bug (slowed)"),
+    dict(_KL, text="안개꽃 (Baby's Breath)\n\n\n꽃말은 영원한 사랑.\n\n\n변하지 않는 마음을 전하고 싶을 때\n어울리는 꽃입니다.",
+         cap="안개꽃(Baby’s Breath)\n\n#안개꽃 #꽃말 #추천 #사랑해 #fyp",
+         src="kdh__on Dc-8PDOTU2j 조회 41.2만 · 19:54 · how r u - need some rest"),
+    dict(_EC, text="적당히는 없다\n진짜 이걸 생각으로 시작했다",
+         src="eligo.ku DXRficqgem4 조회 11.7만 · 21:39"),
+]
+
+DAY10 += [
+    dict(_A, text="^ <인생에서 중요한 선택을 앞두고 있는 사람들에게>\n여기가 좋아서 있는 게 아니라\n저기로 가기가 두려워서 여기 있는 것이라면\n반드시 저기로 가야 한다.",
+         dur=12, cap="인생에서 중요한 선택을 앞두고 있는 사람들에게" + _ACAP,
+         src="areum_motivation DFw0jgkSXnA 조회 38.4만 · 16:15"),
+    dict(_S, text="배가 열두 척뿐이라 해도,\n나는 아직 지지 않았다.\n\n~ 『 이순신 장군 』",
+         src="simji.mind DdISmWKBWIA 조회 15.8만 · 11:02"),
+    dict(_S, text="세상이 나를 작게 보고 있다면,\n그 눈앞에서 크게 일어서 주겠다\n\n~ 『 제천대성 齊天大聖 』",
+         src="simji.mind DcsBmpFhRSw 조회 15.8만 · 11:34"),
+    dict(_S, text="천 개의 손이 나를 끌어내린다 해도,\n나는 한 뼘씩 다시 기어오른다\n\n~ 『 제천대성 齊天大聖 』",
+         src="simji.mind DdGAvmXx5yf 조회 12.9만 · 13:47"),
+]
+
+
+def _views(q):
+    """src 의 '조회 N만' / '좋아요 N만' 으로 정렬용 숫자."""
+    import re
+    m = re.search(r"(?:조회|좋아요) ([\d.]+)만", q["src"])
+    return float(m.group(1)) if m else 0
+
+
+NIGHT10.sort(key=_views, reverse=True)
+DAY10.sort(key=_views, reverse=True)

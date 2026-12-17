@@ -170,6 +170,9 @@ STYLE = {
     "eligo": dict(face="sans", w="Bold", size=46, lh=1.5, align="l", x=80, y=0.43, col=(240, 240, 240)),
     "eligo_c": dict(face="sans", w="Bold", size=58, lh=1.5, align="c", y=0.42, col=(240, 240, 240)),
     "simji": dict(face="serif", w="Bold", size=60, lh=1.4, align="c", y=0.45, col=(245, 245, 245)),
+    # areum_motivation: 검은 화면 가운데 흰 띠(세로 33~68%), 띠 안에 작은 검은 글자 왼쪽 정렬, 띠 위 흰 머리글(^ )
+    "areum": dict(face="sans", w="Regular", size=36, lh=1.65, align="l", x=95, y=0.505, col=(25, 25, 25),
+                  band=(0.33, 0.68)),
 }
 
 
@@ -183,7 +186,20 @@ def _ref_layers(p):
     W, H = REEL
     st = STYLE[p["style"]]
     rows = []  # (글자, 글꼴, 색)
-    for raw in p["text"].split("\n"):
+    layers = []
+    lines = p["text"].split("\n")
+    if st.get("band"):
+        top, bot = st["band"]
+        m = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(m).rectangle((0, int(H * top), W, int(H * bot)), fill=255)
+        layers.append((m, (255, 255, 255)))
+        heads = [l[2:] for l in lines if l.startswith("^ ")]
+        lines = [l for l in lines if not l.startswith("^ ")]
+        for i, t in enumerate(heads):
+            m = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(m).text((W / 2, int(H * top) - 95 + i * 60), t, font=_sans(34, "Regular"), fill=255, anchor="ma")
+            layers.append((m, (240, 240, 240)))
+    for raw in lines:
         if raw.startswith("# "):
             t = raw[2:]
             rows.append((t, _sans(int(st["size"] * 1.6), "Bold") if st["face"] == "sans" else _han(t, SERIF_XB, int(st["size"] * 1.5)), st["col"]))
@@ -200,7 +216,6 @@ def _ref_layers(p):
         rows = [(t, f.font_variant(size=max(24, int(f.size * scale))), c) for t, f, c in rows]
     heights = [int((f.size if t else st["size"] * scale) * st["lh"]) for t, f, _ in rows]
     y = int(H * st["y"] - sum(heights) / 2)
-    layers = []
     for (t, f, c), h in zip(rows, heights):
         if t:
             m = Image.new("L", (W, H), 0)
@@ -309,7 +324,7 @@ def render(p):
     if seq:
         STEP = 2.8
         cards = [np.asarray(frame({**p, "share": l, "seq": None}), np.float32) for l in seq]
-        dur = STEP * len(cards) + 0.6
+        dur = STEP * len(cards) + 0.3
     else:
         dur = float(p.get("dur") or DUR)
     track = pick_music(p)
@@ -325,20 +340,16 @@ def render(p):
     for i in range(int(dur * FPS)):
         t = i / FPS
         if seq:
-            j = min(int((t - 0.3) // STEP), len(cards) - 1) if t >= 0.3 else -1
-            if j < 0:
-                proc.stdin.write(np.zeros_like(still, np.uint8).tobytes())
-                continue
-            u = t - 0.3 - j * STEP
-            k = min(u / 0.4, 1.0)
+            j = min(int(t // STEP), len(cards) - 1)
+            u = t - j * STEP
+            k = 1.0 if j == 0 else min(u / 0.4, 1.0)
             if j < len(cards) - 1:
                 k = min(k, max((STEP - u) / 0.3, 0.0))
             k = k * k * (3 - 2 * k)
             proc.stdin.write((cards[j] * k).astype(np.uint8).tobytes())
             continue
-        k = min(max((t - 0.15) / 0.45, 0.0), 1.0)
-        k = k * k * (3 - 2 * k)
-        proc.stdin.write((still * k).astype(np.uint8).tobytes())
+        # 첫 프레임부터 글자가 완전히 보인다 (검은 첫 화면은 바로 넘겨져서 시청 지속이 떨어짐)
+        proc.stdin.write(still.astype(np.uint8).tobytes())
     proc.stdin.close()
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg 실패")

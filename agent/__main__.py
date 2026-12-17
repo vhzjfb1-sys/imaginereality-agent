@@ -157,6 +157,11 @@ def cmd_refresh(a):
 
 
 def main(argv=None):
+    for st in (sys.stdout, sys.stderr):  # 캡션 이모지(🔥💬) 출력 시 cp949 오류 방지
+        try:
+            st.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
     ap = argparse.ArgumentParser(prog="agent")
     sp = ap.add_subparsers(required=True)
     p = sp.add_parser("plan"); p.add_argument("month"); p.add_argument("--from", dest="start", type=int, default=1)

@@ -82,5 +82,11 @@
     "published_at": "2026-12-16T13:18:22.055539+09:00",
     "url": "https://raw.githubusercontent.com/vhzjfb1-sys/imaginereality-agent/main/output/2026-12-16-night.mp4",
     "format": "reel"
+  },
+  "2026-12-17-day": {
+    "media_id": "18135650935804655",
+    "published_at": "2026-12-17T12:28:42.863638+09:00",
+    "url": "https://raw.githubusercontent.com/vhzjfb1-sys/imaginereality-agent/main/output/2026-12-17-day.mp4",
+    "format": "reel"
   }
 }

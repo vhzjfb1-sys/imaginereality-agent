@@ -173,6 +173,8 @@ STYLE = {
     # areum_motivation: 검은 화면 가운데 흰 띠(세로 33~68%), 띠 안에 작은 검은 글자 왼쪽 정렬, 띠 위 흰 머리글(^ )
     "areum": dict(face="sans", w="Regular", size=36, lh=1.65, align="l", x=95, y=0.505, col=(25, 25, 25),
                   band=(0.33, 0.68)),
+    # dokjon1: 검은 화면, 가는 명조 가운데, 사자성어 + [한자] + 풀이 (기호지세 30.5만, 2026-12-20 수집)
+    "dokjon": dict(face="serif_r", w="Light", size=50, lh=1.55, align="c", y=0.5, col=(236, 236, 236)),
 }
 
 
@@ -207,7 +209,12 @@ def _ref_layers(p):
             t = raw[2:]
             rows.append((t, _sans(int(st["size"] * 0.6), "Regular"), (170, 170, 170)))
         else:
-            f = _sans(st["size"], st["w"]) if st["face"] == "sans" else _han(raw, SERIF_XB, st["size"])
+            if st["face"] == "sans":
+                f = _sans(st["size"], st["w"])
+            elif st["face"] == "serif_r":
+                f = _han(raw, SERIF, st["size"], "Light")
+            else:
+                f = _han(raw, SERIF_XB, st["size"])
             rows.append((raw, f, st["col"]))
     # 화면 폭을 넘으면 전체를 줄인다
     limit = W - 2 * st.get("x", 90)

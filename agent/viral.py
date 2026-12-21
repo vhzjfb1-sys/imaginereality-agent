@@ -278,3 +278,46 @@ def _views(q):
 
 NIGHT10.sort(key=_views, reverse=True)
 DAY10.sort(key=_views, reverse=True)
+
+
+# ── 12/21 추가 수집: belxo.kr (검은 화면 작은 명조, 『인물』, 공유 1~5만) ──
+# 캡션은 원본 첫 문단 그대로, 상품(각인 팔찌) 홍보 줄만 뺐다.
+_B = dict(style="belxo", dur=9, music="night")
+_BF = "팔로우하시면 더딜지는 몰라도 확실하게\n당신의 마인드셋에 변화를 드리겠습니다."
+_BT = "\n\n팔로우하고 자극 받고 가세요.\n@imaginereality.mind"
+NIGHT10 += [
+    dict(_B, text="신들이 내 자리를 허락하지 않는다면\n기꺼이 신과 대적하면 그뿐이다.\n\n『제천대성 齊天大聖』", dur=8,
+         cap="천명이 나를 거부한다면，\n기꺼이 나의 천명을 세우겠다.😈" + _BT,
+         src="belxo.kr DcQZSm3u9hO 조회 267.4만 · 공유 5.2만 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+    dict(_B, text="나를 막으려거든\n관우[關羽]와 장비[張飛]를 세우거라.\n그래도 내가 보인다면 성문을 닫고 하늘에 빌어라.\n\n『여포 呂布』", dur=10,
+         cap="천명 『天命』이 나를 거부한다면，\n그 위에 나의 천명 『天命』을 세우겠다. 😈" + _BT,
+         src="belxo.kr DciboYxuJCR 조회 158.9만 · 공유 3.1만 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+    dict(_B, text="때로는 포기할 줄 아는 것이 지혜라 하던가.\n그렇다면 나는 평생 어리석겠다.\n\n『관우 關羽』", dur=10,
+         cap="내 갑옷이 보인다면， 성문을 닫고 하늘에 기도해라.😈" + _BT,
+         src="belxo.kr DcvShxouxXR 조회 141.6만 · 공유 5.4만 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+    dict(_B, text="천명[天命]이 나를 거부한다면,\n결코 따르지 않고 나의 천명을 세우겠다.\n\n『제천대성 齊天大聖』", dur=10,
+         cap=_BF + _BT,
+         src="belxo.kr DcS-1hGOyVQ 조회 111.9만 · 공유 2.2만 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+    dict(_B, text="옥황이 막으면 천상계를,\n염라가 막으면 저승을 뒤엎겠다.\n신군[神君]이 막아선들 꺾으면 그뿐이다.\n\n『제천대성 齊天大聖』", dur=8,
+         cap="오래 기억될 수 있게 특별한 형태로 남겨두었습니다.\n\n" + _BF + _BT,
+         src="belxo.kr DcVjp22uyoO 조회 97.5만 · 공유 2만 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+]
+DAY10 += [
+    dict(_B, text="세상이 나를 지옥으로 밀어 넣는다면,\n기꺼이 그곳에서 왕이 되어 돌아오겠다.\n\n『하데스』", dur=8,
+         cap=_BF + _BT,
+         src="belxo.kr DcN38jvO0i9 조회 29.6만 · slxughter - fragment (slowed)"),
+    dict(_B, text="거센 폭풍이 나를 막는다면,\n기꺼이 돛을 펼쳐 더 빠르게 가겠다.\n\n『영화 오디세우스』", dur=8,
+         cap="오래 기억될 수 있게 특별한 형태로 남겨두었습니다.\n\n" + _BF + _BT,
+         src="belxo.kr DcLPiRqOxZQ 조회 25.9만 · 공유 4086 · bxkq - LUZ ROJA (Slowed)"),
+    dict(_B, text="날 막는 화살이 하늘을 가린다면,\n기꺼이 그 어둠 속에서 싸우겠다.\n\n『스파르타 300』", dur=7,
+         cap=_BF + _BT,
+         src="belxo.kr Db5NMuZuo1x 조회 16만 · bxkq - LUZ ROJA (Slowed)"),
+    dict(_B, text="품은 뜻은 하나였고 정해둔 끝 또한 하나였다.\n필히 집중했고 감히 흔들리지 않았으니\n결과는 필연[必然]이다.\n\n일념통천\n[ 一 念 通 天 ]", dur=10,
+         cap=_BF + _BT,
+         src="belxo.kr Dcf0d20uKbe 조회 11.9만 · 공유 1566 · 1HXSX, wnorg17 - REVENGE (Super Slowed)"),
+    dict(_B, text="천외천\n[ 天 外 天 ]\n\n하늘[天]이 나를 부정한다면\n그 하늘 위에 나의 하늘을 세우겠다.", dur=10,
+         cap=_BF + _BT,
+         src="belxo.kr Dc73-MeO-1n 조회 11.4만 · 공유 3976 · gef7est, Plur - GODMODE"),
+]
+NIGHT10.sort(key=_views, reverse=True)
+DAY10.sort(key=_views, reverse=True)

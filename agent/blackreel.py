@@ -18,6 +18,7 @@ from .design import ITALIC, OUT, REEL, SERIF, SERIF_B, SERIF_XB, font
 ROOT = Path(__file__).resolve().parent.parent
 MUSIC = ROOT / "assets" / "music"
 SANS = ROOT / "fonts" / "NotoSansKR-VF.ttf"
+SERIF_VF = ROOT / "fonts" / "NotoSerifKR-VF.ttf"  # 한자까지 있는 가는 명조 (belxo)
 FPS = 30
 DUR = 8.0
 
@@ -175,7 +176,24 @@ STYLE = {
                   band=(0.33, 0.68)),
     # dokjon1: 검은 화면, 가는 명조 가운데, 사자성어 + [한자] + 풀이 (기호지세 30.5만, 2026-12-20 수집)
     "dokjon": dict(face="serif_r", w="Light", size=50, lh=1.55, align="c", y=0.5, col=(236, 236, 236)),
+    # belxo.kr: 검은 화면, 작고 가는 명조에 자간 넓게, 『 인물 』, 아래 흐린 계정명 (제천대성 267만·공유 5.2만, 2026-12-21 수집)
+    "belxo": dict(face="serif_vf", w="Light", size=38, lh=1.5, align="c", y=0.5, col=(232, 232, 232),
+                  track=0.12, mark=("imaginereality.mind", 0.81, (58, 58, 58))),
 }
+
+
+def _text_tracked(d, xy, t, f, track, anchor):
+    """자간을 넓혀 한 글자씩 그린다 (anchor ma=가운데, la=왼쪽)."""
+    gap = f.size * track
+    ws = [f.getlength(ch) for ch in t]
+    total = sum(ws) + gap * (len(t) - 1)
+    x, y = xy
+    if anchor == "ma":
+        x -= total / 2
+    for ch, w in zip(t, ws):
+        d.text((x, y), ch, font=f, fill=255, anchor="la")
+        x += w + gap
+    return total
 
 
 def _sans(size, w):
@@ -211,6 +229,9 @@ def _ref_layers(p):
         else:
             if st["face"] == "sans":
                 f = _sans(st["size"], st["w"])
+            elif st["face"] == "serif_vf":
+                f = ImageFont.truetype(str(SERIF_VF), st["size"])
+                f.set_variation_by_name(st["w"])
             elif st["face"] == "serif_r":
                 f = _han(raw, SERIF, st["size"], "Light")
             else:
@@ -218,21 +239,35 @@ def _ref_layers(p):
             rows.append((raw, f, st["col"]))
     # 화면 폭을 넘으면 전체를 줄인다
     limit = W - 2 * st.get("x", 90)
-    scale = min(1.0, min(limit / max(f.getbbox(t)[2], 1) for t, f, _ in rows if t))
+    tr = st.get("track", 0)
+    scale = min(1.0, min(limit / max(f.getbbox(t)[2] + f.size * tr * (len(t) - 1), 1) for t, f, _ in rows if t))
     if scale < 1:
         rows = [(t, f.font_variant(size=max(24, int(f.size * scale))), c) for t, f, c in rows]
+        if st["face"] == "serif_vf":
+            for _, f, _ in rows:
+                f.set_variation_by_name(st["w"])
     heights = [int((f.size if t else st["size"] * scale) * st["lh"]) for t, f, _ in rows]
     y = int(H * st["y"] - sum(heights) / 2)
     for (t, f, c), h in zip(rows, heights):
         if t:
             m = Image.new("L", (W, H), 0)
             d = ImageDraw.Draw(m)
-            if st["align"] == "c":
+            if tr:
+                _text_tracked(d, (W / 2 if st["align"] == "c" else st["x"], y), t, f, tr,
+                              "ma" if st["align"] == "c" else "la")
+            elif st["align"] == "c":
                 d.text((W / 2, y), t, font=f, fill=255, anchor="ma")
             else:
                 d.text((st["x"], y), t, font=f, fill=255, anchor="la")
             layers.append((m, c))
         y += h
+    if st.get("mark"):  # 원본 워터마크 자리에 우리 계정명
+        t, my, mc = st["mark"]
+        m = Image.new("L", (W, H), 0)
+        mf = ImageFont.truetype(str(SERIF_VF), 26)
+        mf.set_variation_by_name("Light")
+        _text_tracked(ImageDraw.Draw(m), (W / 2, int(H * my)), t, mf, 0.12, "ma")
+        layers.append((m, mc))
     return layers
 
 

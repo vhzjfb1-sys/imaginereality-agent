@@ -549,6 +549,25 @@
       "caption": "천명이 나를 거부한다면，\n기꺼이 나의 천명을 세우겠다.😈\n\n팔로우하고 자극 받고 가세요.\n@imaginereality.mind"
     },
     {
+      "id": "2026-12-26-eve",
+      "number": 37,
+      "date": "2026-12-26",
+      "slot": "eve",
+      "time_kst": "18:30",
+      "format": "reel",
+      "check": true,
+      "style": "kdh",
+      "dur": 9,
+      "music": "soft",
+      "kind": "question",
+      "text": "당신의 인생을 바꾼 영화 명대사\n\n딱 하나만 꼽는다면?",
+      "cap": "인생을 바꾼 영화 명대사, 댓글로 들려주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality",
+      "src": "자작 (질문형)",
+      "template": "black",
+      "ko": "당신의 인생을 바꾼 영화 명대사\n\n딱 하나만 꼽는다면?",
+      "caption": "인생을 바꾼 영화 명대사, 댓글로 들려주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality"
+    },
+    {
       "id": "2026-12-26-night",
       "number": 37,
       "date": "2026-12-26",
@@ -710,12 +729,12 @@
       "dur": 9,
       "music": "soft",
       "kind": "question",
-      "text": "당신의 인생을 바꾼 영화 명대사\n\n딱 하나만 꼽는다면?",
-      "cap": "인생을 바꾼 영화 명대사, 댓글로 들려주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality",
+      "text": "포기하고 싶을 때마다 듣는 노래\n\n딱 한 곡만 꼽는다면?",
+      "cap": "당신을 다시 일으킨 노래를 댓글로 남겨주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality",
       "src": "자작 (질문형)",
       "template": "black",
-      "ko": "당신의 인생을 바꾼 영화 명대사\n\n딱 하나만 꼽는다면?",
-      "caption": "인생을 바꾼 영화 명대사, 댓글로 들려주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality"
+      "ko": "포기하고 싶을 때마다 듣는 노래\n\n딱 한 곡만 꼽는다면?",
+      "caption": "당신을 다시 일으킨 노래를 댓글로 남겨주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality"
     },
     {
       "id": "2026-12-29-night",
@@ -786,12 +805,12 @@
       "dur": 9,
       "music": "soft",
       "kind": "question",
-      "text": "포기하고 싶을 때마다 듣는 노래\n\n딱 한 곡만 꼽는다면?",
-      "cap": "당신을 다시 일으킨 노래를 댓글로 남겨주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality",
+      "text": "당신을 버티게 한 한마디\n\n누가, 뭐라고 해줬나요?",
+      "cap": "그 한마디가 지금 누군가를 살릴지도 몰라요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality",
       "src": "자작 (질문형)",
       "template": "black",
-      "ko": "포기하고 싶을 때마다 듣는 노래\n\n딱 한 곡만 꼽는다면?",
-      "caption": "당신을 다시 일으킨 노래를 댓글로 남겨주세요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality"
+      "ko": "당신을 버티게 한 한마디\n\n누가, 뭐라고 해줬나요?",
+      "caption": "그 한마디가 지금 누군가를 살릴지도 몰라요 💬\n\n#질문 #공감 #인생글귀 #동기부여 #imaginereality"
     },
     {
       "id": "2026-12-31-day",

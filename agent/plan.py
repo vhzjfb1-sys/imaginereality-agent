@@ -211,31 +211,69 @@ PATTERN = {
 _SKIP_ORIG = ("Dc-8PDOTU2j", "DcqRx54pkBS", "DcqlDsoTCsl", "Dcviv-7TTlS")  # 꽃말: 동기부여가 아니고 우리 계정에서 233회로 부진
 
 
+SOURCES = ["develop", "develop2"]   # 새 문구 파일. 더 만들면 여기에 이름을 추가한다
+
+
+def key_of(p):
+    """같은 글인지 가리는 열쇠. 사자성어는 풀이가 달라도 이름이 같으면 같은 글로 본다."""
+    import re
+    t = p.get("text") or " ".join(filter(None, (p.get("title"), p.get("ko") or "".join(p.get("items") or []))))
+    m = re.match(r"(?:\^ )?([가-힣]{2,7})\n\[", t)
+    return m.group(1) if m else re.sub(r"[^0-9a-zA-Z가-힣]", "", t)
+
+
 def _pools():
-    from . import develop as dv, viral
-    orig, ques = [], list(dv.QUESTIONS)
+    import importlib
+    from . import viral
+    pools = {k: [] for k in ("orig", "question", "idiom", "band", "decl")}
+    for name in SOURCES:
+        m = importlib.import_module("agent." + name)
+        for k, v in (("question", m.QUESTIONS), ("idiom", m.IDIOMS), ("band", m.BANDS), ("decl", m.DECLS)):
+            pools[k] += v
     for q in viral.NIGHT10 + viral.DAY10:
         if any(k in q["src"] for k in _SKIP_ORIG) or "사랑하나 봐" in q["text"] or "보고 싶다" in q["text"] or "2025년" in q["text"]:
             continue
-        if q["style"] == "kdh":
-            ques.append(q)
-        else:
-            orig.append(q)
-    return {"orig": orig, "question": ques, "idiom": dv.IDIOMS, "band": dv.BANDS, "decl": dv.DECLS}
+        pools["question" if q["style"] == "kdh" else "orig"].append(q)
+    return pools
 
 
-def _history():
-    """글마다 마지막으로 쓴(쓸) 날짜."""
-    h = {}
-    for f in sorted(PLANS.glob("*.json")):
-        for p in json.loads(f.read_text(encoding="utf-8"))["posts"]:
-            if p.get("text"):
-                h[p["text"]] = max(p["date"], h.get(p["text"], ""))
-    return h
+def _used(posts=None):
+    """지금까지 계획에 넣은 모든 글의 열쇠."""
+    if posts is None:
+        posts = [p for f in sorted(PLANS.glob("*.json")) for p in json.loads(f.read_text(encoding="utf-8"))["posts"]]
+    return {key_of(p) for p in posts}
+
+
+def unused():
+    """아직 한 번도 안 쓴 글 (형식별)."""
+    u = _used()
+    return {k: [q for q in v if key_of(q) not in u] for k, v in _pools().items()}
+
+
+def stock(today: dt.date):
+    """(오늘 이후 짜 둔 마지막 날, 비어 있는 자리 없이 이어지는 날 수, 안 쓴 문구 수)"""
+    n, d, slots = 0, today + dt.timedelta(days=1), list(load_cfg()["slots"])
+    while all(find_post(d.isoformat(), s) for s in slots):
+        n, d = n + 1, d + dt.timedelta(days=1)
+    return d - dt.timedelta(days=1), n, sum(len(v) for v in unused().values())
+
+
+def swap_if_repeated(post, log):
+    """이미 발행한 글과 같으면 안 쓴 글로 바꾼다. 남은 글이 없으면 None (같은 글은 절대 다시 올리지 않는다)."""
+    done = _used([p for i in log if i != post["id"] and (p := find_post(i[:10], i[11:]))])
+    if key_of(post) not in done:
+        return post
+    f = PLANS / f"{post['date'][:7]}.json"
+    data = json.loads(f.read_text(encoding="utf-8"))
+    data["posts"] = [p for p in data["posts"] if p["id"] != post["id"]]
+    f.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    d = dt.date.fromisoformat(post["date"])
+    rotate(d.year, d.month, start=d)
+    return find_post(post["date"], post["slot"])
 
 
 def rotate(year: int, month: int, start: dt.date | None = None, replace_from: str | None = None):
-    """비어 있는 자리를 가장 오래 안 쓴 글로 채운다. 이미 있는 글은 그대로 둔다.
+    """비어 있는 자리를 한 번도 안 쓴 글로만 채운다. 이미 있는 글은 그대로 두고, 새 글이 모자라면 자리를 비워 둔다.
     replace_from='YYYY-MM-DD-slot' 이면 그 자리부터는 새로 짠다."""
     from .develop import DATED
     cfg, pools = load_cfg(), _pools()
@@ -248,12 +286,13 @@ def rotate(year: int, month: int, start: dt.date | None = None, replace_from: st
         posts = [p for p in posts if key(p) < lim]
         out.write_text(json.dumps({"month": out.stem, "posts": posts}, ensure_ascii=False, indent=2), encoding="utf-8")
     have = {p["id"] for p in posts}
-    hist = _history()
+    left, short = unused(), []
 
-    def pick(kind):
-        # 그 형식의 새 글 → 원본 새 글 → 가장 오래된 글
-        fresh = [q for k in (kind, "orig") for q in pools[k] if q["text"] not in hist]
-        return fresh[0] if fresh else min(pools[kind], key=lambda q: hist[q["text"]])
+    def pick(kind, taken):
+        # 정해진 형식 → 그날 아직 안 나온 형식 중 많이 남은 것 → 아무거나 많이 남은 것
+        rest = sorted((k for k in left if left[k]), key=lambda k: (k in taken, -len(left[k])))
+        k = kind if left[kind] else (rest[0] if rest else None)
+        return left[k].pop(0) if k else None
 
     for d in range(1, calendar.monthrange(year, month)[1] + 1):
         date = dt.date(year, month, d)
@@ -267,9 +306,14 @@ def rotate(year: int, month: int, start: dt.date | None = None, replace_from: st
             kind = PATTERN[slot][n % 3]
             if kind == "mix":
                 kind = ("orig", "question")[n // 3 % 2]
-            item = DATED.get(pid) or pick(kind)
-            hist[item["text"]] = date.isoformat()
+            taken = {p.get("kind", "orig") for p in posts if p["date"] == date.isoformat()}
+            item = DATED.get(pid) or pick(kind, taken)
+            if not item:
+                short.append(pid)
+                continue
             posts.append(_post(date, slot, dict(item, format="reel", template="black", ko=item["text"]), cfg))
+    if short:
+        print(f"⚠️ 새 문구가 모자라 {len(short)}자리를 비워 둠: {short[0]} ~ {short[-1]}")
     posts.sort(key=key)
     out.write_text(json.dumps({"month": out.stem, "posts": posts}, ensure_ascii=False, indent=2), encoding="utf-8")
     return out, posts

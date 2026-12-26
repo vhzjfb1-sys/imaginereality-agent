@@ -119,20 +119,25 @@ def _spaced(h):
     return "[ " + " ".join(h) + " ]"
 
 
-IDIOMS = [dict(style="dokjon", dur=8, music="night", kind="idiom",
-               text=f"{ko}\n{_spaced(h)}\n\n{body}",
-               cap=f"{hook}\n\n{ko} [{h}]\n{mean}\n\n흔들리는 날 다시 꺼내 볼 수 있게 저장해 두세요.\n이 말이 필요한 사람에게 보내주세요.\n\n매일 한 문장, 다시 해낼 마음을.\n{SIG}\n\n#{ko} #사자성어 #동기부여 #마인드셋",
-               src="자작 (기호지세 형식)") for ko, h, body, hook, mean in _IDIOMS]
-BANDS = [dict(style="areum", dur=9, music="soft", kind="band", text=t,
-              cap=c + _JOIN + "#인생글귀 #인생명언 #응원글귀 #힘나는글 #동기부여", src="자작 (흰 띠 다짐글 형식)") for t, c in _BANDS]
-
-
 def _q(t, c):
     return dict(style="kdh", dur=9, music="soft", kind="question", text=t,
                 cap=c + "\n\n#질문 #공감 #인생글귀 #동기부여 #" + SIG[1:].split(".")[0], src="자작 (질문형)")
 
 
-QUESTIONS = [_q(t, c) for t, c in _QUESTIONS]
+def build(idioms, bands, questions, decls):
+    """문구 목록 4종 → 게시용 항목 (화면 스타일·캡션 포함)."""
+    return (
+        [dict(style="dokjon", dur=8, music="night", kind="idiom",
+              text=f"{ko}\n{_spaced(h)}\n\n{body}",
+              cap=f"{hook}\n\n{ko} [{h}]\n{mean}\n\n흔들리는 날 다시 꺼내 볼 수 있게 저장해 두세요.\n이 말이 필요한 사람에게 보내주세요.\n\n매일 한 문장, 다시 해낼 마음을.\n{SIG}\n\n#{ko} #사자성어 #동기부여 #마인드셋",
+              src="자작 (기호지세 형식)") for ko, h, body, hook, mean in idioms],
+        [dict(style="areum", dur=9, music="soft", kind="band", text=t,
+              cap=c + _JOIN + "#인생글귀 #인생명언 #응원글귀 #힘나는글 #동기부여", src="자작 (흰 띠 다짐글 형식)") for t, c in bands],
+        [_q(t, c) for t, c in questions],
+        [dict(style="belxo", dur=8, music="night", kind="decl", text=t,
+              cap=c + "\n\n팔로우하고 자극 받고 가세요.\n" + SIG + "\n\n#동기부여 #마인드셋 #기세 #자극글귀", src="자작 (선언형)") for t, c in decls],
+    )
+
+
+IDIOMS, BANDS, QUESTIONS, DECLS = build(_IDIOMS, _BANDS, _QUESTIONS, _DECL)
 DATED = {k: _q(*v) for k, v in _DATED.items()}
-DECLS = [dict(style="belxo", dur=8, music="night", kind="decl", text=t,
-              cap=c + "\n\n팔로우하고 자극 받고 가세요.\n" + SIG + "\n\n#동기부여 #마인드셋 #기세 #자극글귀", src="자작 (선언형)") for t, c in _DECL]

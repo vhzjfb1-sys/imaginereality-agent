@@ -77,10 +77,15 @@ def cmd_post(a):
         print(f"{date[:7]} 기획이 없어 새로 만듭니다...")
         planner.build_month(y, m)
         post = planner.find_post(date, slot)
+    if not post:
+        raise SystemExit(f"{date}-{slot}: 새 문구가 없어 올리지 않음 (같은 글은 다시 올리지 않는다)")
     log = publish.load_log()
     if post["id"] in log and not a.force:
         print(f"이미 발행됨: {post['id']} -> {log[post['id']]}")
         return
+    post = planner.swap_if_repeated(post, log)
+    if not post:
+        raise SystemExit(f"{date}-{slot}: 새 문구가 없어 올리지 않음 (같은 글은 다시 올리지 않는다)")
     is_black = post.get("template") == "black"  # 12/12부터: 검은 화면 텍스트 릴스 + 자체 음원
     post["format"] = "reel" if is_black else "image"
     post["caption"] = build_caption(post, cfg)   # 캡션은 항상 최신 규칙으로
@@ -155,6 +160,11 @@ def cmd_wait(a):
         print(f"{pid}: 바로 발행")
 
 
+def cmd_stock(a):
+    last, n, left = planner.stock(now_kst(planner.load_cfg()).date())
+    print(f"계획: {last}까지 {n}일치 · 안 쓴 문구 {left}개 · " + " ".join(f"{k}={len(v)}" for k, v in planner.unused().items()))
+
+
 def cmd_media(a):
     for m in publish.list_media():
         print(m.get("timestamp"), m.get("permalink"), (m.get("caption") or "")[:40].replace("\n", " "))
@@ -174,6 +184,7 @@ def main(argv=None):
     sp = ap.add_subparsers(required=True)
     p = sp.add_parser("plan"); p.add_argument("month"); p.add_argument("--from", dest="start", type=int, default=1)
     p.add_argument("--no-claude", action="store_true"); p.set_defaults(fn=cmd_plan)
+    p = sp.add_parser("stock"); p.set_defaults(fn=cmd_stock)
     p = sp.add_parser("render"); p.add_argument("month"); p.add_argument("--reels", action="store_true", help="릴스 영상도 렌더")
     p.set_defaults(fn=cmd_render)
     p = sp.add_parser("post"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "eve", "night"])

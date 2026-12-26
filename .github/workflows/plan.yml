@@ -28,10 +28,9 @@ jobs:
           M="${{ inputs.month }}"
           [ -z "$M" ] && M=$(date -u -d "$(date -u +%Y-%m-15) +1 month" +%Y-%m)
           python -m agent plan "$M"
-          python -m agent render "$M"
           git config user.name "imaginereality-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add content output
+          git add content
           git commit -m "plan: $M" || true
           git push
       - name: 인스타 장기 토큰 연장 (GH_PAT 있을 때만)

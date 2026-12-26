@@ -91,6 +91,18 @@ def list_media(limit=50):
                                timeout=30)).get("data", [])
 
 
+def recent_same(caption: str, hhmm: str, date: str):
+    """그날 그 시간대(앞뒤 2시간)에 같은 캡션으로 이미 올라간 게시물. 없으면 None."""
+    import datetime as dt
+    at = dt.datetime.fromisoformat(f"{date}T{hhmm}:00+09:00")
+    norm = lambda s: "".join((s or "").split())
+    for m in list_media(10):
+        ts = dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if abs((ts - at).total_seconds()) < 7200 and norm(m.get("caption")) == norm(caption):
+            return m
+    return None
+
+
 def refresh_token() -> str:
     """장기 토큰 연장 (Instagram 로그인 방식). 새 토큰 문자열을 반환."""
     r = _check(requests.get("https://graph.instagram.com/refresh_access_token",

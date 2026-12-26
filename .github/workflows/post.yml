@@ -1,20 +1,22 @@
-name: Instagram 자동 발행 (하루 2회)
+name: Instagram 자동 발행 (하루 3회, PC 가 못 올렸을 때 예비)
 
 on:
   schedule:
     # GitHub 예약 실행은 몇 분~몇 시간 늦게 시작될 수 있어서 일찍, 여러 번 건다.
-    # 일찍 시작된 실행은 발행 시각(12:30 / 21:00 KST, 조회수 10만+ 원본들이 몰린 시간)까지 기다렸다가 올리고,
+    # PC 가 12:30 / 18:30 / 21:00 에 올린다. 여기서는 12분 뒤까지 기다렸다가 올리고,
     # 이미 올라갔으면 나머지 실행은 건너뛴다 (python -m agent wait).
     - cron: "50 2 * * *"    # 11:50 KST  낮 (12:30 발행)
     - cron: "15 3 * * *"    # 12:15 KST  낮
     - cron: "0 4 * * *"     # 13:00 KST  낮 (보험, 2시간 넘게 늦으면 안 올림)
+    - cron: "10 9 * * *"    # 18:10 KST  저녁 (18:30 발행)
+    - cron: "40 9 * * *"    # 18:40 KST  저녁 (보험)
     - cron: "20 11 * * *"   # 20:20 KST  밤 (21:00 발행)
     - cron: "45 11 * * *"   # 20:45 KST  밤
     - cron: "30 12 * * *"   # 21:30 KST  밤 (보험)
   workflow_dispatch:
     inputs:
       date: { description: "YYYY-MM-DD (비우면 오늘)", required: false }
-      slot: { description: "day, night 중 하나 (비우면 시간으로 자동)", required: false }
+      slot: { description: "day, eve, night 중 하나 (비우면 시간으로 자동)", required: false }
 
 permissions:
   contents: write

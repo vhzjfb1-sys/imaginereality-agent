@@ -3,7 +3,7 @@
   python -m agent plan 2027-02            # 그 달 기획 (뱅크에 없으면 Claude 로 생성)
   python -m agent plan 2026-12 --from 8   # 12/8 부터 기획
   python -m agent render 2026-12          # 그 달 카드 이미지 전부 렌더
-  python -m agent post                    # 지금 시각(KST) 기준 슬롯 발행 (GitHub Actions 가 하루 2번 실행)
+  python -m agent post                    # 지금 시각(KST) 기준 슬롯 발행 (GitHub Actions 가 하루 3번 실행)
   python -m agent post --date 2026-12-09 --slot day [--dry-run]
   python -m agent media                   # 계정에 올라간 게시물 목록
   python -m agent refresh-token           # 장기 토큰 연장 후 출력
@@ -33,10 +33,11 @@ def now_kst(cfg):
 
 
 def slot_now(now):
-    """KST 시각으로 슬롯 결정: 17시 전 낮(12:30), 그 뒤 밤(21:00)."""
-    return "day" if now.hour < 17 else "night"
+    """KST 시각으로 슬롯 결정: 17시 전 낮(12:30), 20시 전 저녁(18:30), 그 뒤 밤(21:00)."""
+    return "day" if now.hour < 17 else "eve" if now.hour < 20 else "night"
 
 
+BACKUP_MIN = 12  # GitHub 은 예비: PC 가 정시에 올릴 시간을 주고 이만큼 뒤에 확인한다 (12/23 밤 동시 발행으로 중복된 적 있음)
 LATE_MIN = 120  # 발행 시각보다 이만큼(분) 넘게 늦으면 GitHub 은 올리지 않는다 (PC 가 이미 올렸거나, 엉뚱한 시간 발행 방지)
 
 
@@ -98,6 +99,13 @@ def cmd_post(a):
     if post["id"] in log and not a.force:
         print(f"방금 다른 곳에서 발행됨: {post['id']} -> 건너뜀")
         return
+    # 기록 파일이 어긋나도 중복되지 않게, 계정에 실제로 올라간 글도 확인한다.
+    dup = None if a.force else publish.recent_same(post["caption"], cfg["slots"][slot]["time"], date)
+    if dup:
+        print(f"계정에 이미 올라가 있음: {post['id']} -> {dup['id']} (기록만 남김)")
+        log[post["id"]] = {"media_id": dup["id"], "published_at": dup["timestamp"], "url": "", "format": post["format"]}
+        publish.save_log(log)
+        return
     url = publish.public_url(media)
     if is_reel:
         cover = publish.public_url(media.with_name(media.stem + "-cover.jpg"))
@@ -127,7 +135,7 @@ def cmd_wait(a):
                 f.write("SKIP=1\n")
         return
     hh, mm = map(int, cfg["slots"][slot]["time"].split(":"))
-    target = now.replace(hour=hh, minute=mm, second=0, microsecond=0) - dt.timedelta(seconds=a.lead)
+    target = now.replace(hour=hh, minute=mm, second=0, microsecond=0) + dt.timedelta(minutes=BACKUP_MIN) - dt.timedelta(seconds=a.lead)
     wait = (target - now).total_seconds()
     manual = bool(a.slot or a.date)
     if not manual and (wait > a.max_wait * 60 or -wait > LATE_MIN * 60):
@@ -168,9 +176,9 @@ def main(argv=None):
     p.add_argument("--no-claude", action="store_true"); p.set_defaults(fn=cmd_plan)
     p = sp.add_parser("render"); p.add_argument("month"); p.add_argument("--reels", action="store_true", help="릴스 영상도 렌더")
     p.set_defaults(fn=cmd_render)
-    p = sp.add_parser("post"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "noon", "night"])
+    p = sp.add_parser("post"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "eve", "night"])
     p.add_argument("--dry-run", action="store_true"); p.add_argument("--force", action="store_true"); p.set_defaults(fn=cmd_post)
-    p = sp.add_parser("wait"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "noon", "night"])
+    p = sp.add_parser("wait"); p.add_argument("--date"); p.add_argument("--slot", choices=["day", "eve", "night"])
     p.add_argument("--lead", type=int, default=60, help="발행 시각보다 몇 초 먼저 깨어날지 (렌더·업로드 시간)")
     p.add_argument("--max-wait", type=int, default=150, help="최대 대기(분)"); p.set_defaults(fn=cmd_wait)
     p = sp.add_parser("media"); p.set_defaults(fn=cmd_media)

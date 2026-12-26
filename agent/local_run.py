@@ -1,4 +1,4 @@
-"""이 PC에서 정시 발행 (윈도우 작업 스케줄러가 매일 08:03·19:03 실행).
+"""이 PC에서 정시 발행 (윈도우 작업 스케줄러가 매일 12:28·18:28·20:58 실행).
 
 GitHub 예약 실행이 통째로 빠지거나 몇 시간 늦는 일이 있어서, PC가 한 번 더 확인하고 올린다.
 이미 GitHub에서 올라갔으면 아무것도 하지 않는다 (content/posted.json 기준).
@@ -53,6 +53,33 @@ def git(*args, check=True):
     return r
 
 
+def sync():
+    """원격과 맞춘다. 발행 기록이 충돌하면 양쪽을 합쳐서 스스로 푼다 (12/24~26 발행이 충돌로 멈췄던 일 방지)."""
+    import json
+    gd = ROOT / ".git"
+    if (gd / "rebase-merge").exists() or (gd / "rebase-apply").exists():
+        log("이전 rebase 가 멈춰 있어 되돌림")
+        git("rebase", "--abort", check=False)
+    if (gd / "MERGE_HEAD").exists():
+        git("merge", "--abort", check=False)
+    if git("pull", "-q", "--rebase", "--autostash", check=False).returncode == 0:
+        return
+    git("rebase", "--abort", check=False)
+    git("fetch", "-q")
+    rel = "content/posted.json"
+    mine = json.loads(git("show", f"HEAD:{rel}").stdout)
+    theirs = json.loads(git("show", f"origin/main:{rel}").stdout)
+    r = git("merge", "-q", "-X", "ours", "-m", "발행 기록 합치기 (PC 자동)", "origin/main", check=False)
+    if r.returncode != 0:
+        git("merge", "--abort", check=False)
+        raise RuntimeError(f"원격과 합치기 실패: {r.stderr.strip()[:300]}")
+    both = dict(sorted({**theirs, **mine}.items()))
+    (ROOT / rel).write_text(json.dumps(both, ensure_ascii=False, indent=2), encoding="utf-8")
+    git("add", rel)
+    git("commit", "-q", "-m", "발행 기록 합치기 (PC 자동)", check=False)
+    log("발행 기록 충돌을 합쳐서 해결함")
+
+
 def agent(*args):
     r = subprocess.run([sys.executable, "-m", "agent", *args], cwd=ROOT, capture_output=True,
                        text=True, encoding="utf-8", env=os.environ)
@@ -86,19 +113,19 @@ def maybe_refresh_token():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--slot", choices=["day", "night"])
+    ap.add_argument("--slot", choices=["day", "eve", "night"])
     a = ap.parse_args()
     load_env()
     from .__main__ import now_kst, slot_now
     from . import plan as planner, publish
     now = now_kst(planner.load_cfg())
     slot = a.slot or slot_now(now)
-    if not a.slot and not (11 <= now.hour < 15 or 20 <= now.hour < 24):
+    if not a.slot and not (11 <= now.hour < 15 or 18 <= now.hour < 24):
         log(f"발행 시간대가 아님({now:%H:%M}) -> 끝")   # 꺼져 있다 새벽에 켜졌을 때 다음 날 글을 미리 올리지 않게
         return
     pid = f"{now.date().isoformat()}-{slot}"
     log(f"== {pid} 확인 시작")
-    git("pull", "-q", "--rebase", "--autostash")
+    sync()
     if pid in publish.load_log():
         log(f"이미 발행됨 (GitHub) -> 끝")
         return
@@ -110,7 +137,7 @@ def main():
     agent("post", "--slot", slot)                        # 직전에 한 번 더 중복 확인 후 발행
     git("add", "content/posted.json")
     git("commit", "-q", "-m", f"posted(PC): {pid}", check=False)
-    git("pull", "-q", "--rebase", "--autostash", check=False)
+    sync()
     git("push", "-q", check=False)
     maybe_refresh_token()
     log(f"== {pid} 끝")

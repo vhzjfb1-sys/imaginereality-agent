@@ -200,7 +200,84 @@ noons 는 빈 목록으로 둔다.
     return out
 
 
+# ---- 12/26부터: 하루 3개, 터진 형식 순환 (API 키 필요 없음) ----
+ROTATE_FROM = dt.date(2026, 12, 26)
+# 같은 날 같은 형식이 겹치지 않게 3일 주기로 돈다. 밤에는 가장 잘 터진 형식을 둔다.
+PATTERN = {
+    "day": ["orig", "idiom", "decl"],
+    "eve": ["question", "band", "idiom"],
+    "night": ["idiom", "mix", "band"],   # mix = 원본 / 질문 번갈아
+}
+_SKIP_ORIG = ("Dc-8PDOTU2j", "DcqRx54pkBS", "DcqlDsoTCsl", "Dcviv-7TTlS")  # 꽃말: 동기부여가 아니고 우리 계정에서 233회로 부진
+
+
+def _pools():
+    from . import develop as dv, viral
+    orig, ques = [], list(dv.QUESTIONS)
+    for q in viral.NIGHT10 + viral.DAY10:
+        if any(k in q["src"] for k in _SKIP_ORIG) or "사랑하나 봐" in q["text"] or "보고 싶다" in q["text"] or "2025년" in q["text"]:
+            continue
+        if q["style"] == "kdh":
+            ques.append(q)
+        else:
+            orig.append(q)
+    return {"orig": orig, "question": ques, "idiom": dv.IDIOMS, "band": dv.BANDS, "decl": dv.DECLS}
+
+
+def _history():
+    """글마다 마지막으로 쓴(쓸) 날짜."""
+    h = {}
+    for f in sorted(PLANS.glob("*.json")):
+        for p in json.loads(f.read_text(encoding="utf-8"))["posts"]:
+            if p.get("text"):
+                h[p["text"]] = max(p["date"], h.get(p["text"], ""))
+    return h
+
+
+def rotate(year: int, month: int, start: dt.date | None = None, replace_from: str | None = None):
+    """비어 있는 자리를 가장 오래 안 쓴 글로 채운다. 이미 있는 글은 그대로 둔다.
+    replace_from='YYYY-MM-DD-slot' 이면 그 자리부터는 새로 짠다."""
+    from .develop import DATED
+    cfg, pools = load_cfg(), _pools()
+    order = list(cfg["slots"])
+    key = lambda p: (p["date"], order.index(p["slot"]) if p["slot"] in order else 0)
+    out = PLANS / f"{year:04d}-{month:02d}.json"
+    posts = json.loads(out.read_text(encoding="utf-8"))["posts"] if out.exists() else []
+    if replace_from:
+        lim = (replace_from[:10], order.index(replace_from[11:]))
+        posts = [p for p in posts if key(p) < lim]
+        out.write_text(json.dumps({"month": out.stem, "posts": posts}, ensure_ascii=False, indent=2), encoding="utf-8")
+    have = {p["id"] for p in posts}
+    hist = _history()
+
+    def pick(kind):
+        # 그 형식의 새 글 → 원본 새 글 → 가장 오래된 글
+        fresh = [q for k in (kind, "orig") for q in pools[k] if q["text"] not in hist]
+        return fresh[0] if fresh else min(pools[kind], key=lambda q: hist[q["text"]])
+
+    for d in range(1, calendar.monthrange(year, month)[1] + 1):
+        date = dt.date(year, month, d)
+        if date < (start or ROTATE_FROM):
+            continue
+        n = (date - ROTATE_FROM).days
+        for slot in order:
+            pid = f"{date.isoformat()}-{slot}"
+            if pid in have or (replace_from and (date.isoformat(), order.index(slot)) < lim):
+                continue
+            kind = PATTERN[slot][n % 3]
+            if kind == "mix":
+                kind = ("orig", "question")[n // 3 % 2]
+            item = DATED.get(pid) or pick(kind)
+            hist[item["text"]] = date.isoformat()
+            posts.append(_post(date, slot, dict(item, format="reel", template="black", ko=item["text"]), cfg))
+    posts.sort(key=key)
+    out.write_text(json.dumps({"month": out.stem, "posts": posts}, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out, posts
+
+
 def build_month(year: int, month: int, start_day: int = 1, use_claude: bool = True):
+    if (year, month) >= (2026, 12):   # 이미 짜 둔 일정은 덮어쓰지 않고 빈자리만 채운다
+        return rotate(year, month, start=max(ROTATE_FROM, dt.date(year, month, start_day)))
     cfg = load_cfg()
     day_lib, night_lib = _library_schedule()
     noon_lib = noon_items()

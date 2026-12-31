@@ -336,6 +336,9 @@ def _layers(p, share=True):
 
 
 def frame(p, share=True):
+    from .paper import DRAW
+    if p.get("style") in DRAW:   # 밝은 종이 화면 (손글씨 목록·댓글·엽서)
+        return DRAW[p["style"]](p)
     W, H = REEL
     out = np.zeros((H, W, 3), np.float32)
     for m, c in _layers(p, share):

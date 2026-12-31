@@ -5,7 +5,8 @@
            복수보다 성장 3.6만 · 부모님 3.5만 · 큰 뜻 2.3만
   areum    단 한 번뿐인 삶 75.5만 · 어려운 쪽으로 38.4만
   kdh__on  소설 첫 문장 108만 / 42만 (댓글을 부르는 질문)
-문구를 더할 때는 develop3.py 처럼 새 파일을 만들고 plan.SOURCES 에 이름을 넣는다.
+문구를 더할 때는 새 파일(develop4.py …)을 만들고 plan.SOURCES 에 이름을 넣는다.
+낮 12:30 은 밝은 종이 화면(memo·comment·letter)을 쓰므로 develop3.py 의 EXTRA 형식도 한 달에 10개씩 함께 쓴다.
 """
 from .develop import build
 

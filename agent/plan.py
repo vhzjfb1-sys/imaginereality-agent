@@ -203,15 +203,16 @@ noons 는 빈 목록으로 둔다.
 # ---- 12/26부터: 하루 3개, 터진 형식 순환 (API 키 필요 없음) ----
 ROTATE_FROM = dt.date(2026, 12, 26)
 # 같은 날 같은 형식이 겹치지 않게 3일 주기로 돈다. 밤에는 가장 잘 터진 형식을 둔다.
+# 2027-01-01 조정: 조회가 늘 140 안팎이던 낮에는 밝은 종이 화면 3종, 가장 잘 터진 흰 띠 글(3.2만·7,270)은 밤에 더 자주.
 PATTERN = {
-    "day": ["orig", "idiom", "decl"],
-    "eve": ["question", "band", "idiom"],
-    "night": ["idiom", "mix", "band"],   # mix = 원본 / 질문 번갈아
+    "day": ["memo", "comment", "letter"],
+    "eve": ["question", "orig", "decl"],
+    "night": ["band", "idiom", "band"],
 }
 _SKIP_ORIG = ("Dc-8PDOTU2j", "DcqRx54pkBS", "DcqlDsoTCsl", "Dcviv-7TTlS")  # 꽃말: 동기부여가 아니고 우리 계정에서 233회로 부진
 
 
-SOURCES = ["develop", "develop2"]   # 새 문구 파일. 더 만들면 여기에 이름을 추가한다
+SOURCES = ["develop", "develop2", "develop3"]   # 새 문구 파일. 더 만들면 여기에 이름을 추가한다
 
 
 def key_of(p):
@@ -225,10 +226,12 @@ def key_of(p):
 def _pools():
     import importlib
     from . import viral
-    pools = {k: [] for k in ("orig", "question", "idiom", "band", "decl")}
+    pools = {k: [] for k in ("orig", "question", "idiom", "band", "decl", "memo", "comment", "letter")}
     for name in SOURCES:
         m = importlib.import_module("agent." + name)
-        for k, v in (("question", m.QUESTIONS), ("idiom", m.IDIOMS), ("band", m.BANDS), ("decl", m.DECLS)):
+        for k, v in (("question", "QUESTIONS"), ("idiom", "IDIOMS"), ("band", "BANDS"), ("decl", "DECLS")):
+            pools[k] += getattr(m, v, [])
+        for k, v in getattr(m, "EXTRA", {}).items():   # 종이 화면 3종 (develop3)
             pools[k] += v
     for q in viral.NIGHT10 + viral.DAY10:
         if any(k in q["src"] for k in _SKIP_ORIG) or "사랑하나 봐" in q["text"] or "보고 싶다" in q["text"] or "2025년" in q["text"]:

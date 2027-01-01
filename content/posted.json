@@ -287,5 +287,11 @@
     "published_at": "2027-01-01T18:28:39.511950+09:00",
     "url": "https://raw.githubusercontent.com/vhzjfb1-sys/imaginereality-agent/main/output/2027-01-01-eve.mp4",
     "format": "reel"
+  },
+  "2027-01-01-night": {
+    "media_id": "18086125538439720",
+    "published_at": "2027-01-01T20:58:40.645676+09:00",
+    "url": "https://raw.githubusercontent.com/vhzjfb1-sys/imaginereality-agent/main/output/2027-01-01-night.mp4",
+    "format": "reel"
   }
 }

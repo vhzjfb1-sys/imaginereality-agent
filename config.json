@@ -12,6 +12,9 @@
     },
     "night": {
       "time": "21:00"
+    },
+    "late": {
+      "time": "22:30"
     }
   },
   "image_size": [

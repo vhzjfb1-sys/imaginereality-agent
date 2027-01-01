@@ -139,4 +139,25 @@ def letter(p):
     return im
 
 
-DRAW = {"memo": memo, "comment": comment, "letter": letter}
+def chat(p):
+    """검은 화면의 물음 말풍선 + 짧은 답 (밤 감성 글)."""
+    im = Image.new("RGB", (W, H), (0, 0, 0))
+    d = ImageDraw.Draw(im)
+    q, _, body = p["text"].partition("\n\n")
+    rows = body.split("\n")
+    fq = _fit([q], sans, 44, 760)
+    fa = _fit(rows, sans, 46, W - 220)
+    step = lambda l: int(fa.size * (1.75 if l else .9))
+    y = int(H * .46 - (100 + 80 + sum(map(step, rows))) / 2)
+    w = fq.getlength(q)
+    d.rounded_rectangle((W - 100 - w - 76, y, W - 100, y + 100), 50, fill=(44, 58, 92))
+    d.text((W - 138, y + 50), q, font=fq, fill=(240, 240, 240), anchor="rm")
+    y += 180
+    for l in rows:
+        d.text((110, y), l, font=fa, fill=(232, 232, 232))
+        y += step(l)
+    d.text((W / 2, H * .8), "@" + HANDLE, font=sans(26), fill=(95, 95, 95), anchor="ma")
+    return im
+
+
+DRAW = {"memo": memo, "comment": comment, "letter": letter, "chat": chat}

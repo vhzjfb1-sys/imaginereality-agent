@@ -63,6 +63,8 @@ def _number(date: dt.date, slot: str) -> int:
     """게시 순번 (12/8 1개, 12/9부터 하루 2개: 아침 08시 · 저녁 19시)."""
     if date == START:
         return 1
+    if slot == "late":   # 음악이 날마다 바뀌도록 하루에 1씩 오른다
+        return (date - FIRST_NIGHT).days
     return (date - FIRST_NIGHT).days * 2 + (2 if slot == "day" else 3)
 
 
@@ -202,17 +204,19 @@ noons 는 빈 목록으로 둔다.
 
 # ---- 12/26부터: 하루 3개, 터진 형식 순환 (API 키 필요 없음) ----
 ROTATE_FROM = dt.date(2026, 12, 26)
+LATE_FROM = dt.date(2027, 1, 1)   # 이날부터 하루 4개
 # 같은 날 같은 형식이 겹치지 않게 3일 주기로 돈다. 밤에는 가장 잘 터진 형식을 둔다.
 # 2027-01-01 조정: 조회가 늘 140 안팎이던 낮에는 밝은 종이 화면 3종, 가장 잘 터진 흰 띠 글(3.2만·7,270)은 밤에 더 자주.
 PATTERN = {
     "day": ["memo", "comment", "letter"],
     "eve": ["question", "orig", "decl"],
     "night": ["band", "idiom", "band"],
+    "late": ["warm", "warm", "warm"],   # 22:30 감성 글 (develop4, 2027-01-01 추가)
 }
 _SKIP_ORIG = ("Dc-8PDOTU2j", "DcqRx54pkBS", "DcqlDsoTCsl", "Dcviv-7TTlS")  # 꽃말: 동기부여가 아니고 우리 계정에서 233회로 부진
 
 
-SOURCES = ["develop", "develop2", "develop3"]   # 새 문구 파일. 더 만들면 여기에 이름을 추가한다
+SOURCES = ["develop", "develop2", "develop3", "develop4"]   # 새 문구 파일. 더 만들면 여기에 이름을 추가한다
 
 
 def key_of(p):
@@ -226,7 +230,7 @@ def key_of(p):
 def _pools():
     import importlib
     from . import viral
-    pools = {k: [] for k in ("orig", "question", "idiom", "band", "decl", "memo", "comment", "letter")}
+    pools = {k: [] for k in ("orig", "question", "idiom", "band", "decl", "memo", "comment", "letter", "warm")}
     for name in SOURCES:
         m = importlib.import_module("agent." + name)
         for k, v in (("question", "QUESTIONS"), ("idiom", "IDIOMS"), ("band", "BANDS"), ("decl", "DECLS")):
@@ -293,7 +297,7 @@ def rotate(year: int, month: int, start: dt.date | None = None, replace_from: st
 
     def pick(kind, taken):
         # 정해진 형식 → 그날 아직 안 나온 형식 중 많이 남은 것 → 아무거나 많이 남은 것
-        rest = sorted((k for k in left if left[k]), key=lambda k: (k in taken, -len(left[k])))
+        rest = sorted((k for k in left if left[k] and (k != "warm" or kind == "warm")), key=lambda k: (k in taken, -len(left[k])))
         k = kind if left[kind] else (rest[0] if rest else None)
         return left[k].pop(0) if k else None
 
@@ -305,6 +309,8 @@ def rotate(year: int, month: int, start: dt.date | None = None, replace_from: st
         for slot in order:
             pid = f"{date.isoformat()}-{slot}"
             if pid in have or (replace_from and (date.isoformat(), order.index(slot)) < lim):
+                continue
+            if slot == "late" and date < LATE_FROM:
                 continue
             kind = PATTERN[slot][n % 3]
             if kind == "mix":

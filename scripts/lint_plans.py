@@ -1,4 +1,4 @@
-"""계획 전체에서 겹치는 글·빈자리·하루 3개 미달을 찾는다. 문제가 있으면 종료 코드 1.
+"""계획 전체에서 겹치는 글·빈자리·하루 개수 미달을 찾는다. 문제가 있으면 종료 코드 1.
 실행: python scripts/lint_plans.py"""
 import collections
 import datetime as dt
@@ -24,9 +24,9 @@ for k, v in ids.items():
 days = collections.Counter(p["date"] for p in posts)
 d, last = dt.date(2026, 12, 27), dt.date.fromisoformat(max(days))
 while d <= last:
-    if days[d.isoformat()] != 3:
+    if days[d.isoformat()] != (4 if d >= P.LATE_FROM else 3):
         bad += 1
-        print("3개가 아님:", d, days[d.isoformat()])
+        print("개수가 안 맞음:", d, days[d.isoformat()])
     d += dt.timedelta(days=1)
 keys = [(p["id"], P.key_of(p)) for p in posts]
 for i, (a, x) in enumerate(keys):

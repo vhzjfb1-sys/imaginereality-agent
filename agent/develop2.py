@@ -7,6 +7,7 @@
   kdh__on  소설 첫 문장 108만 / 42만 (댓글을 부르는 질문)
 문구를 더할 때는 새 파일(develop4.py …)을 만들고 plan.SOURCES 에 이름을 넣는다.
 낮 12:30 은 밝은 종이 화면(memo·comment·letter)을 쓰므로 develop3.py 의 EXTRA 형식도 한 달에 10개씩 함께 쓴다.
+밤 22:30 은 감성 글(warm)만 쓰므로 develop4.py 의 형식으로 한 달에 31개를 함께 쓴다. 이 시간에만 연애·우정·꽃말을 쓴다.
 """
 from .develop import build
 

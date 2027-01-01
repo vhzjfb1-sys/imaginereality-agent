@@ -1,4 +1,4 @@
-"""이 PC에서 정시 발행 (윈도우 작업 스케줄러가 매일 12:28·18:28·20:58 실행).
+"""이 PC에서 정시 발행 (윈도우 작업 스케줄러가 매일 12:28·18:28·20:58·22:28 실행).
 
 GitHub 예약 실행이 통째로 빠지거나 몇 시간 늦는 일이 있어서, PC가 한 번 더 확인하고 올린다.
 이미 GitHub에서 올라갔으면 아무것도 하지 않는다 (content/posted.json 기준).
@@ -113,7 +113,7 @@ def maybe_refresh_token():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--slot", choices=["day", "eve", "night"])
+    ap.add_argument("--slot", choices=["day", "eve", "night", "late"])
     a = ap.parse_args()
     load_env()
     from .__main__ import now_kst, slot_now

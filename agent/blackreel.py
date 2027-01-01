@@ -168,6 +168,8 @@ def _han(text, base, size, weight="Bold"):
 STYLE = {
     "kdh": dict(face="sans", w="Regular", size=40, lh=1.55, align="c", y=0.46, col=(228, 228, 228)),
     "kdh_l": dict(face="sans", w="Regular", size=38, lh=1.55, align="l", x=95, y=0.44, col=(228, 228, 228)),
+    # kdh__on 게시물: 검은 화면에 그대로 보낼 수 있는 한 줄, 왼쪽으로 치우친 작은 고딕 (좋아요 23만, 2027-01-01 수집)
+    "one": dict(face="sans", w="Regular", size=50, lh=1.25, align="l", x=170, y=0.46, col=(235, 235, 235)),
     "eligo": dict(face="sans", w="Bold", size=46, lh=1.5, align="l", x=80, y=0.43, col=(240, 240, 240)),
     "eligo_c": dict(face="sans", w="Bold", size=58, lh=1.5, align="c", y=0.42, col=(240, 240, 240)),
     "simji": dict(face="serif", w="Bold", size=60, lh=1.4, align="c", y=0.45, col=(245, 245, 245)),
